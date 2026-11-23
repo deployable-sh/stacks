@@ -1,10 +1,10 @@
 # Apache Kafka Cluster
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=kafka&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=kafka&type=stack)
 
 3-node Apache Kafka cluster in KRaft mode (no ZooKeeper) with
 [Kafbat UI](https://github.com/kafbat/kafka-ui), deployable locally with
-plain Docker Compose or to [Miget](https://miget.com) as a compose stack.
+plain Docker Compose or to [Lyngbak](https://lyngbak.com) as a compose stack.
 
 ## Topology
 
@@ -21,7 +21,7 @@ replication factor 3, `min.insync.replicas=2`.
 ## Files
 
 - `compose.yaml`, portable Compose file; works with plain `docker compose up`
-- `compose.miget.yaml`, Miget overrides (RAM, privacy, disk sizes), auto-layered by Miget
+- `compose.miget.yaml`, Lyngbak overrides (RAM, privacy, disk sizes), auto-layered by Lyngbak
 
 ## Local
 
@@ -30,7 +30,7 @@ docker compose up -d
 open http://localhost:5000     # Kafbat UI
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Apps in the same project use:
 

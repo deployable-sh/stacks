@@ -13,7 +13,7 @@ export const activepieces: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Activepieces: open-source Zapier alternative',
   seoDescription:
-    'Deploy Activepieces - a visual automation builder with 280+ pieces, AI agents, and MCP - in one step on a managed Postgres for $25/month. No per-task or per-flow metering.',
+    'Deploy Activepieces - a visual automation builder with 280+ pieces, AI agents, and MCP - in one step on a managed Postgres. No per-task or per-flow metering.',
   keywords: [
     'self-host activepieces',
     'activepieces docker compose',
@@ -50,15 +50,15 @@ export const activepieces: AppBase = {
   faq: [
     {
       q: 'How does it compare to Zapier or Make?',
-      a: 'Zapier Professional is ~$30/month for 750 tasks; Make Core $9 for 10,000 ops - both meter usage. Self-hosted Activepieces has no task or operation meter at all, on a $25/month flat plan, with the flows running on your own infrastructure.',
+      a: 'Zapier prices by tasks and Make by operations - both meter usage. Self-hosted Activepieces has no task or operation meter at all - you pay for the compute it reserves, with the flows running on your own infrastructure.',
     },
     {
       q: 'Activepieces, n8n, or Node-RED?',
-      a: 'Activepieces for a polished MIT Zapier-style builder with AI pieces and the gentlest UX; n8n (also here, queue mode) for the deepest integration catalog and code-first power; Node-RED for device/MQTT/protocol wiring. Different ecosystems, all flat-priced.',
+      a: 'Activepieces for a polished MIT Zapier-style builder with AI pieces and the gentlest UX; n8n (also here, queue mode) for the deepest integration catalog and code-first power; Node-RED for device/MQTT/protocol wiring. Different ecosystems, none metered per run.',
     },
     {
       q: 'Does it need Docker access to run flows?',
-      a: 'No - this template uses UNSANDBOXED execution, so flow steps run in-process without a Docker socket (which a PaaS does not expose). Code pieces still run; the heavier sandbox modes that need container isolation are simply not used here.',
+      a: 'No - this template uses UNSANDBOXED execution, so flow steps run in-process without a Docker socket (which this platform does not expose). Code pieces still run; the heavier sandbox modes that need container isolation are simply not used here.',
     },
   ],
 };

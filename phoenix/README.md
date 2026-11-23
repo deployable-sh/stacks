@@ -1,6 +1,6 @@
 # Arize Phoenix
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=phoenix&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=phoenix&type=stack)
 
 [Phoenix](https://phoenix.arize.com) - LLM tracing, evaluations,
 datasets, and a prompt playground in ONE container, OpenTelemetry-native.
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000   # admin@localhost / admin - forced reset
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `phoenix`. One
 required variable: **`PHOENIX_SECRET`** (32+ chars). Log in as

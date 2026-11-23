@@ -14,7 +14,7 @@ export const chatwoot: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Chatwoot: open-source Intercom alternative',
   seoDescription:
-    'Deploy Chatwoot CE - shared inbox, website live chat, email and social channels, help center - in one step for $25/month flat. No per-agent pricing; compare vs Intercom and Zendesk seats.',
+    'Deploy Chatwoot CE - shared inbox, website live chat, email and social channels, help center - in one step. No per-agent pricing; compare vs Intercom and Zendesk seats.',
   keywords: [
     'self-host chatwoot',
     'chatwoot docker compose',
@@ -26,7 +26,7 @@ export const chatwoot: AppBase = {
   intro: [
     'Support tooling prices per agent, which punishes exactly the team you want answering customers. Chatwoot is the open-source counter: a shared inbox across live chat, email, and social channels, with assignment rules, canned responses, automations, and a help center - and this template ships the pure-MIT community-edition image (v4-ce, no enterprise code).',
     'The topology is the full production shape: Rails web (live chat rides websockets at /cable), a Sidekiq worker, an idempotent migrate sidecar, a noeviction Valkey for the queues - and a pgvector Postgres container, because Chatwoot v4 hard-requires the extension (its AI features embed conversations).',
-    'A 5-agent team pays $145-275/month at Intercom or Zendesk before AI add-ons. This stack is $25/month with unlimited agents, and a noisy month costs nothing extra.',
+    'Intercom and Zendesk charge per agent, so a 5-agent team pays for five seats before AI add-ons. This stack has unlimited agents - you pay for the compute it reserves, and a noisy month costs nothing extra.',
   ],
   features: [
     'Shared inbox: live chat widget, email, API, and social channels',
@@ -54,7 +54,7 @@ export const chatwoot: AppBase = {
   faq: [
     {
       q: 'What does this save vs Intercom or Zendesk?',
-      a: 'Intercom Essential is $29/seat/month (plus $0.99 per AI resolution); Zendesk Suite Team is $55/agent. Five agents cost $145-275/month before add-ons - versus $25 flat here, agents uncounted. Chatwoot’s own cloud is $19/agent, so even first-party hosting meters what this does not.',
+      a: 'Intercom Essential prices per seat (plus a fee per AI resolution); Zendesk Suite Team prices per agent. Five agents means five seats before add-ons - here, agents are uncounted. Chatwoot’s own cloud prices per agent too, so even first-party hosting meters what this does not.',
     },
     {
       q: 'Why does the template run its own Postgres?',

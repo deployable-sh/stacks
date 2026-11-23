@@ -12,7 +12,7 @@ export const bagisto: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Bagisto: open-source Laravel ecommerce',
   seoDescription:
-    'Deploy Bagisto - the MIT Laravel ecommerce platform with catalog, checkout, multi-channel and multi-currency - in one step on a self-hosted MySQL for $25/month. No platform fees.',
+    'Deploy Bagisto - the MIT Laravel ecommerce platform with catalog, checkout, multi-channel and multi-currency - in one step on a self-hosted MySQL. No platform fees.',
   keywords: [
     'self-host bagisto',
     'bagisto docker compose',
@@ -24,7 +24,7 @@ export const bagisto: AppBase = {
   intro: [
     'Bagisto is the ecommerce platform for teams that live in Laravel: a full store - catalog, cart, checkout, multi-channel, multi-currency, admin, and a theme/extension system - built on the framework your PHP developers already know. MIT-licensed, so customizing it deeply is just writing Laravel.',
     'This template runs the official all-in-one image in external-DB mode (pointing DB_HOST at the separate MySQL container auto-disables the bundled one) behind a thin nginx proxy. APP_KEY is set explicitly so sessions and encrypted data survive redeploys.',
-    'Like the other stores here, the pitch is zero platform fees: Shopify Basic is $39/month plus per-transaction cuts; Bagisto self-hosted takes nothing per sale. It is MySQL-only (no Postgres), which the bundled MySQL container covers.',
+    'Like the other stores here, the pitch is zero platform fees: Shopify Basic is a monthly subscription plus per-transaction cuts; Bagisto self-hosted takes nothing per sale. It is MySQL-only (no Postgres), which the bundled MySQL container covers.',
   ],
   features: [
     'Full storefront: catalog, cart, checkout, multi-channel, multi-currency',
@@ -37,7 +37,7 @@ export const bagisto: AppBase = {
   topology: [
     { service: 'bagisto', role: 'storefront + admin at /admin (:80)', isPublic: 'no' },
     { service: 'web', role: 'nginx :5000 -> bagisto:80', isPublic: 'yes' },
-    { service: 'db', role: 'MySQL 8 container (local and on Miget)', isPublic: 'no' },
+    { service: 'db', role: 'MySQL 8 container (local and on Lyngbak)', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'APP_KEY', what: 'base64 key set explicitly (or sessions break on redeploy)' },

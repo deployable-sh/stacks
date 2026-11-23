@@ -13,7 +13,7 @@ export const gitlabRunner: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host GitLab Runner (shell executor) with Docker Compose',
   seoDescription:
-    'Deploy a self-registering GitLab Runner in one step for $13/month flat. Modern glrt-token flow, shell executor, persistent config - jobs consume zero GitLab compute minutes.',
+    'Deploy a self-registering GitLab Runner in one step. Modern glrt-token flow, shell executor, persistent config - jobs consume zero GitLab compute minutes.',
   keywords: [
     'self-host gitlab runner',
     'gitlab runner docker compose',
@@ -23,7 +23,7 @@ export const gitlabRunner: AppBase = {
     'gitlab ci self-hosted',
   ],
   intro: [
-    'GitLab meters CI by compute minutes - 400/month on Free, 10,000 on Premium, $10 per extra thousand. Jobs on your own runner consume zero quota, which converts CI from a metered resource into a fixed cost.',
+    'GitLab meters CI by compute minutes - 400/month on Free, 10,000 on Premium, extra minutes sold per thousand. Jobs on your own runner consume zero quota, which takes CI off GitLab’s meter and onto compute you already run.',
     'This template wraps the official image with a register-on-first-boot entrypoint using the current runner-authentication-token flow (glrt-..., created in the GitLab UI where tags and run-untagged live now; the legacy registration-token flow is deprecated and disabled by default). Registration persists on a volume, so redeploys do not create runner zombies.',
     'It runs the shell executor: jobs execute in this container as the gitlab-runner user, with whatever toolchains you bake into the Dockerfile. That is the supported socket-less mode - and the trust model (jobs share the environment) is stated plainly, per GitLab’s own guidance.',
   ],
@@ -50,11 +50,11 @@ export const gitlabRunner: AppBase = {
   faq: [
     {
       q: 'How does this compare to GitLab’s hosted minutes?',
-      a: 'Free includes 400 compute minutes a month - one active project exhausts that in days - and extra minutes cost $10 per 1,000. Premium’s 10,000 minutes come bundled with $29/user/month seats. This runner is $13/month with no meter at all.',
+      a: 'Free includes 400 compute minutes a month - one active project exhausts that in days - and extra minutes are sold per 1,000. Premium’s 10,000 minutes come bundled with per-user seats. This runner has no minute meter at all - you pay for the compute it reserves.',
     },
     {
       q: 'Why the shell executor instead of docker?',
-      a: 'The docker executor needs the Docker socket, which a PaaS container does not have. Shell mode runs jobs directly in this container - GitLab supports it (maintenance mode: security fixes continue), and for trusted-team pipelines it is operationally simpler anyway.',
+      a: 'The docker executor needs the Docker socket, which a container on this platform does not have. Shell mode runs jobs directly in this container - GitLab supports it (maintenance mode: security fixes continue), and for trusted-team pipelines it is operationally simpler anyway.',
     },
     {
       q: 'Where did tags and run-untagged settings go?',

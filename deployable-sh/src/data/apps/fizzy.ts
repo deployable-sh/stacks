@@ -13,7 +13,7 @@ export const fizzy: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Fizzy: 37signals’ free open-source kanban',
   seoDescription:
-    'Deploy Fizzy - the free kanban board from the makers of Basecamp - as a single container with SQLite. A fast Trello / Asana alternative on your own domain for the price of a small plan.',
+    'Deploy Fizzy - the free kanban board from the makers of Basecamp - as a single container with SQLite. A fast Trello / Asana alternative on your own domain, with no per-seat fee.',
   keywords: [
     'self-host fizzy',
     'fizzy 37signals docker',
@@ -24,8 +24,8 @@ export const fizzy: AppBase = {
   ],
   intro: [
     'Fizzy is 37signals’ free kanban: fast, focused boards for bugs, issues, ideas, and small projects - "kanban as it should be, not as it has been." It is a deliberately simple Trello / Asana alternative from the makers of Basecamp, with auto-closing stale cards, webhooks to Slack or Campfire, public boards, and native mobile apps.',
-    'Like the rest of the 37signals stack it is a Rails app behind Thruster, backed by SQLite, in one container. This template sets HTTP_PORT to 5000 and DISABLE_SSL=true (Miget terminates TLS), so there is no wrapper or sidecar - the board, its cards, and uploads all live on a single volume.',
-    'The software is free, so the per-seat math that makes hosted kanban expensive simply disappears: one small plan covers the whole team, and the data sits on infrastructure you own.',
+    'Like the rest of the 37signals stack it is a Rails app behind Thruster, backed by SQLite, in one container. This template sets HTTP_PORT to 5000 and DISABLE_SSL=true (Lyngbak terminates TLS), so there is no wrapper or sidecar - the board, its cards, and uploads all live on a single volume.',
+    'The software is free, so the per-seat math that makes hosted kanban expensive simply disappears: one small deployment covers the whole team, and the data sits on infrastructure you own.',
   ],
   features: [
     'Fast kanban boards for bugs, issues, and ideas',
@@ -54,11 +54,11 @@ export const fizzy: AppBase = {
     },
     {
       q: 'What does this save vs Trello or Asana?',
-      a: 'Trello Standard is $6/user/month and Premium $12.50, and Asana Starter is $13.49/user - all per seat, so a 10-person team runs $60-135/month. Fizzy is free software on one small Miget plan for the whole team.',
+      a: 'Trello Standard and Premium and Asana Starter all price per user per month, so the bill grows with every person you add. Fizzy is free software on one small Lyngbak deployment for the whole team, with no per-seat fee.',
     },
     {
       q: 'How does it reach port 5000?',
-      a: 'Fizzy serves through Thruster, which reads HTTP_PORT. The template sets HTTP_PORT=5000 and DISABLE_SSL=true so it listens on Miget’s public port with plain HTTP behind Miget’s TLS termination - no wrapper needed.',
+      a: 'Fizzy serves through Thruster, which reads HTTP_PORT. The template sets HTTP_PORT=5000 and DISABLE_SSL=true so it listens on Lyngbak’s public port with plain HTTP behind Lyngbak’s TLS termination - no wrapper needed.',
     },
   ],
 };

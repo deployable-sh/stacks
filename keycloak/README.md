@@ -1,6 +1,6 @@
 # Keycloak
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=keycloak&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=keycloak&type=stack)
 
 [Keycloak](https://www.keycloak.org), identity & access management
 (OIDC, SAML, social login, user federation) backed by a managed Postgres.
@@ -12,7 +12,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. The managed Postgres is
 provisioned and auto-wired; required variables: **`KC_ADMIN_USERNAME`** /
@@ -27,7 +27,7 @@ Keycloak is RAM-hungry (JVM + Quarkus): 2 GB default here.
 ## Running it anywhere else
 
 `hostname-strict` is off, which Keycloak permits only when the proxy in
-front overwrites the `Host` header. That holds behind the Miget ingress.
+front overwrites the `Host` header. That holds behind the Lyngbak ingress.
 It does not hold for a proxy you configure yourself, and there the default
 is unsafe: a request carrying `Host: evil.example.com` makes Keycloak
 advertise `http://evil.example.com/realms/master` as its issuer, so

@@ -1,6 +1,6 @@
 # MariaDB replication (primary/replica)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mariadb-replication&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mariadb-replication&type=stack)
 
 Asynchronous [MariaDB](https://mariadb.org) replication: one **primary**
 accepts writes and streams its binary log to a read-only **replica**. This
@@ -18,7 +18,7 @@ cp .env.example .env && docker compose up -d
 mariadb -h127.0.0.1 -P3307 -uroot -p"$MARIADB_ROOT_PASSWORD" -e 'SHOW REPLICA STATUS\G'
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `mariadb-replication`.
 Both nodes are **internal-only**. Apps write to `mariadb-primary:3306` and

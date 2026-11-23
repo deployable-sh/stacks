@@ -8,12 +8,12 @@ export const plane: AppBase = {
   license: 'AGPL-3.0',
   licenseTier: 'network',
   licenseNote: 'community edition',
-  tagline: 'Open-source project management - issues, cycles, modules, roadmap. A Jira / Linear / ClickUp alternative, flat-priced.',
+  tagline: 'Open-source project management - issues, cycles, modules, roadmap. A Jira / Linear / ClickUp alternative without seat fees.',
   category: 'Productivity & PM',
   status: 'experimental',
   seoTitle: 'Self-host Plane: open-source Jira and Linear alternative',
   seoDescription:
-    'Deploy Plane - issues, cycles (sprints), modules, roadmap, and Gantt views - with the community all-in-one image on managed Postgres and Valkey. A flat-priced alternative to Jira, Linear, and ClickUp seat fees.',
+    'Deploy Plane - issues, cycles (sprints), modules, roadmap, and Gantt views - with the community all-in-one image on managed Postgres and Valkey. An alternative to Jira, Linear, and ClickUp without seat fees.',
   keywords: [
     'self-host plane',
     'plane.so docker compose',
@@ -25,14 +25,14 @@ export const plane: AppBase = {
   intro: [
     'Plane is open-source project management with the modern feel teams expect: issues, cycles (sprints), modules, a roadmap, Gantt and kanban boards, pages, and analytics. It is the self-hosted answer to Jira, Linear, and ClickUp.',
     'This template runs the community all-in-one image, which bundles the API, web app, background workers, and real-time collaboration behind a Caddy proxy in one container, bound to port 5000. It needs a few supporting services: managed Postgres and managed Valkey, plus a RabbitMQ sidecar for Celery tasks and an in-stack MinIO for file storage (private, like the catalogue’s Langfuse).',
-    'It is flagged experimental because it is a heavier, multi-service stack (~4 GB total) with more moving parts than a single-binary app - treat it as a power-user deploy. The payoff is escaping per-seat pricing: Plane is one flat plan for an unlimited team.',
+    'It is flagged experimental because it is a heavier, multi-service stack (~4 GB total) with more moving parts than a single-binary app - treat it as a power-user deploy. The payoff is escaping per-seat pricing: Plane is one stack for an unlimited team.',
   ],
   features: [
     'Issues, cycles, modules, roadmap, Gantt and kanban views',
     'Pages, analytics, and a public API',
     'Community AIO image bound to port 5000 (SITE_ADDRESS)',
     'Managed Postgres + Valkey; RabbitMQ + MinIO as private sidecars',
-    'Flat pricing for an unlimited team - no per-seat metering',
+    'Unlimited team - no per-seat metering',
     'AGPL-3.0 (community edition)',
   ],
   topology: [
@@ -52,7 +52,7 @@ export const plane: AppBase = {
   faq: [
     {
       q: 'What does this save vs Jira, Linear, or ClickUp?',
-      a: 'Jira Standard is about $7.53/user/month, Linear runs $8-16/user, and ClickUp Business is $12/user - all per seat. A 10-person team is roughly $75-160/month on those; Plane self-hosted is one flat plan for the whole team, with your data on your own infrastructure.',
+      a: 'Jira Standard, Linear, and ClickUp Business all price per user per month, so the bill grows with the team. Plane self-hosted is one stack for the whole team, with your data on your own infrastructure.',
     },
     {
       q: 'Why is this marked experimental?',
@@ -60,7 +60,7 @@ export const plane: AppBase = {
     },
     {
       q: 'Does it need a proxy wrapper for port 5000?',
-      a: 'No. The community AIO image binds its Caddy proxy with SITE_ADDRESS, which this template sets to :5000 - Miget’s public port - so no extra wrapper is required.',
+      a: 'No. The community AIO image binds its Caddy proxy with SITE_ADDRESS, which this template sets to :5000 - Lyngbak’s public port - so no extra wrapper is required.',
     },
   ],
 };

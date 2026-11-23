@@ -1,6 +1,6 @@
 # Hermes Agent
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=hermes&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=hermes&type=stack)
 
 [Hermes Agent](https://hermes-agent.nousresearch.com) (Nous Research), a
 self-improving AI agent with a learning loop (skills from experience),
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Required variables:
 **`HERMES_PASSWORD`** (dashboard basic auth), **`HERMES_SESSION_SECRET`**

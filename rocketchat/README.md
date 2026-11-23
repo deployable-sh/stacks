@@ -1,6 +1,6 @@
 # Rocket.Chat
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=rocketchat&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=rocketchat&type=stack)
 
 [Rocket.Chat](https://www.rocket.chat) - the open-source team
 communication platform: channels, DMs, threads, voice/video, an apps
@@ -23,7 +23,7 @@ open http://localhost:5000      # the first account becomes admin
 
 (The local compose bundles a single-node replica set for convenience.)
 
-## On Miget
+## On Lyngbak
 
 1. Deploy the [`mongodb`](../mongodb/) template in your project.
 2. Create a Compose Stack pointing at this repo, path `rocketchat`, and

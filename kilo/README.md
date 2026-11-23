@@ -1,9 +1,9 @@
 # Kilo (headless server)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=kilo&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=kilo&type=stack)
 
 [Kilo](https://kilo.ai), open-source AI coding agent, running in
-**server mode** (`kilo serve`) on Miget: a persistent remote agent whose
+**server mode** (`kilo serve`) on Lyngbak: a persistent remote agent whose
 HTTP+SSE API your Kilo clients attach to (IDE extension, `kilo attach`,
 or the Cloud Agents web UI via Remote Connections). `/workspace` (10 GB)
 survives redeploys.
@@ -14,7 +14,7 @@ survives redeploys.
 cp .env.example .env && docker compose up -d --build
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Required variables:
 **`KILO_SERVER_PASSWORD`** (HTTP basic auth on the API) and

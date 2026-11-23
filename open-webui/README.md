@@ -1,6 +1,6 @@
 # Open WebUI
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=open-webui&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=open-webui&type=stack)
 
 [Open WebUI](https://openwebui.com) - the self-hosted AI chat workspace:
 ChatGPT-style UI over any OpenAI-compatible API, with RAG over uploaded
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000     # the FIRST account created becomes admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `open-webui`. Required
 variables: **`WEBUI_SECRET_KEY`** (`openssl rand -hex 32`) and an

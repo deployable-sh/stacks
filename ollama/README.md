@@ -1,15 +1,15 @@
 # Ollama
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=ollama&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=ollama&type=stack)
 
 [Ollama](https://ollama.com) - run open large language models locally
 behind a simple HTTP API. Pull a model (Llama, Mistral, Qwen, Gemma, Phi,
 and many more) and serve it from your own infrastructure, with
 OpenAI-compatible endpoints. `OLLAMA_HOST=0.0.0.0:5000` puts the API on
-Miget's port.
+Lyngbak's port.
 
 > Status: **experimental**, and read this first. Real LLM inference wants
-> a **GPU**. If the Miget plan has no GPU, you are limited to small models
+> a **GPU**. On CPU, you are limited to small models
 > (~1-3B parameters) and responses will be slow. Ollama still runs, and
 > small models are genuinely useful for embeddings, classification, and
 > lightweight chat - just size your expectations to CPU.
@@ -22,7 +22,7 @@ docker compose exec ollama ollama pull llama3.2     # pull a model
 curl http://localhost:5000/api/tags                 # list installed models
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `ollama` - no
 variables. The model store at `/root/.ollama` lives on a large volume;

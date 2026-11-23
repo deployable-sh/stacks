@@ -1,6 +1,6 @@
 # Hasura
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=hasura&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=hasura&type=stack)
 
 [Hasura](https://hasura.io) v2 CE - instant GraphQL over Postgres:
 track tables and get queries, mutations, and live subscriptions with
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000/console
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `hasura`. The
 managed Postgres is provisioned and auto-wired (Hasura creates its

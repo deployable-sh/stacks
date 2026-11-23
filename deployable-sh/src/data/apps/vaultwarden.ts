@@ -13,7 +13,7 @@ export const vaultwarden: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Vaultwarden: Bitwarden-compatible password server',
   seoDescription:
-    'Deploy Vaultwarden - the lightweight Bitwarden-compatible password manager server - in one step for $5/month. Official Bitwarden apps and extensions connect unchanged; unlimited users.',
+    'Deploy Vaultwarden - the lightweight Bitwarden-compatible password manager server - in one step. Official Bitwarden apps and extensions connect unchanged; unlimited users.',
   keywords: [
     'self-host vaultwarden',
     'vaultwarden docker compose',
@@ -54,7 +54,7 @@ export const vaultwarden: AppBase = {
     },
     {
       q: 'How does the cost compare to Bitwarden or 1Password for a team?',
-      a: 'Bitwarden Teams is $4/user/month ($40 for ten people), 1Password Business about $80 for ten. Vaultwarden is $5/month flat regardless of team size, with the premium features included. The trade: you operate and back it up.',
+      a: 'Bitwarden Teams and 1Password Business both price per user per month, so the bill grows with the team. Vaultwarden has no per-user fee regardless of team size, with the premium features included. The trade: you operate and back it up.',
     },
     {
       q: 'Is self-hosting passwords safe?',

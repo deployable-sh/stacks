@@ -1,6 +1,6 @@
 # useSend
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=usesend&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=usesend&type=stack)
 
 [useSend](https://usesend.com) (formerly Unsend) - the open-source
 Resend alternative: transactional email API, campaigns, contacts, and
@@ -15,7 +15,7 @@ yours).
 | `usesend` | dashboard + API (Next.js, :3000) | no |
 | `web` | nginx `:5000` -> `usesend:3000` | yes |
 | `broker` | Valkey, noeviction (BullMQ send queue) | no |
-| `db` | Postgres - **managed Postgres on Miget** | no |
+| `db` | Postgres - **managed Postgres on Lyngbak** | no |
 
 ## Prerequisites (the honest list)
 
@@ -31,7 +31,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `usesend`. The
 managed Postgres is provisioned and auto-wired. Required variables:

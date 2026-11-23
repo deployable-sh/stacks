@@ -1,6 +1,6 @@
 # Budibase
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=budibase&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=budibase&type=stack)
 
 [Budibase](https://budibase.com) - open-source low-code platform for
 internal tools, forms, and approval workflows. All-in-one image (embedded
@@ -23,7 +23,7 @@ docker compose up -d --build
 open http://localhost:5000        # create the first admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `budibase` - no
 required variables. Secrets (JWT, MinIO keys, CouchDB credentials)

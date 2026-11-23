@@ -14,7 +14,7 @@ export const openWebui: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Open WebUI: team AI chat with Docker Compose',
   seoDescription:
-    'Deploy Open WebUI - a ChatGPT-style workspace over any OpenAI-compatible API, with RAG, multi-user RBAC, and prompt presets - in one step for $13/month. Pays raw token prices, not per-seat fees.',
+    'Deploy Open WebUI - a ChatGPT-style workspace over any OpenAI-compatible API, with RAG, multi-user RBAC, and prompt presets - in one step. Pays raw token prices, not per-seat fees.',
   keywords: [
     'self-host open webui',
     'open webui docker compose',
@@ -23,12 +23,12 @@ export const openWebui: AppBase = {
     'open webui litellm',
     'team llm workspace',
   ],
-  guideUrl: 'https://miget.com/blog/how-to-self-host-open-webui',
+  guideUrl: 'https://lyngbak.com/blog/how-to-self-host-open-webui',
   related: ['ollama', 'litellm', 'qdrant'],
   intro: [
     'Team AI chat subscriptions charge per seat for what is mostly a UI: ChatGPT Business and Claude Team both land around $25 per user per month before anyone sends a token. Open WebUI is the self-hosted answer - a polished, fast chat workspace over any OpenAI-compatible API, with the team features (accounts, RBAC, shared prompts, document RAG) included.',
     'One container, one volume, one secret. Users sign up (first account is admin, the rest need approval), upload documents for retrieval, and chat against whatever models you connect. No GPU involved - models run at your API providers.',
-    'The strongest deployment pairs it with this catalogue’s litellm gateway: every provider behind one base URL, per-team budgets on virtual keys, and this UI in front. A 10-person team pays raw token prices plus $13/month - versus ~$250/month in seats before usage.',
+    'The strongest deployment pairs it with this catalogue’s litellm gateway: every provider behind one base URL, per-team budgets on virtual keys, and this UI in front. A 10-person team pays raw token prices plus the compute the stack reserves - versus ~$250/month in seats before usage.',
   ],
   features: [
     'ChatGPT-style UI over any OpenAI-compatible endpoint',
@@ -53,7 +53,7 @@ export const openWebui: AppBase = {
   faq: [
     {
       q: 'How does this compare to ChatGPT Business or Claude Team?',
-      a: 'Both charge ~$25/seat/month ($20 annual) - $250/month for ten people, before usage. Open WebUI + LiteLLM pays raw API token prices with no seat fee: for typical internal usage that is a fraction of the subscription cost, and you choose models per conversation.',
+      a: 'Both charge per seat per month (less on annual billing), before usage, so ten people means ten seats. Open WebUI + LiteLLM pays raw API token prices with no seat fee: for typical internal usage that is a fraction of the subscription cost, and you choose models per conversation.',
     },
     {
       q: 'Does it need Ollama or a GPU?',

@@ -13,7 +13,7 @@ export const umami: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Umami: privacy-first Google Analytics alternative',
   seoDescription:
-    'Deploy Umami v3 - cookie-free, GDPR-friendly web analytics with a 2 KB script - in one step with a managed Postgres. Unlimited websites and events at a flat price; compare vs Plausible and Fathom.',
+    'Deploy Umami v3 - cookie-free, GDPR-friendly web analytics with a 2 KB script - in one step with a managed Postgres. Unlimited websites and events, no pageview meter; compare vs Plausible and Fathom.',
   keywords: [
     'self-host umami',
     'umami docker compose',
@@ -24,7 +24,7 @@ export const umami: AppBase = {
   ],
   intro: [
     'Google Analytics became a compliance question; the answer for most sites is privacy-first analytics: no cookies, no cross-site tracking, no consent banner needed, and a dashboard that shows what you actually check - visitors, referrers, pages, countries, events. Umami is the open-source standard of that category.',
-    'This template runs Umami v3 (PostgreSQL-only since v3) as one stateless container on a managed Postgres that Miget provisions and auto-wires. One secret (APP_SECRET), a default admin/umami login to change on first visit, and a ~2 KB script tag for your sites.',
+    'This template runs Umami v3 (PostgreSQL-only since v3) as one stateless container on a managed Postgres that Lyngbak provisions and auto-wires. One secret (APP_SECRET), a default admin/umami login to change on first visit, and a ~2 KB script tag for your sites.',
     'Hosted privacy analytics price per pageview tier and per site. Self-hosted Umami has neither meter: track every site you own, keep the data on your infrastructure, and let the database be the only thing that grows.',
   ],
   features: [
@@ -37,7 +37,7 @@ export const umami: AppBase = {
   ],
   topology: [
     { service: 'umami', role: 'dashboard + collection API (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'APP_SECRET', what: 'signs auth tokens (openssl rand -hex 32)' },
@@ -50,7 +50,7 @@ export const umami: AppBase = {
   faq: [
     {
       q: 'How does self-hosted Umami compare to Plausible or Fathom pricing?',
-      a: 'Plausible starts at $9/month for one site and 10k pageviews; Fathom at $15/month for 100k; Umami Cloud at $20/month for 1M events. This stack is $13/month flat with no site, pageview, or event caps - and the visitor data never leaves your infrastructure.',
+      a: 'Plausible’s entry plan covers one site and 10k pageviews, Fathom’s 100k, Umami Cloud’s 1M events - all priced by tier. This stack has no site, pageview, or event caps - and the visitor data never leaves your infrastructure.',
     },
     {
       q: 'Do I still need a cookie consent banner?',

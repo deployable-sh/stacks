@@ -1,6 +1,6 @@
 # Node-RED
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=node-red&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=node-red&type=stack)
 
 [Node-RED](https://nodered.org) - the OpenJS Foundation's flow-based
 automation tool: wire APIs, webhooks, MQTT, schedules, and devices
@@ -21,7 +21,7 @@ docker compose up -d --build
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `node-red`. Required
 variable: **`NODERED_PASSWORD_HASH`** (bcrypt - one docker run command,
@@ -30,5 +30,5 @@ the `/data` volume; install extra nodes from the palette as usual.
 
 Node-RED or n8n? Node-RED for device/MQTT/webhook wiring and the
 engineering crowd; n8n (also here, in queue mode) for SaaS-integration
-automation with credentials management. Different ecosystems, both
-flat-priced.
+automation with credentials management. Different ecosystems, both in
+this catalogue.

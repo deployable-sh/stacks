@@ -1,6 +1,6 @@
 # Dify
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=dify&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=dify&type=stack)
 
 [Dify](https://dify.ai) - the LLM application platform: a visual builder
 for chatbots, agents, and workflows, with built-in RAG, model management,
@@ -25,7 +25,7 @@ docker compose up -d --build
 open http://localhost:5000 # first visit creates the admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `dify`. Required
 variables: the seven secrets in `.env.example`. First visit to the

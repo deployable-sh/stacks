@@ -13,7 +13,7 @@ export const infisical: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Infisical: open-source secrets management',
   seoDescription:
-    'Deploy Infisical - secrets with environments, versioning, dynamic secrets, and machine identities on a managed Postgres - for $25/month flat. Infisical Cloud charges $18 per identity; Vault costs four figures.',
+    'Deploy Infisical - secrets with environments, versioning, dynamic secrets, and machine identities on a managed Postgres. Infisical Cloud charges per identity; hosted Vault adds per-client fees.',
   keywords: [
     'self-host infisical',
     'infisical docker compose',
@@ -24,7 +24,7 @@ export const infisical: AppBase = {
   ],
   intro: [
     'Secrets sprawl is how incidents start: API keys in CI variables, .envs in Slack, tokens nobody rotated. Infisical is the open-source consolidation point - projects with environments, versioned secrets with point-in-time recovery, references, dynamic secrets, and machine identities for non-human consumers.',
-    'The pricing landscape makes self-hosting pointed: Infisical Cloud Pro is $18 per identity per month and machines count as identities - a dozen services and runners is real money. HashiCorp’s hosted Vault runs four figures for production. This stack is $25 flat: stateless container, managed Postgres, noeviction Valkey, auto-migrations.',
+    'The pricing landscape makes self-hosting pointed: Infisical Cloud Pro prices per identity per month and machines count as identities - a dozen services and runners is real money. HashiCorp’s hosted Vault prices its production tier plus per-client fees. This stack does not count identities: stateless container, managed Postgres, noeviction Valkey, auto-migrations.',
     'And the consumers are already in your project: inject secrets into the CI runner templates, agents, and apps via the CLI, SDKs, or machine-identity auth - with audit and rotation instead of copy-paste.',
   ],
   features: [
@@ -50,7 +50,7 @@ export const infisical: AppBase = {
   faq: [
     {
       q: 'How does the cost compare to Infisical Cloud or Vault?',
-      a: 'Cloud Pro is $18/identity/month with machines counted - 10 services + 5 humans is $270/month. HCP Vault’s production tier starts around $1,150/month plus per-client fees. This stack is $25 flat with identities uncounted.',
+      a: 'Cloud Pro prices per identity per month with machines counted, so 10 services + 5 humans are 15 billed identities. HCP Vault prices its production tier by the month plus per-client fees. Here identities are uncounted - you pay for the compute the stack reserves.',
     },
     {
       q: 'How do my deployments consume secrets?',

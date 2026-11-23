@@ -1,6 +1,6 @@
 # Supabase (self-hosted)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=supabase&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=supabase&type=stack)
 
 The full [Supabase](https://supabase.com) stack, Postgres (supabase
 image with extensions), Auth (GoTrue), REST (PostgREST), Realtime,
@@ -27,7 +27,7 @@ docker compose up -d --build
 open http://localhost:5000       # Studio via Kong (dashboard basic auth)
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Required variables are the
 secrets: `POSTGRES_PASSWORD`, `JWT_SECRET`, `ANON_KEY`,

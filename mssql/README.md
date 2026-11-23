@@ -1,6 +1,6 @@
 # Microsoft SQL Server
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mssql&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mssql&type=stack)
 
 Official [SQL Server on Linux](https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker)
 container (SQL Server 2025), **Express edition by default** - the edition
@@ -26,7 +26,7 @@ cp .env.example .env && docker compose up -d
 sqlcmd -S localhost,1433 -U sa -P "$MSSQL_SA_PASSWORD" -C -Q "SELECT @@VERSION"
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `mssql`. Required
 variables: **`ACCEPT_EULA=Y`** (explicit EULA acceptance) and

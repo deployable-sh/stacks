@@ -57,7 +57,7 @@ export const searxng: AppBase = {
     },
     {
       q: 'Why set SEARXNG_SECRET explicitly?',
-      a: 'If you do not set it, SearXNG generates a new secret on each restart, which resets sessions. Setting it (a long random string) keeps the instance stable across redeploys on Miget.',
+      a: 'If you do not set it, SearXNG generates a new secret on each restart, which resets sessions. Setting it (a long random string) keeps the instance stable across redeploys on Lyngbak.',
     },
   ],
 };

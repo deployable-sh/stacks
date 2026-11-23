@@ -1,6 +1,6 @@
 # Buzz
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=buzz&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=buzz&type=stack)
 
 [Buzz](https://github.com/block/buzz) - a self-hosted workspace where humans and
 AI agents share the same rooms. Under the hood it is a Nostr relay: every
@@ -18,8 +18,8 @@ relay gets the invite landing page, not a workspace.
 | Service | Role | Public |
 |---|---|---|
 | `relay` | Nostr relay (WebSocket) + REST + git hosting + invite page (`:5000`) | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
-| `cache` | Valkey - pubsub fan-out and rate-limit counters, **managed on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
+| `cache` | Valkey - pubsub fan-out and rate-limit counters, **managed on Lyngbak** | no |
 | `blob` | MinIO - media and git pack objects, bucket pre-created by `blob-init` | no |
 
 Search is Postgres full-text; the relay needs no separate search engine. The
@@ -37,7 +37,7 @@ The relay comes up on `ws://localhost:5000`. Point the desktop app at it with
 `http://localhost:5000/_liveness` (health port `8080` inside the container) and
 a browser hitting `http://localhost:5000/` are the quick "is it alive" checks.
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `buzz`. Managed Postgres and
 managed Valkey are provisioned and auto-wired, and every secret

@@ -1,8 +1,8 @@
 # SFTPGo
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=sftpgo&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=sftpgo&type=stack)
 
-[SFTPGo](https://sftpgo.com) - the upload portal for **Miget Buckets**:
+[SFTPGo](https://sftpgo.com) - the upload portal for **Lyngbak Buckets**:
 create users whose storage IS an S3 bucket (custom endpoint, path-style,
 optional key prefix per user), give outsiders share-upload links, and
 optionally front it all with SFTP or WebDAV. AGPL Go binary, ~50 MB.
@@ -14,13 +14,13 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000/web/admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `sftpgo`. Required
 variable: **`ADMIN_PASSWORD`** (admin at `/web/admin`; end users get
 `/web/client`).
 
-Wiring a user to a Miget bucket (admin UI > Users > filesystem):
+Wiring a user to a Lyngbak bucket (admin UI > Users > filesystem):
 provider **AWS S3 (compatible)**, your bucket name, the bucket's S3
 endpoint, access/secret keys, **force path style: on**, and optionally a
 key prefix to confine the user to a folder. The user's web client,

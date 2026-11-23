@@ -1,6 +1,6 @@
 # Temporal
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=temporal&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=temporal&type=stack)
 
 [Temporal](https://temporal.io) - durable execution: write workflows as
 ordinary code and Temporal makes them crash-proof, with automatic
@@ -15,7 +15,7 @@ it remains the simplest self-host, and this template marks it honestly).
 |---|---|---|
 | `temporal` | server (frontend gRPC :7233) | no |
 | `ui` | web UI (`:5000`) | yes |
-| `db` | Postgres (two databases) - **managed Postgres on Miget** | no |
+| `db` | Postgres (two databases) - **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -24,7 +24,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `temporal`. The
 managed Postgres has a single role, so once - via the database shell -

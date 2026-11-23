@@ -53,7 +53,7 @@ export const convex: AppBase = {
   faq: [
     {
       q: 'Is self-hosted Convex the same as Convex Cloud?',
-      a: 'The core engine is: reactive queries, mutations, actions, scheduler, dashboard. Cloud adds multi-deployment management, preview deploys, and operational SLAs, priced per developer ($25/dev/month on Pro). Self-hosting trades those for a flat infrastructure price and full data ownership.',
+      a: 'The core engine is: reactive queries, mutations, actions, scheduler, dashboard. Cloud adds multi-deployment management, preview deploys, and operational SLAs, priced per developer on Pro. Self-hosting trades those for an infrastructure-only bill and full data ownership.',
     },
     {
       q: 'Why does this template have nginx proxies?',

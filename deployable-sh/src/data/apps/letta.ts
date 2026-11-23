@@ -13,7 +13,7 @@ export const letta: AppBase = {
   status: 'experimental',
   seoTitle: 'Self-host Letta (MemGPT): the agent server with memory',
   seoDescription:
-    'Deploy Letta - the MemGPT-lineage agent server where agents persist with self-editing memory - in one step with a pgvector Postgres for $25/month. Honest caveats included.',
+    'Deploy Letta - the MemGPT-lineage agent server where agents persist with self-editing memory - in one step with a pgvector Postgres. Honest caveats included.',
   keywords: [
     'self-host letta',
     'memgpt self-hosted',
@@ -25,7 +25,7 @@ export const letta: AppBase = {
   intro: [
     'MemGPT introduced the idea that stuck: agents managing their own memory - editing what they know, paging context in and out. Letta is that research grown into an agent server: agents are server-side entities with persistent, self-editing memory, and your apps converse with them over a REST API.',
     'This template runs the pinned server image on a pgvector Postgres (required), behind an SSE-friendly proxy with password auth. The hosted ADE (Letta’s agent development environment) connects to your server over HTTPS for visual agent building.',
-    'The experimental badge is earned honestly: upstream states the Docker image is no longer their primary supported surface (their push is Letta Cloud at $20/month+). It works today, the image is pinned, and the page says exactly this - because finding out from a changelog is worse.',
+    'The experimental badge is earned honestly: upstream states the Docker image is no longer their primary supported surface (their push is Letta Cloud). It works today, the image is pinned, and the page says exactly this - because finding out from a changelog is worse.',
   ],
   features: [
     'Server-side agents with self-editing persistent memory',

@@ -1,6 +1,6 @@
 # Apache Superset
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=superset&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=superset&type=stack)
 
 [Superset](https://superset.apache.org) - the Apache BI platform:
 dashboards, the no-code chart builder, SQL Lab, and alerts/reports, over
@@ -15,7 +15,7 @@ a managed Postgres, with a noeviction Valkey for queues and caches.
 | `worker` / `beat` | async queries, thumbnails, scheduled reports | no |
 | `init` | migrations + admin bootstrap (idempotent), then idles | no |
 | `broker` | Valkey, noeviction | no |
-| `db` | Postgres metadata - **managed Postgres on Miget** | no |
+| `db` | Postgres metadata - **managed Postgres on Lyngbak** | no |
 
 The dict-style config Superset needs (Celery, caches) is baked into a
 small `superset_config.py` (the officially documented pattern) that
@@ -28,7 +28,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # admin / ADMIN_PASSWORD
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `superset`. The
 managed Postgres is provisioned and auto-wired. Required variables:
@@ -40,4 +40,4 @@ catalogue's `clickhouse`, `timescaledb`, `mssql`, `mariadb-galera` and
 friends are all reachable directly. Metabase or Superset? Metabase for
 self-serve simplicity; Superset for SQL-heavy teams, fine-grained
 charting, and dashboard-as-product work. Both are here - taste the
-difference for $25-49/month.
+difference.

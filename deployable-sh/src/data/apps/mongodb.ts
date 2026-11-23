@@ -7,7 +7,7 @@ export const mongodb: AppBase = {
   upstreamUrl: 'https://www.mongodb.com',
   license: 'SSPL-1.0',
   licenseTier: 'network',
-  licenseNote: 'mongo:8.0 — targets DBaaS resellers',
+  licenseNote: 'mongo:8.0 - targets DBaaS resellers',
   tagline:
     '3-node MongoDB 8 replica set (rs0) on the stock image - self-initiating, internal-only, Atlas-shaped without the Atlas bill.',
   category: 'Databases',
@@ -49,7 +49,7 @@ export const mongodb: AppBase = {
   faq: [
     {
       q: 'How much cheaper is this than MongoDB Atlas?',
-      a: 'Atlas M10 - its smallest dedicated tier - runs about $57/month for one 2 GB node-equivalent cluster. This 3-member replica set fits the 4 GiB Miget hobby plan at $25/month flat, with capacity left for the apps that use it.',
+      a: 'Atlas prices dedicated clusters by tier; M10, its smallest, is one 2 GB node-equivalent cluster. This 3-member replica set fits a 4 GiB plan, with capacity left for the apps that use it.',
     },
     {
       q: 'Why a replica set instead of a single mongod?',
@@ -57,7 +57,7 @@ export const mongodb: AppBase = {
     },
     {
       q: 'How do applications connect?',
-      a: 'From the same Miget project: mongodb://mongo-1:27017,mongo-2:27017,mongo-3:27017/?replicaSet=rs0. Listing all members lets the driver discover the topology and fail over automatically.',
+      a: 'From the same Lyngbak project: mongodb://mongo-1:27017,mongo-2:27017,mongo-3:27017/?replicaSet=rs0. Listing all members lets the driver discover the topology and fail over automatically.',
     },
     {
       q: 'Is it safe to run MongoDB without authentication?',

@@ -1,10 +1,10 @@
 # Redpanda Cluster
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=redpanda&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=redpanda&type=stack)
 
 3-broker [Redpanda](https://redpanda.com) cluster (Kafka-compatible, no
 ZooKeeper/JVM) with Redpanda Console, deployable locally with plain Docker
-Compose or to [Miget](https://miget.com) as a compose stack.
+Compose or to [Lyngbak](https://lyngbak.com) as a compose stack.
 
 ## Topology
 
@@ -20,8 +20,8 @@ persistent volume at `/var/lib/redpanda/data`.
 
 - `compose.yaml`, portable Compose file; works with plain `docker compose up`.
   Brokers run the stock Redpanda image; per-node start flags live in each
-  service's `command:` (Miget forwards it as container args)
-- `compose.miget.yaml`, Miget overrides (RAM, privacy, disk sizes), auto-layered by Miget
+  service's `command:` (Lyngbak forwards it as container args)
+- `compose.miget.yaml`, Lyngbak overrides (RAM, privacy, disk sizes), auto-layered by Lyngbak
 
 ## Local
 
@@ -30,7 +30,7 @@ docker compose up -d
 open http://localhost:5000     # Redpanda Console
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Apps in the same project use:
 

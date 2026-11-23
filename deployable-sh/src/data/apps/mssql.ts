@@ -14,7 +14,7 @@ export const mssql: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Microsoft SQL Server: Express edition with Docker Compose',
   seoDescription:
-    'Deploy SQL Server 2025 (Linux container, Express edition - free production license, 50 GB per database) in one step for $13/month. The official Microsoft image, internal-only.',
+    'Deploy SQL Server 2025 (Linux container, Express edition - free production license, 50 GB per database) in one step. The official Microsoft image, internal-only.',
   keywords: [
     'sql server docker compose',
     'mssql self-hosted',
@@ -55,7 +55,7 @@ export const mssql: AppBase = {
     },
     {
       q: 'How does this compare to Azure SQL Database pricing?',
-      a: 'Azure SQL meters compute (DTUs or vCores) plus storage per database, around the clock for always-on workloads. This stack is $13/month flat on a 2 GiB plan - and the same plan still hosts the app that talks to it. For Express-sized workloads the difference is roughly an order of magnitude.',
+      a: 'Azure SQL meters compute (DTUs or vCores) plus storage per database, around the clock for always-on workloads. This stack fits a 2 GiB plan - and the same plan still hosts the app that talks to it.',
     },
     {
       q: 'Can I bring my own Standard or Enterprise license?',
@@ -63,11 +63,11 @@ export const mssql: AppBase = {
     },
     {
       q: 'How do my apps connect?',
-      a: 'From the same Miget project: Server=mssql,1433 with the sa credentials (or better, an app login you create on first boot via MSSQL_DB/MSSQL_USER/MSSQL_PASSWORD). The instance is private with no ingress route - exactly how a database should live.',
+      a: 'From the same Lyngbak project: Server=mssql,1433 with the sa credentials (or better, an app login you create on first boot via MSSQL_DB/MSSQL_USER/MSSQL_PASSWORD). The instance is private with no ingress route - exactly how a database should live.',
     },
     {
       q: 'Why is there no arm64 image?',
-      a: 'Microsoft only builds SQL Server containers for x86-64, and the old arm64 workaround (Azure SQL Edge) was retired in September 2025. If your platform nodes are amd64 - as Miget standard plans are - this is a non-issue.',
+      a: 'Microsoft only builds SQL Server containers for x86-64, and the old arm64 workaround (Azure SQL Edge) was retired in September 2025. If your platform nodes are amd64 - as Lyngbak standard plans are - this is a non-issue.',
     },
   ],
 };

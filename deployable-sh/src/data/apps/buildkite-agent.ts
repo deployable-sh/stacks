@@ -13,7 +13,7 @@ export const buildkiteAgent: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host a Buildkite agent with Docker Compose',
   seoDescription:
-    'Deploy a Buildkite agent in one step - official image, one token, jobs on your own flat-price compute. The cleanest self-hosted CI runner there is.',
+    'Deploy a Buildkite agent in one step - official image, one token, jobs on your own compute. The cleanest self-hosted CI runner there is.',
   keywords: [
     'buildkite agent docker',
     'buildkite self-hosted',
@@ -33,7 +33,7 @@ export const buildkiteAgent: AppBase = {
     'Queue targeting via tags (queue=miget)',
     'Replicas = parallel agents, independently pulling jobs',
     'MIT-licensed agent; SaaS control plane does the orchestration',
-    'Unmetered build minutes on your flat plan',
+    'Unmetered build minutes on your own compute',
   ],
   topology: [
     { service: 'agent', role: 'Buildkite agent, outbound to buildkite.com', isPublic: 'no - no ingress needed' },

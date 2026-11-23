@@ -13,7 +13,7 @@ export const keycloak: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Keycloak: OIDC/SAML identity server with Docker Compose',
   seoDescription:
-    'Deploy Keycloak - open-source identity and access management with OIDC, SAML, social login and user federation - in one step, backed by a managed Postgres. The flat-price Auth0 alternative.',
+    'Deploy Keycloak - open-source identity and access management with OIDC, SAML, social login and user federation - in one step, backed by a managed Postgres. The self-hosted Auth0 alternative.',
   keywords: [
     'self-host keycloak',
     'keycloak docker compose',
@@ -24,7 +24,7 @@ export const keycloak: AppBase = {
   ],
   intro: [
     'Keycloak is the heavyweight champion of open-source identity: full OIDC and SAML, social logins, user federation (LDAP/AD), fine-grained authorization, admin console, and two decades of enterprise hardening via Red Hat. It is what you deploy when per-MAU pricing on Auth0 or Clerk stops being funny.',
-    'This template runs Keycloak in production mode (start, not start-dev) backed by a managed Postgres that Miget provisions and wires automatically - host, port, credentials all injected. TLS terminates at the platform ingress with forwarded headers trusted, so issuer URLs come out as your https domain, which is exactly what OIDC clients require.',
+    'This template runs Keycloak in production mode (start, not start-dev) backed by a managed Postgres that Lyngbak provisions and wires automatically - host, port, credentials all injected. TLS terminates at the platform ingress with forwarded headers trusted, so issuer URLs come out as your https domain, which is exactly what OIDC clients require.',
     'All state lives in Postgres; the Keycloak pod itself is stateless and restarts clean. Two variables (bootstrap admin username/password) and you have an identity provider.',
   ],
   features: [
@@ -37,7 +37,7 @@ export const keycloak: AppBase = {
   ],
   topology: [
     { service: 'keycloak', role: 'identity server, production mode (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'KC_ADMIN_USERNAME / KC_ADMIN_PASSWORD', what: 'bootstrap admin, applied on first start against an empty database' },
@@ -50,7 +50,7 @@ export const keycloak: AppBase = {
   faq: [
     {
       q: 'How does self-hosted Keycloak compare to Auth0 pricing?',
-      a: 'Auth0’s paid plans price per monthly active user and climb steeply past the entry tiers. Keycloak on this template is $25/month (4 GiB hobby plan) or $43/month Professional, flat, for unlimited users, realms, and clients. The trade is operating it yourself - which this template reduces to a deploy.',
+      a: 'Auth0’s paid plans price per monthly active user and climb steeply past the entry tiers. Keycloak on this template has no per-user pricing: unlimited users, realms, and clients, and you pay for the compute it reserves. The trade is operating it yourself - which this template reduces to a deploy.',
     },
     {
       q: 'Is this production-mode Keycloak or a dev toy?',

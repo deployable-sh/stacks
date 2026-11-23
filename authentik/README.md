@@ -1,6 +1,6 @@
 # authentik
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=authentik&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=authentik&type=stack)
 
 [authentik](https://goauthentik.io) - the modern open-source identity
 provider: OIDC, SAML, LDAP, SCIM, proxy auth, and visually-designed
@@ -14,7 +14,7 @@ runs everything on Postgres.
 |---|---|---|
 | `server` | authentik UI + APIs + flows (`:5000`) | yes |
 | `worker` | background tasks, outposts orchestration | no |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -23,7 +23,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000/if/flow/initial-setup/
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `authentik`. The
 managed Postgres is provisioned and auto-wired (sslmode=require).

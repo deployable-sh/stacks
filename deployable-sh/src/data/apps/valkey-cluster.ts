@@ -10,7 +10,7 @@ export const valkeyCluster: AppBase = {
   tagline: 'Sharded, horizontally-scaled Valkey - 3 master shards + 3 replicas, keyspace partitioned. BSD.',
   category: 'Caches & Key-Value',
   status: 'experimental',
-  seoTitle: 'Self-host Valkey Cluster (sharded) on Miget',
+  seoTitle: 'Self-host Valkey Cluster (sharded) on Lyngbak',
   seoDescription:
     'Deploy Valkey Cluster - 6 nodes (3 masters + 3 replicas) with the keyspace sharded and a one-shot init that forms the cluster. BSD-licensed, Redis-protocol compatible, for scaling beyond one node.',
   keywords: [
@@ -19,11 +19,11 @@ export const valkeyCluster: AppBase = {
     'valkey sharding',
     'redis cluster alternative bsd',
     'valkey horizontal scaling',
-    'valkey cluster miget',
+    'valkey cluster lyngbak',
   ],
   intro: [
     'Valkey Cluster shards the keyspace across multiple master nodes for horizontal scale - the same design as Redis Cluster, BSD-licensed and Redis-protocol compatible. This template runs six nodes (three masters + three replicas) and a one-shot init that forms the cluster.',
-    'Nodes announce their service hostname so clients and redirects use DNS instead of raw pod IPs; the forming init is idempotent. Use it when a single node`s RAM or throughput is not enough.',
+    'Nodes announce their service hostname so clients and redirects use DNS instead of raw pod IPs; the forming init is idempotent. Use it when a single node’s RAM or throughput is not enough.',
     'For failover of a single dataset without sharding, valkey-sentinel is simpler; for one node, use valkey. Existing Redis Cluster client libraries work unchanged.',
   ],
   features: [

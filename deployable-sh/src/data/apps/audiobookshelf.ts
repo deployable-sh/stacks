@@ -19,12 +19,12 @@ export const audiobookshelf: AppBase = {
     'audible alternative self-hosted',
     'self-hosted audiobook server',
     'podcast server self-hosted',
-    'audiobookshelf miget',
+    'audiobookshelf lyngbak',
   ],
   intro: [
     'AudioBookshelf is a self-hosted server for audiobooks and podcasts: a clean web player, native iOS and Android apps with offline downloads and progress sync, multi-user libraries, bookmarks, sleep timers, and built-in podcast search and auto-download. A single container with an embedded SQLite database.',
-    'PORT moves it straight onto Miget’s public port - no wrapper, no external database, nothing else to run. Point it at your audio on the library volumes and it scans, organizes, and serves them.',
-    'It is the antidote to renting your listening: Audible licenses you access that can be revoked, and podcast apps upsell subscriptions. AudioBookshelf serves a library you own, to every device, for the price of one small plan.',
+    'PORT moves it straight onto Lyngbak’s public port - no wrapper, no external database, nothing else to run. Point it at your audio on the library volumes and it scans, organizes, and serves them.',
+    'It is the antidote to renting your listening: Audible licenses you access that can be revoked, and podcast apps upsell subscriptions. AudioBookshelf serves a library you own, to every device, for the price of a small amount of compute.',
   ],
   features: [
     'Audiobooks and podcasts in one server',
@@ -48,7 +48,7 @@ export const audiobookshelf: AppBase = {
   faq: [
     {
       q: 'What does this save vs Audible?',
-      a: 'Audible is about $14.95/month for one credit, and you only license listening rights that can change. AudioBookshelf is one ~$13/month plan serving a library you own outright, across every device.',
+      a: 'Audible is a monthly subscription for one credit, and you only license listening rights that can change. AudioBookshelf is one small deployment serving a library you own outright, across every device.',
     },
     {
       q: 'Does it handle podcasts too?',

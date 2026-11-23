@@ -25,7 +25,7 @@ export const rabbitmq: AppBase = {
   intro: [
     'RabbitMQ remains the workhorse message broker: AMQP 0-9-1, mature client libraries in every language, and (since 4.x) quorum queues as the default path to real high availability. This template runs a 3-node cluster that forms itself on first boot via classic-config peer discovery - no manual join commands.',
     'Each node keeps its state on its own persistent volume. The first node serves the management UI publicly; the other two stay private. Declare your queues as quorum queues and any single node can fail without losing messages or availability.',
-    'Apps in the same project connect over AMQP at amqp://rmq-1:5672 (any node works). At 1 GiB per node, the whole HA cluster is light enough to fit a $25/month plan with room to spare.',
+    'Apps in the same project connect over AMQP at amqp://rmq-1:5672 (any node works). At 1 GiB per node, the whole HA cluster is light enough to fit a 4 GiB plan with room to spare.',
   ],
   features: [
     'RabbitMQ 4.x with quorum queues - replicated, Raft-backed HA queues',
@@ -48,7 +48,7 @@ export const rabbitmq: AppBase = {
   faq: [
     {
       q: 'How much does self-hosting RabbitMQ cost compared to CloudAMQP?',
-      a: 'This 3-node HA cluster fits the 4 GiB Miget hobby plan at $25/month flat. A comparable dedicated 3-node HA cluster on CloudAMQP costs an order of magnitude more; shared plans are cheaper but throttled and multi-tenant.',
+      a: 'This 3-node HA cluster fits a 4 GiB plan. CloudAMQP prices dedicated clusters by size and node count; shared plans are cheaper but throttled and multi-tenant.',
     },
     {
       q: 'Are quorum queues enabled?',
@@ -60,7 +60,7 @@ export const rabbitmq: AppBase = {
     },
     {
       q: 'How do applications connect?',
-      a: 'From apps in the same Miget project: amqp://user:pass@rmq-1:5672 (any node accepts connections). For resilience, configure your client with all three hosts. AMQP is never exposed publicly - only the management UI gets a domain.',
+      a: 'From apps in the same Lyngbak project: amqp://user:pass@rmq-1:5672 (any node accepts connections). For resilience, configure your client with all three hosts. AMQP is never exposed publicly - only the management UI gets a domain.',
     },
   ],
 };

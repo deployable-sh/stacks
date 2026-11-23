@@ -1,6 +1,6 @@
 # Beszel
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=beszel&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=beszel&type=stack)
 
 [Beszel](https://beszel.dev) - a lightweight server monitoring hub: CPU,
 memory, disk, network, temperatures, and Docker container stats, with
@@ -13,7 +13,7 @@ under 256 MB.
 This template deploys the **hub** - the dashboard and database. Monitoring
 data comes from **agents** you install on the machines you actually want
 to watch (your own VPS, bare-metal, or home server). An agent running
-inside a Miget container would only see its own sandbox, not a real host,
+inside a Lyngbak container would only see its own sandbox, not a real host,
 so agents are **not** deployed here - install them where the workloads
 run and point them at this hub.
 
@@ -30,7 +30,7 @@ docker compose up -d --build
 open http://localhost:5000      # create the admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `beszel`. After first
 deploy set **`APP_URL`** to the app's https domain. Create the admin
@@ -39,5 +39,5 @@ to get its install command and run that agent on the target machine - it
 dials back to this hub.
 
 Datadog and friends bill per host per month and meter retention; Beszel
-is one tiny ~$5/month plan watching as many of your machines as you like,
+is one tiny stack watching as many of your machines as you like,
 with the data on your own infrastructure. MIT-licensed.

@@ -24,7 +24,7 @@ export const wordpress: AppBase = {
     'cheap wordpress hosting',
     'wordpress hosting price',
   ],
-  guideUrl: 'https://miget.com/blog/wordpress-docker-compose',
+  guideUrl: 'https://lyngbak.com/blog/wordpress-docker-compose',
   intro: [
     'WordPress needs no introduction - it needs decent hosting. The hosted offerings gate the interesting parts: WordPress.com only allows plugins from its $25/month Business tier, WP Engine meters visits. Self-hosted WordPress is just WordPress: every plugin, every theme, your files.',
     'This template runs the official image behind a thin nginx proxy (the Apache variant listens on :80, the platform publishes :5000) with the X-Forwarded-Proto handling already wired, so https behind the platform’s TLS ingress works without the classic redirect loop. The MySQL container is deployed and connected automatically.',
@@ -41,7 +41,7 @@ export const wordpress: AppBase = {
   topology: [
     { service: 'wordpress', role: 'WordPress + Apache (:80)', isPublic: 'no' },
     { service: 'web', role: 'nginx :5000 -> wordpress:80', isPublic: 'yes' },
-    { service: 'db', role: 'MySQL 8 container (local and on Miget)', isPublic: 'no' },
+    { service: 'db', role: 'MySQL 8 container (local and on Lyngbak)', isPublic: 'no' },
   ],
   requiredVars: [],
   ramMiB: 2048,
@@ -52,7 +52,7 @@ export const wordpress: AppBase = {
   faq: [
     {
       q: 'How does this compare to WordPress.com or WP Engine?',
-      a: 'WordPress.com only allows plugin installs from the Business tier ($25/month annual, $40 monthly); WP Engine starts at $30/month with a 25k visit cap. This stack is $25/month with no caps and root-level freedom - with the MySQL database bundled into the stack, nothing extra to wire up.',
+      a: 'WordPress.com only allows plugin installs from the Business tier; WP Engine’s entry plan caps visits at 25k. This stack has no caps and root-level freedom - with the MySQL database bundled into the stack, nothing extra to wire up.',
     },
     {
       q: 'Do plugin and core updates work from the admin UI?',

@@ -13,7 +13,7 @@ export const hasura: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Hasura v2: instant GraphQL over Postgres',
   seoDescription:
-    'Deploy Hasura v2 CE - instant GraphQL APIs with permissions, subscriptions, and event triggers over a managed Postgres - for $13/month. No per-model pricing.',
+    'Deploy Hasura v2 CE - instant GraphQL APIs with permissions, subscriptions, and event triggers over a managed Postgres. No per-model pricing.',
   keywords: [
     'self-host hasura',
     'hasura docker compose',
@@ -24,7 +24,7 @@ export const hasura: AppBase = {
   ],
   intro: [
     'Hasura’s trick still lands a decade in: point it at Postgres, track your tables, and you have a production GraphQL API - queries, mutations, and live subscriptions - with row-level permissions, remote schemas, and event triggers. No resolvers written, no N+1 hand-wringing.',
-    'This template ships v2 CE deliberately: it is the Apache-2.0, self-hosted product - one stateless container on the managed Postgres (metadata and default source in one URL). Hasura’s newer DDN/v3 is cloud-first and priced per active model, which makes the v2-self-host math pointed: a 30-table API with traffic costs $150/month there and $13 here.',
+    'This template ships v2 CE deliberately: it is the Apache-2.0, self-hosted product - one stateless container on the managed Postgres (metadata and default source in one URL). Hasura’s newer DDN/v3 is cloud-first and priced per active model, which makes the v2-self-host math pointed: a 30-table API with traffic pays for every active model there, and nothing per model here.',
     'It completes the backend lane: Postgres-native like the supabase template, but as a layer over databases you already have - including, by service name, every Postgres-family stack in your project.',
   ],
   features: [
@@ -37,7 +37,7 @@ export const hasura: AppBase = {
   ],
   topology: [
     { service: 'hasura', role: 'GraphQL engine + console (:5000)', isPublic: 'yes (admin secret)' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [{ name: 'HASURA_ADMIN_SECRET', what: 'gates the console and admin APIs' }],
   ramMiB: 2048,
@@ -47,7 +47,7 @@ export const hasura: AppBase = {
   faq: [
     {
       q: 'Why v2 instead of Hasura DDN (v3)?',
-      a: 'v2 CE is the self-hosted, Apache-2.0 product with years of production mileage; DDN is the cloud-first successor priced at $5 per active model per month - real money for any non-trivial schema. When DDN’s self-host story matures, the calculus gets revisited; today v2 is the honest ship.',
+      a: 'v2 CE is the self-hosted, Apache-2.0 product with years of production mileage; DDN is the cloud-first successor priced per active model per month - real money for any non-trivial schema. When DDN’s self-host story matures, the calculus gets revisited; today v2 is the honest ship.',
     },
     {
       q: 'How do clients authenticate?',

@@ -7,12 +7,12 @@ export const parseable: AppBase = {
   upstreamUrl: 'https://www.parseable.com',
   license: 'AGPL-3.0',
   licenseTier: 'network',
-  tagline: 'A single-binary log lake on object storage - lean, S3-native, SQL-queryable, for $5/month.',
+  tagline: 'A single-binary log lake on object storage - lean, S3-native, SQL-queryable.',
   category: 'Monitoring & Analytics',
   status: 'stable',
   seoTitle: 'Self-host Parseable: S3-native log lake',
   seoDescription:
-    'Deploy Parseable - a lean single-binary log lake that stores compressed Parquet on Miget Buckets and queries with SQL - for $5/month. The lightweight Elasticsearch-logs alternative.',
+    'Deploy Parseable - a lean single-binary log lake that stores compressed Parquet on Lyngbak Buckets and queries with SQL. The lightweight Elasticsearch-logs alternative.',
   keywords: [
     'self-host parseable',
     'parseable docker compose',
@@ -22,13 +22,13 @@ export const parseable: AppBase = {
     'parquet logs object storage',
   ],
   intro: [
-    'Parseable takes the most disciplined position on log storage: ingest over HTTP, write compressed Parquet straight to object storage, query with SQL. No JVM, no cluster, no local index to outgrow - a single Rust binary that treats S3 (Miget Buckets) as the database.',
+    'Parseable takes the most disciplined position on log storage: ingest over HTTP, write compressed Parquet straight to object storage, query with SQL. No JVM, no cluster, no local index to outgrow - a single Rust binary that treats S3 (Lyngbak Buckets) as the database.',
     'It is the leanest entry in the catalogue’s logging lane: 512 MB, one container, and stateless the moment you set the S3 variables (a thin entrypoint switches it to bucket mode, since Parseable starts via subcommand). For teams who want a focused, cheap log lake rather than a full observability platform, this is it.',
     'Ship logs in from Vector, Fluent Bit, OTLP→HTTP, or app SDKs; dashboard and query in the UI.',
   ],
   features: [
     'HTTP log ingest; SQL query; built-in UI',
-    'Compressed Parquet on object storage (Miget Buckets)',
+    'Compressed Parquet on object storage (Lyngbak Buckets)',
     'Stateless with S3 - the bucket is the database',
     'Single Rust binary, ~512 MB, no JVM',
     'Schema-flexible, high-cardinality friendly',
@@ -39,7 +39,7 @@ export const parseable: AppBase = {
   ],
   requiredVars: [
     { name: 'P_PASSWORD', what: 'admin login (with P_USERNAME)' },
-    { name: 'P_S3_* (a Miget Bucket)', what: 'recommended: switches to S3-native mode, stateless storage' },
+    { name: 'P_S3_* (a Lyngbak Bucket)', what: 'recommended: switches to S3-native mode, stateless storage' },
   ],
   ramMiB: 512,
   diskGB: 5,

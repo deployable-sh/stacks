@@ -1,6 +1,6 @@
 # Plausible (Community Edition)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=plausible&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=plausible&type=stack)
 
 [Plausible](https://plausible.io) - privacy-friendly web analytics: a
 lightweight, cookie-free, open-source Google Analytics alternative. A
@@ -13,7 +13,7 @@ self-hosted **Community Edition**.
 - **plausible** - the app (port 5000). A thin wrapper bakes the database
   create/migrate step that Plausible does not run automatically.
 - **clickhouse** - stores the analytics events. Plausible needs
-  ClickHouse and Miget has no managed equivalent, so it runs as a
+  ClickHouse and Lyngbak has no managed equivalent, so it runs as a
   **private** sidecar; a thin wrapper bakes the four tuning configs from
   Plausible's official setup (it otherwise assumes a 16 GB+ box).
 - **db** - managed Postgres for app data (users, sites, settings).
@@ -25,7 +25,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # the first registration becomes the owner
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `plausible`. The
 managed Postgres is provisioned and auto-wired; ClickHouse runs as a
@@ -42,5 +42,5 @@ ClickHouse ~2 GB).
 
 You already have lighter analytics here (umami); Plausible adds funnels,
 goals, and a more polished dashboard. Plausible's own cloud starts at
-$9/month metered by pageviews; self-hosted is one flat plan with your
-visitor data on your own infrastructure. AGPL-3.0.
+$9/month metered by pageviews; self-hosted, traffic is not metered and
+your visitor data stays on your own infrastructure. AGPL-3.0.

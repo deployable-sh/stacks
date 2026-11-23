@@ -13,7 +13,7 @@ export const cognee: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Cognee: remote memory for AI agents',
   seoDescription:
-    'Deploy Cognee - the open-source memory engine: ingest documents, build knowledge graphs + vector indexes, query as agent memory - in one container for $13/month. Apache-2.0, zero sidecars.',
+    'Deploy Cognee - the open-source memory engine: ingest documents, build knowledge graphs + vector indexes, query as agent memory - in one container. Apache-2.0, zero sidecars.',
   keywords: [
     'self-host cognee',
     'cognee docker compose',

@@ -1,6 +1,6 @@
 # Qdrant
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=qdrant&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=qdrant&type=stack)
 
 [Qdrant](https://qdrant.tech) vector database, single container + volume,
 **internal-only** by default (no API key is configured; the project network
@@ -13,7 +13,7 @@ docker compose up -d
 open http://localhost:6333/dashboard
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, no variables, no public
 domain (by design). Apps in the same project connect with:

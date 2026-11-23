@@ -14,7 +14,7 @@ export const supabase: AppBase = {
   status: 'experimental',
   seoTitle: 'Self-host Supabase: the full stack with Docker Compose',
   seoDescription:
-    'Deploy self-hosted Supabase - Postgres with extensions, GoTrue auth, PostgREST, Realtime, Storage, and Studio behind Kong - in one step. No project pausing, no MAU caps, flat monthly price.',
+    'Deploy self-hosted Supabase - Postgres with extensions, GoTrue auth, PostgREST, Realtime, Storage, and Studio behind Kong - in one step. No project pausing, no MAU caps.',
   keywords: [
     'self-host supabase',
     'supabase docker compose',
@@ -23,7 +23,7 @@ export const supabase: AppBase = {
     'supabase without limits',
     'supabase kong gateway',
   ],
-  guideUrl: 'https://miget.com/blog/how-to-self-host-supabase',
+  guideUrl: 'https://lyngbak.com/blog/how-to-self-host-supabase',
   related: ['n8n', 'metabase', 'minio'],
   intro: [
     'Supabase is the open-source Firebase: Postgres at the core, with auth, auto-generated REST APIs, realtime subscriptions, file storage, and a polished Studio dashboard around it. The whole point of it being open source is that you can run it yourself - this template is the official self-hosting compose, adapted to deploy in one step.',
@@ -56,7 +56,7 @@ export const supabase: AppBase = {
   faq: [
     {
       q: 'Why self-host Supabase instead of using supabase.com?',
-      a: 'Control and cost shape: Supabase Cloud Pro is $25/month plus metered compute, egress, storage, and MAUs. Self-hosted has none of those meters - a flat plan, no project pausing, and data that never leaves your infrastructure. The trade: you operate it (updates, backups) yourself.',
+      a: 'Control and cost shape: Supabase Cloud Pro is a monthly base plus metered compute, egress, storage, and MAUs. Self-hosted has none of those meters - no project pausing, and data that never leaves your infrastructure. The trade: you operate it (updates, backups) yourself.',
     },
     {
       q: 'Does supabase-js work against a self-hosted instance?',

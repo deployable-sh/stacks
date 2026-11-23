@@ -1,10 +1,10 @@
-# Miget Compose Templates
+# Lyngbak Compose Templates
 
 Service catalogue of multi-node clusters and backing services, deployable to
-[Miget](https://miget.com) as Compose Stacks, and runnable locally with plain
+[Lyngbak](https://lyngbak.com) as Compose Stacks, and runnable locally with plain
 `docker compose up`.
 
-Each template's README carries a **Deploy to Miget** button for one-click deploy.
+Each template's README carries a **Deploy to Lyngbak** button for one-click deploy.
 
 ## Convention
 
@@ -12,18 +12,18 @@ Every template is a subdirectory with:
 
 - **`compose.yaml`**: portable, vanilla Docker Compose. Works locally with no
   platform tooling.
-- **`compose.miget.yaml`**: Miget platform overrides (RAM, privacy, disk
-  sizes via `x-miget`), auto-layered on top of the base file by Miget at
+- **`compose.miget.yaml`**: Lyngbak platform overrides (RAM, privacy, disk
+  sizes via `x-miget`), auto-layered on top of the base file by Lyngbak at
   detect and deploy time. Plain `docker compose` ignores it.
 - A `README.md` with topology, connection strings, and scaling notes.
 
-When creating a stack on Miget, point it at this repository and set the
+When creating a stack on Lyngbak, point it at this repository and set the
 stack's *path* to the template directory (e.g. `rabbitmq`).
 
 Platform ground rules baked into every template:
 
 - The public HTTP entrypoint of a stack listens on **port 5000** (the only
-  port Miget's ingress reaches); everything else is `private: true`.
+  port Lyngbak's ingress reaches); everything else is `private: true`.
 - One service block per cluster node: nodes need stable identity and their
   own volume, so scale by adding blocks, **not** `replicas`.
 - Per-node named volumes become RWO block PVCs; sizes set in
@@ -104,7 +104,7 @@ Platform ground rules baked into every template:
 | [`roundcube`](roundcube/) | Roundcube webmail over any IMAP (+ nginx proxy), **managed Postgres** | webmail |
 | [`tei`](tei/) | HuggingFace TEI embeddings API on CPU (bge-small) | none (internal) |
 | [`phoenix`](phoenix/) | Arize Phoenix LLM tracing/evals (single container) | web UI (auth) |
-| [`filestash`](filestash/) | Filestash web file manager over **Miget Buckets** (+ proxy) | web UI |
+| [`filestash`](filestash/) | Filestash web file manager over **Lyngbak Buckets** (+ proxy) | web UI |
 | [`sftpgo`](sftpgo/) | SFTPGo S3 upload portal (share-upload links, optional SFTP) | web UI |
 | [`mariadb-galera`](mariadb-galera/) | 3-node MariaDB Galera cluster (official image, bootstrap-once wrapper) | none (internal) |
 | [`minecraft`](minecraft/) | Minecraft Java server (itzg; Paper/Fabric/Forge) | custom TCP port |
@@ -126,7 +126,7 @@ Platform ground rules baked into every template:
 | [`actual`](actual/) | Actual Budget E2EE sync server | web app |
 | [`stirling-pdf`](stirling-pdf/) | Stirling-PDF 50+ PDF tools (login enforced) | web UI |
 | [`node-red`](node-red/) | Node-RED with bcrypt adminAuth enforced at boot | editor (auth) |
-| [`outline`](outline/) | Outline team wiki (stateless: **managed Postgres** + **Miget Buckets**) | web UI |
+| [`outline`](outline/) | Outline team wiki (stateless: **managed Postgres** + **Lyngbak Buckets**) | web UI |
 | [`hasura`](hasura/) | Hasura v2 CE instant GraphQL, **managed Postgres** | API + console |
 | [`typesense`](typesense/) | Typesense instant search (env-only, in-memory) | API (keys) |
 | [`infisical`](infisical/) | Infisical secrets manager, **managed Postgres** | web UI |
@@ -135,7 +135,7 @@ Platform ground rules baked into every template:
 | [`linkwarden`](linkwarden/) | Linkwarden bookmark manager + archiving (+ proxy), **managed Postgres** | web UI |
 | [`penpot`](penpot/) | Penpot design platform (frontend+backend+exporter, + proxy), **managed Postgres** | web UI |
 | [`temporal`](temporal/) | Temporal durable execution + UI, **managed Postgres**, experimental | UI (gRPC internal) |
-| [`openobserve`](openobserve/) | OpenObserve logs/metrics/traces (S3-native → **Miget Buckets**) | web UI + OTLP |
+| [`openobserve`](openobserve/) | OpenObserve logs/metrics/traces (S3-native → **Lyngbak Buckets**) | web UI + OTLP |
 | [`parseable`](parseable/) | Parseable S3-native log lake (single binary) | web UI + ingest |
 | [`mattermost`](mattermost/) | Mattermost team chat, **managed Postgres** | web UI |
 | [`rocketchat`](rocketchat/) | Rocket.Chat team chat (stateless; uses the `mongodb` template) | web UI |
@@ -147,7 +147,7 @@ Platform ground rules baked into every template:
 | [`navidrome`](navidrome/) | Navidrome music streaming server (Subsonic, SQLite) | web player |
 | [`unleash`](unleash/) | Unleash feature flags (LaunchDarkly alternative), **managed Postgres** | flag API + admin |
 | [`docmost`](docmost/) | Docmost collaborative wiki (Confluence/Notion alt), **managed Postgres + Valkey** + Buckets | web UI |
-| [`docker-registry`](docker-registry/) | Private container registry (CNCF Distribution, native :5000, S3 to **Miget Buckets**) | registry API |
+| [`docker-registry`](docker-registry/) | Private container registry (CNCF Distribution, native :5000, S3 to **Lyngbak Buckets**) | registry API |
 | [`owncast`](owncast/) | Owncast live streaming server (RTMP ingest 1935, port-5000 wrapper) | player + admin |
 | [`shlink`](shlink/) | Shlink URL shortener (REST API, GeoIP analytics), **managed Postgres** | redirects + API |
 | [`plane`](plane/) | Plane project management (Jira/Linear alt, community AIO + RabbitMQ + MinIO), **managed Postgres + Valkey** - experimental | web UI |

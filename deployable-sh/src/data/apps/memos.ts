@@ -7,12 +7,12 @@ export const memos: AppBase = {
   upstreamUrl: 'https://usememos.com',
   license: 'MIT',
   licenseTier: 'permissive',
-  tagline: 'The lightweight note hub - markdown thoughts captured in seconds, on your own $5 server.',
+  tagline: 'The lightweight note hub - markdown thoughts captured in seconds, on your own server.',
   category: 'Productivity & PM',
   status: 'stable',
   seoTitle: 'Self-host Memos: lightweight markdown notes',
   seoDescription:
-    'Deploy Memos - quick markdown notes with tags, search, and sharing in a single Go binary on SQLite - for $5/month. 40k-star privacy-first note-taking.',
+    'Deploy Memos - quick markdown notes with tags, search, and sharing in a single Go binary on SQLite. 40k-star privacy-first note-taking.',
   keywords: [
     'self-host memos',
     'memos docker compose',

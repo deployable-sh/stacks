@@ -13,7 +13,7 @@ export const rocketchat: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Rocket.Chat with Docker Compose',
   seoDescription:
-    'Deploy Rocket.Chat - channels, voice/video, an apps marketplace, and omnichannel - in one step, stateless on a MongoDB replica set, for $25/month. The feature-rich open-source team chat.',
+    'Deploy Rocket.Chat - channels, voice/video, an apps marketplace, and omnichannel - in one step, stateless on a MongoDB replica set. The feature-rich open-source team chat.',
   keywords: [
     'self-host rocket.chat',
     'rocketchat docker compose',
@@ -37,7 +37,7 @@ export const rocketchat: AppBase = {
   ],
   topology: [
     { service: 'rocketchat', role: 'server + API (stateless, :5000)', isPublic: 'yes' },
-    { service: 'mongo', role: 'MongoDB replica set - the catalogue’s mongodb template on Miget', isPublic: 'no' },
+    { service: 'mongo', role: 'MongoDB replica set - the catalogue’s mongodb template on Lyngbak', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ROOT_URL', what: 'the app’s https domain' },

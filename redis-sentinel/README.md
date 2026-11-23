@@ -1,6 +1,6 @@
 # Redis Sentinel (HA)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=redis-sentinel&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=redis-sentinel&type=stack)
 
 [Redis Sentinel](https://redis.io/docs/latest/operate/oss_and_stack/management/sentinel/)
 - high availability for Redis with automatic failover. This template runs
@@ -20,7 +20,7 @@ cp .env.example .env && docker compose up -d --build
 redis-cli -p 26379 -a "$REDIS_PASSWORD" sentinel get-master-addr-by-name mymaster
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `redis-sentinel`. All
 six services are **internal-only**. Required variable:
@@ -34,4 +34,4 @@ is routed to whichever node is currently master. Most Redis libraries
 
 For sharding across many nodes instead of failover, use **redis-cluster**.
 For a single node, use **redis**. AWS ElastiCache charges per node for a
-comparable HA setup; this is one flat plan. Redis 8 is AGPL-3.0.
+comparable HA setup; this runs on your own infrastructure. Redis 8 is AGPL-3.0.

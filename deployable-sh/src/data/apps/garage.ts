@@ -13,7 +13,7 @@ export const garage: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Garage: the S3-compatible MinIO successor',
   seoDescription:
-    'Deploy Garage - the actively-maintained S3-compatible object store (single Rust binary, AGPL) with a management web UI - in one step for $25/month. The post-MinIO answer for self-managed S3.',
+    'Deploy Garage - the actively-maintained S3-compatible object store (single Rust binary, AGPL) with a management web UI - in one step. The post-MinIO answer for self-managed S3.',
   keywords: [
     'self-host garage s3',
     'garage object storage docker',
@@ -25,7 +25,7 @@ export const garage: AppBase = {
   intro: [
     'The self-hosted S3 story changed in 2026: MinIO archived its open-source repository in April, its Docker image froze in September 2025 (with an October CVE fix that never shipped), and its console had already been reduced to an object browser. Garage is where the community went - a single static Rust binary from Deuxfleurs, AGPL, releasing steadily, designed for self-hosting from day one.',
     'This template ships Garage v2.3 with the community-standard garage-webui in front (cluster status, buckets, keys, object browsing - more than MinIO’s gutted console offered). Configuration is a baked TOML with secrets in env, and the one-time init - layout plus first bucket and key - is four documented commands in the app shell.',
-    'Same honest scoping as the old minio page: Miget’s native Buckets remain the lower-ops choice for plain storage; Garage is for when you specifically want self-managed S3 with full control.',
+    'Same honest scoping as the old minio page: Lyngbak’s native Buckets remain the lower-ops choice for plain storage; Garage is for when you specifically want self-managed S3 with full control.',
   ],
   features: [
     'Full S3 API: path-style, presigned URLs, every S3 SDK works',

@@ -1,6 +1,6 @@
 # Redis Cluster (sharded)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=redis-cluster&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=redis-cluster&type=stack)
 
 [Redis Cluster](https://redis.io/docs/latest/operate/oss_and_stack/management/scaling/)
 - horizontally-scaled Redis where the keyspace is partitioned across
@@ -22,7 +22,7 @@ cp .env.example .env && docker compose up -d --build
 redis-cli -c -a "$REDIS_PASSWORD" -p 6379 cluster info     # cluster_state:ok
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `redis-cluster`. All
 seven services are **internal-only**; the init forms the cluster once and

@@ -1,6 +1,6 @@
 # Appsmith
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=appsmith&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=appsmith&type=stack)
 
 [Appsmith](https://www.appsmith.com) CE - the open-source low-code builder
 for internal tools: drag-and-drop UI over your databases and APIs, with JS
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000        # create the first admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `appsmith`. No required
 variables, but set **`APPSMITH_ENCRYPTION_PASSWORD`** and

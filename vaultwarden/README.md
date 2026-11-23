@@ -1,6 +1,6 @@
 # Vaultwarden
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=vaultwarden&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=vaultwarden&type=stack)
 
 [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - the
 Bitwarden-compatible server in Rust: the official Bitwarden browser
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `vaultwarden`. After
 first deploy set **`DOMAIN`** to the app's https URL (e.g.

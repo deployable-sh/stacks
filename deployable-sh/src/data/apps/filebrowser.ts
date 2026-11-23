@@ -13,7 +13,7 @@ export const filebrowser: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host FileBrowser: web file manager with share links',
   seoDescription:
-    'Deploy FileBrowser - a fast web file manager with public share links, previews, and per-user scopes - in one step for $5/month. The simplest self-hosted file sharing there is.',
+    'Deploy FileBrowser - a fast web file manager with public share links, previews, and per-user scopes - in one step. The simplest self-hosted file sharing there is.',
   keywords: [
     'self-host filebrowser',
     'filebrowser docker compose',
@@ -24,8 +24,8 @@ export const filebrowser: AppBase = {
   ],
   intro: [
     'Sometimes the requirement is exactly this small: a place to put files, a UI to browse them, and a link to share one. FileBrowser is that tool with no ceremony - a single Apache-2.0 Go binary with previews, an editor, per-user scopes, and public share links, running non-root with a built-in healthcheck.',
-    'This template is the catalogue’s simplest stateful deploy: one container, a files volume, an admin login from env. Released near-daily upstream and small enough that the $5 plan carries it with room to spare.',
-    'Scope honesty: it shares and serves files, it does not host websites (Miget’s native static hosting does that) and it is volume-backed by design - the S3-backed manager lane belongs to Filestash.',
+    'This template is the catalogue’s simplest stateful deploy: one container, a files volume, an admin login from env. Released near-daily upstream and small enough that the smallest plan carries it with room to spare.',
+    'Scope honesty: it shares and serves files, it does not host websites (Lyngbak’s native static hosting does that) and it is volume-backed by design - the S3-backed manager lane belongs to Filestash.',
   ],
   features: [
     'Browse, upload, preview, edit - fast and keyboard-friendly',
@@ -46,7 +46,7 @@ export const filebrowser: AppBase = {
   faq: [
     {
       q: 'FileBrowser or Filestash - which one?',
-      a: 'FileBrowser for volume-backed personal/team file sharing with the least setup. Filestash when the backend should be S3 (Miget Buckets). For serving a whole website, use Miget’s native static hosting. Different jobs, different tools.',
+      a: 'FileBrowser for volume-backed personal/team file sharing with the least setup. Filestash when the backend should be S3 (Lyngbak Buckets). For serving a whole website, use Lyngbak’s native static hosting. Different jobs, different tools.',
     },
     {
       q: 'Can people without accounts receive files?',

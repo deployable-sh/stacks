@@ -10,7 +10,7 @@ export const perconaXtradbCluster: AppBase = {
   tagline: 'Synchronous multi-primary MySQL HA (Galera) - 3 nodes, every node writable, no replica lag.',
   category: 'Databases',
   status: 'experimental',
-  seoTitle: 'Self-host Percona XtraDB Cluster (PXC) on Miget',
+  seoTitle: 'Self-host Percona XtraDB Cluster (PXC) on Lyngbak',
   seoDescription:
     'Deploy Percona XtraDB Cluster - 3-node synchronous multi-primary MySQL HA built on Galera. Every node accepts writes, transactions replicate to all nodes before commit. Driven by env vars.',
   keywords: [
@@ -19,11 +19,11 @@ export const perconaXtradbCluster: AppBase = {
     'mysql synchronous replication',
     'galera mysql cluster',
     'mysql multi-primary ha',
-    'percona xtradb cluster miget',
+    'percona xtradb cluster lyngbak',
   ],
   intro: [
     'Percona XtraDB Cluster (PXC) is synchronous, multi-primary MySQL high availability built on Galera. All three nodes accept reads and writes, and a transaction is replicated to every node before commit returns - so there is no replica lag and any single node can fail without data loss.',
-    'Clustering is driven entirely by the image`s environment variables: the first node bootstraps the cluster and the others join it, syncing via SST. It is the MySQL-side counterpart to the catalogue`s mariadb-galera template.',
+    'Clustering is driven entirely by the image’s environment variables: the first node bootstraps the cluster and the others join it, syncing via SST. It is the MySQL-side counterpart to the catalogue’s mariadb-galera template.',
     'It is marked experimental because synchronous clusters need operational care - notably, a full cold start may require bootstrapping the most-advanced node first. For asynchronous primary/replica instead, see mariadb-replication; for a single node, percona-server.',
   ],
   features: [

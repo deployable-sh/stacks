@@ -1,18 +1,18 @@
 # listmonk
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=listmonk&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=listmonk&type=stack)
 
 [listmonk](https://listmonk.app) - high-performance self-hosted
 newsletters and mailing lists: subscribers, campaigns, templates,
 double-opt-in, and analytics in one Go binary on Postgres. Replace
-per-subscriber SaaS pricing with a flat plan.
+per-subscriber SaaS pricing with the compute the stack reserves.
 
 ## Topology
 
 | Service | Role | Public |
 |---|---|---|
 | `listmonk` | admin UI + public subscription pages (`:5000`) | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000/admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `listmonk`. The
 managed Postgres is provisioned and auto-wired; one required variable:

@@ -12,7 +12,7 @@ export const navidrome: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Navidrome: stream your own music library',
   seoDescription:
-    'Deploy Navidrome - a fast, modern, Subsonic/OpenSubsonic-compatible music server - in one container for $13/month. Stream from Symfonium, play:Sub, or the web player. Own your library instead of renting it.',
+    'Deploy Navidrome - a fast, modern, Subsonic/OpenSubsonic-compatible music server - in one container. Stream from Symfonium, play:Sub, or the web player. Own your library instead of renting it.',
   keywords: [
     'self-host navidrome',
     'navidrome docker compose',
@@ -48,11 +48,11 @@ export const navidrome: AppBase = {
   faq: [
     {
       q: 'How does this compare to Spotify or Apple Music?',
-      a: 'Spotify is $12.99/month and Apple Music $10.99 - perpetual rentals where the catalogue (and your access) can change underneath you. Navidrome is a $13/month plan streaming a library you own outright, with no ads and no algorithm.',
+      a: 'Spotify and Apple Music are monthly subscriptions - perpetual rentals where the catalogue (and your access) can change underneath you. Navidrome streams a library you own outright, with no ads and no algorithm.',
     },
     {
       q: 'What about Plex Pass?',
-      a: 'Plex Pass is $6.99/month, and its lifetime option jumps to $749.99 on July 1, 2026. Navidrome is a focused music server with open Subsonic clients and no upsell - you keep the files and the player.',
+      a: 'Plex Pass is a monthly subscription, and its lifetime option was repriced on July 1, 2026. Navidrome is a focused music server with open Subsonic clients and no upsell - you keep the files and the player.',
     },
     {
       q: 'Why does my music need a volume instead of a Bucket?',

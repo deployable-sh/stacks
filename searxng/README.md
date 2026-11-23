@@ -1,6 +1,6 @@
 # SearXNG
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=searxng&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=searxng&type=stack)
 
 [SearXNG](https://docs.searxng.org) - a privacy-respecting metasearch
 engine: it queries 200+ search engines and aggregates the results with no
@@ -16,10 +16,10 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `searxng`.
-`SEARXNG_PORT=5000` puts it on Miget's public port. Required variables:
+`SEARXNG_PORT=5000` puts it on Lyngbak's public port. Required variables:
 
 - **`SEARXNG_SECRET`** - a long random string. Set it explicitly so it
   survives redeploys (otherwise sessions reset on restart).

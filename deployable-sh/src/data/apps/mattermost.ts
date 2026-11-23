@@ -13,7 +13,7 @@ export const mattermost: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Mattermost: open-source Slack alternative',
   seoDescription:
-    'Deploy Mattermost Team Edition - channels, threads, DMs, calls, and plugins - in one step on a managed Postgres for $25/month. Unlimited users; the per-seat-free Slack alternative.',
+    'Deploy Mattermost Team Edition - channels, threads, DMs, calls, and plugins - in one step on a managed Postgres. Unlimited users; the per-seat-free Slack alternative.',
   keywords: [
     'self-host mattermost',
     'mattermost docker compose',
@@ -37,7 +37,7 @@ export const mattermost: AppBase = {
   ],
   topology: [
     { service: 'mattermost', role: 'server + API (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - real container locally, **managed Postgres on Miget**', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - real container locally, **managed Postgres on Lyngbak**', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'MM_SITE_URL', what: 'the app’s https domain after first deploy' },
@@ -49,7 +49,7 @@ export const mattermost: AppBase = {
   faq: [
     {
       q: 'How does it compare to Slack or Teams on cost?',
-      a: 'Slack Pro is $8.75/user/month, Teams Essentials $4 - a 25-person team is $100-220/month forever. Mattermost here is $25/month flat with unlimited users, and the conversation history lives in a Postgres you control.',
+      a: 'Slack Pro and Teams Essentials price per user per month, so the bill grows with every hire, forever. Mattermost here has no seat meter - unlimited users - and the conversation history lives in a Postgres you control.',
     },
     {
       q: 'Mattermost or Rocket.Chat?',

@@ -14,7 +14,7 @@ export const typebot: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Typebot: conversational form builder',
   seoDescription:
-    'Deploy Typebot - drag-and-drop conversational forms with embeds, logic and analytics - in one step on a managed Postgres for $25/month. No response caps; compare vs Typeform’s 100-responses-at-$29.',
+    'Deploy Typebot - drag-and-drop conversational forms with embeds, logic and analytics - in one step on a managed Postgres. No response caps; compare vs Typeform’s 100-responses-at-$29.',
   keywords: [
     'self-host typebot',
     'typebot docker compose',
@@ -39,7 +39,7 @@ export const typebot: AppBase = {
   topology: [
     { service: 'builder', role: 'bot designer + workspace (:5000)', isPublic: 'yes (own domain)' },
     { service: 'viewer', role: 'respondent UI + chat API (:5000)', isPublic: 'yes (own domain)' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ENCRYPTION_SECRET', what: 'exactly 32 chars, identical on both apps' },
@@ -55,7 +55,7 @@ export const typebot: AppBase = {
   faq: [
     {
       q: 'How does this compare to Typeform pricing?',
-      a: 'Typeform Basic is $29/month for 100 responses - a single popular form blows through that in a day. Self-hosted Typebot has no response meter at all: $25/month infrastructure, unlimited chats, unlimited seats.',
+      a: 'Typeform Basic covers 100 responses a month - a single popular form blows through that in a day. Self-hosted Typebot has no response meter at all: unlimited chats, unlimited seats.',
     },
     {
       q: 'Why two apps and two domains?',

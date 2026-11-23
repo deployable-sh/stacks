@@ -47,7 +47,7 @@ export const agentBox: AppBase = {
   diskGB: 10,
   services: 1,
   sizingNote:
-    '2 GiB covers agents plus typical build tooling. Heavy compiles or test suites inside the box may want the next plan up - agents are only as fast as the box they think in.',
+    '2 GiB covers agents plus typical build tooling. Heavy compiles or test suites inside the box may want more RAM - agents are only as fast as the box they think in.',
   faq: [
     {
       q: 'Why run Claude Code on a server instead of my laptop?',
@@ -63,7 +63,7 @@ export const agentBox: AppBase = {
     },
     {
       q: 'What does it cost to run?',
-      a: 'The box itself is $13/month (2 GiB hobby plan). The real cost is API usage by the agents, billed to your Anthropic key - the box just keeps them running while your laptop does not have to.',
+      a: 'The box itself is 2 GiB of compute, on a flat resource or by the second on Usage Billing. The real cost is API usage by the agents, billed to your Anthropic key - the box just keeps them running while your laptop does not have to.',
     },
   ],
 };

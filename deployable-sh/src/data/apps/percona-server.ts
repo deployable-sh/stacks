@@ -10,7 +10,7 @@ export const perconaServer: AppBase = {
   tagline: 'A drop-in MySQL replacement with deeper instrumentation and performance tuning, single node.',
   category: 'Databases',
   status: 'stable',
-  seoTitle: 'Self-host Percona Server for MySQL on Miget',
+  seoTitle: 'Self-host Percona Server for MySQL on Lyngbak',
   seoDescription:
     'Run Percona Server for MySQL - a free, fully MySQL-compatible drop-in with richer instrumentation and performance enhancements - as a single node. Uses the same MYSQL_* environment variables.',
   keywords: [
@@ -19,11 +19,11 @@ export const perconaServer: AppBase = {
     'mysql drop-in replacement',
     'percona server self-hosted',
     'mysql performance instrumentation',
-    'percona miget',
+    'percona lyngbak',
   ],
   intro: [
     'Percona Server for MySQL is a free, fully MySQL-compatible drop-in with extra instrumentation (expanded INFORMATION_SCHEMA and PERFORMANCE_SCHEMA tables), better diagnostics, and performance enhancements - the same SQL and clients as MySQL, with more visibility into what the server is doing.',
-    'This template is a single node configured with the same MYSQL_* environment variables as the MySQL template, internal-only on Miget (apps connect at percona:3306), with an app database and user created on first boot.',
+    'This template is a single node configured with the same MYSQL_* environment variables as the MySQL template, internal-only on Lyngbak (apps connect at percona:3306), with an app database and user created on first boot.',
     'Choose Percona Server when you want its instrumentation and tuning for a single database; for synchronous multi-primary high availability, the catalogue has percona-xtradb-cluster.',
   ],
   features: [

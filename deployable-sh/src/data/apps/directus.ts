@@ -14,7 +14,7 @@ export const directus: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Directus 11: headless CMS with Docker Compose',
   seoDescription:
-    'Deploy Directus 11 - instant REST/GraphQL APIs and a polished data studio over a managed Postgres - in one step for $13/month. Free to self-host; Directus Cloud hosting starts at $99/month.',
+    'Deploy Directus 11 - instant REST/GraphQL APIs and a polished data studio over a managed Postgres - in one step. Free to self-host; Directus Cloud charges for hosting.',
   keywords: [
     'self-host directus',
     'directus docker compose',
@@ -26,7 +26,7 @@ export const directus: AppBase = {
   intro: [
     'Directus takes a refreshingly honest approach to headless CMS: it introspects a plain Postgres database and instantly serves REST and GraphQL APIs plus a polished admin studio over it. Your schema stays normal SQL - no proprietary content model lock-in, and anything else (BI tools, scripts, this catalogue’s Metabase) can query the same tables.',
     'This template runs Directus 11 on a managed Postgres with an uploads volume. Three variables bootstrap it: a SECRET, and the first admin’s email and password. Set PUBLIC_URL after first deploy and the studio, auth flows, and asset URLs all line up.',
-    'The license story is unusual: self-hosting Directus is free at any scale (BSL source-available); what costs money is their cloud hosting, from $99/month. This stack does that part for $13.',
+    'The license story is unusual: self-hosting Directus is free at any scale (BSL source-available); what costs money is their cloud hosting. This stack does that part on your own compute.',
   ],
   features: [
     'Instant REST + GraphQL APIs over your Postgres schema',
@@ -38,7 +38,7 @@ export const directus: AppBase = {
   ],
   topology: [
     { service: 'directus', role: 'studio + REST/GraphQL API (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'SECRET', what: 'session/crypto secret (openssl rand -hex 32) - explicit, or sessions break on restart' },
@@ -60,8 +60,8 @@ export const directus: AppBase = {
       a: 'Self-hosting for your own projects and clients is free at any scale. The Business Source License mainly restricts offering Directus itself as a competing hosted service. For the standard agency/product use case, nothing changes versus open source.',
     },
     {
-      q: 'How does $13/month compare to Directus Cloud?',
-      a: 'Directus Cloud’s cheapest hosting add-on is $99/month for 3 seats and 25 collections. Self-hosted has no seat or collection limits - the software is identical, you are only replacing their hosting line item.',
+      q: 'How does self-hosting compare to Directus Cloud?',
+      a: 'Directus Cloud’s cheapest hosting add-on is a monthly fee capped at 3 seats and 25 collections. Self-hosted has no seat or collection limits - the software is identical, you are only replacing their hosting line item.',
     },
     {
       q: 'Can other tools query the same database?',

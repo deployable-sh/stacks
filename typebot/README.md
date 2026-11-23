@@ -1,6 +1,6 @@
 # Typebot
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=typebot&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=typebot&type=stack)
 
 [Typebot](https://typebot.io) - the open-source conversational form
 builder: drag-and-drop bot flows that outconvert static forms, embeds
@@ -13,7 +13,7 @@ viewer) on one managed Postgres.
 |---|---|---|
 | `builder` | bot designer + workspace (`:5000`) | yes (own domain) |
 | `viewer` | what respondents see + chat API (`:5000`) | yes (own domain) |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 Both apps honor `PORT`, so no proxies - each gets its own domain
 directly. The builder runs migrations on start.
@@ -25,7 +25,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000      # builder; viewer serves on :5001
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `typebot`. The
 managed Postgres is provisioned and auto-wired. Required variables:

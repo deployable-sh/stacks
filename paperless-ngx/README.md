@@ -1,6 +1,6 @@
 # Paperless-ngx
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=paperless-ngx&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=paperless-ngx&type=stack)
 
 [Paperless-ngx](https://docs.paperless-ngx.com) - the document
 management system that ends the filing cabinet: feed it scans and PDFs,
@@ -13,7 +13,7 @@ most-loved self-hosted document app, on your infrastructure.
 |---|---|---|
 | `paperless` | web + OCR worker + consumer (all-in-one, `:5000`) | yes |
 | `broker` | Valkey, noeviction (Celery queue) | no |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -22,7 +22,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # log in with PAPERLESS_ADMIN_USER/PASSWORD
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `paperless-ngx`. The
 managed Postgres is provisioned and auto-wired. Required variables:

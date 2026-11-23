@@ -10,16 +10,16 @@ export const mariadbReplication: AppBase = {
   tagline: 'Asynchronous primary/replica MariaDB - a writable primary streaming to a read-only replica.',
   category: 'Databases',
   status: 'stable',
-  seoTitle: 'Self-host MariaDB primary/replica replication on Miget',
+  seoTitle: 'Self-host MariaDB primary/replica replication on Lyngbak',
   seoDescription:
-    'Deploy asynchronous MariaDB replication - one writable primary streaming its binlog to a read-only replica - wired entirely from the image`s environment variables. Read-scaling and hot standby.',
+    'Deploy asynchronous MariaDB replication - one writable primary streaming its binlog to a read-only replica - wired entirely from the image’s environment variables. Read-scaling and hot standby.',
   keywords: [
     'self-host mariadb replication',
     'mariadb primary replica',
     'mysql read replica self-hosted',
     'mariadb binlog replication',
     'mariadb master slave docker',
-    'mariadb replication miget',
+    'mariadb replication lyngbak',
   ],
   intro: [
     'This is classic asynchronous MariaDB replication: one primary accepts writes and streams its binary log to a read-only replica. It is the standard topology for read-scaling (send reads to the replica) and for keeping a hot standby copy of your data.',

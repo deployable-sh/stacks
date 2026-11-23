@@ -1,6 +1,6 @@
 # Shlink
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=shlink&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=shlink&type=stack)
 
 [Shlink](https://shlink.io) - a self-hosted URL shortener: short links on
 your own domain with a full REST API, QR codes, rich visit analytics
@@ -15,7 +15,7 @@ cp .env.example .env && docker compose up -d
 curl http://localhost:5000/rest/health        # -> {"status":"pass"}
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `shlink`. The managed
 Postgres is provisioned and auto-wired. Required variables:
@@ -24,7 +24,7 @@ Postgres is provisioned and auto-wired. Required variables:
 - **`INITIAL_API_KEY`** - a long random string; your first API key
   (`openssl rand -hex 16`).
 
-`IS_HTTPS_ENABLED` is forced to `true` on Miget. All link and visit data
+`IS_HTTPS_ENABLED` is forced to `true` on Lyngbak. All link and visit data
 lives in Postgres, so the app is stateless.
 
 ### Managing it
@@ -37,6 +37,6 @@ browser; nothing is sent to a third party), or self-host the
 server URL and the `INITIAL_API_KEY`.
 
 Bitly's paid plans start at $10/month and cap branded links and clicks;
-Short.io and Rebrandly meter the same way. Shlink is one ~$13/month plan
+Short.io and Rebrandly meter the same way. Shlink is one stack
 with unlimited links, your own domain, and the analytics on your own
 infrastructure. MIT.

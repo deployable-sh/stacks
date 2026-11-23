@@ -14,7 +14,7 @@ export const authentik: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host authentik: modern identity provider with Docker Compose',
   seoDescription:
-    'Deploy authentik - OIDC/SAML/LDAP identity with visually-designed flows, MFA and SCIM - in one step on a managed Postgres (no Redis since 2025.10). Unlimited MAU at a flat price vs Auth0.',
+    'Deploy authentik - OIDC/SAML/LDAP identity with visually-designed flows, MFA and SCIM - in one step on a managed Postgres (no Redis since 2025.10). Unlimited MAU vs Auth0 per-user pricing.',
   keywords: [
     'self-host authentik',
     'authentik docker compose',
@@ -26,7 +26,7 @@ export const authentik: AppBase = {
   intro: [
     'authentik is what teams pick when Keycloak feels like a JVM-shaped commitment: the same core job (OIDC, SAML, LDAP, SCIM, MFA, SSO across your apps) with a visual flow designer - login journeys, conditional access, and enrollment built by composing stages in a UI instead of writing SPIs.',
     'The 2025.10 release made it dramatically easier to operate: Redis is gone entirely, with tasks, cache, and sessions all on Postgres. That makes this template a clean pair - server and worker from one image - on the managed Postgres, auto-wired with sslmode=require.',
-    'Bootstrap is headless (admin password and email in env, applied on first start) and the per-MAU math is the usual story: Auth0 wants $70/month at one thousand users; authentik does not count.',
+    'Bootstrap is headless (admin password and email in env, applied on first start) and the per-MAU math is the usual story: Auth0 prices by monthly active users; authentik does not count.',
   ],
   features: [
     'OIDC, OAuth2, SAML, LDAP, SCIM, and proxy/forward auth',
@@ -39,7 +39,7 @@ export const authentik: AppBase = {
   topology: [
     { service: 'server', role: 'authentik UI + APIs + flows (:5000)', isPublic: 'yes' },
     { service: 'worker', role: 'background tasks', isPublic: 'no' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'AUTHENTIK_SECRET_KEY', what: 'openssl rand -base64 60' },
@@ -53,11 +53,11 @@ export const authentik: AppBase = {
   faq: [
     {
       q: 'authentik or Keycloak - this catalogue has both?',
-      a: 'Deliberately. Keycloak is the two-decade enterprise standard (deep SAML/federation edge cases, Red Hat lineage); authentik is the modern operator’s choice - visual flows, lighter footprint, faster iteration. Same flat-price economics either way; pick by taste and protocol needs.',
+      a: 'Deliberately. Keycloak is the two-decade enterprise standard (deep SAML/federation edge cases, Red Hat lineage); authentik is the modern operator’s choice - visual flows, lighter footprint, faster iteration. Same economics either way - no per-user pricing; pick by taste and protocol needs.',
     },
     {
       q: 'How does it compare to Auth0 pricing?',
-      a: 'Auth0’s free tier is generous now (25k MAU), but the paid cliff is steep: Essentials is $70/month at 1,000 MAU and Professional $240+. authentik on this $25/month stack has no MAU concept at all - users are rows in your Postgres.',
+      a: 'Auth0’s free tier is generous now (25k MAU), but the paid cliff is steep: paid plans price by MAU, from 1,000 MAU on Essentials. authentik on this stack has no MAU concept at all - users are rows in your Postgres.',
     },
     {
       q: 'Really no Redis?',

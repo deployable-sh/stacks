@@ -19,11 +19,11 @@ export const immich: AppBase = {
     'google photos alternative self-hosted',
     'icloud photos alternative',
     'self-hosted photo backup',
-    'immich miget',
+    'immich lyngbak',
   ],
   intro: [
     'Immich is the self-hosted photo and video manager that finally feels like Google Photos: first-class iOS and Android apps, automatic phone backup, face recognition, smart and semantic search, albums, shared libraries, and a timeline - all on infrastructure you own.',
-    'It is a four-service stack: the server (port 5000), a machine-learning worker for face detection and CLIP search, a Postgres built with the VectorChord vector extension (Immich’s own image - this is why it does not use Miget’s managed Postgres), and Valkey for the job queue. Photos live on a filesystem volume, not object storage, because the library layout and thumbnails need a real filesystem.',
+    'It is a four-service stack: the server (port 5000), a machine-learning worker for face detection and CLIP search, a Postgres built with the VectorChord vector extension (Immich’s own image - this is why it does not use Lyngbak’s managed Postgres), and Valkey for the job queue. Photos live on a filesystem volume, not object storage, because the library layout and thumbnails need a real filesystem.',
     'It is flagged experimental for two honest reasons: it is heavy (~6-8 GB, the ML worker alone wants ~3 GB while loading models), and Immich ships fast-moving releases where major versions sometimes need a database migration. Pin upgrades and read the release notes. For a permanent home for your photos, that care is worth it.',
   ],
   features: [
@@ -49,7 +49,7 @@ export const immich: AppBase = {
   faq: [
     {
       q: 'What does this save vs Google One or iCloud+?',
-      a: 'Google One is $9.99/month for 2 TB and iCloud+ is $9.99 for 2 TB - both rent space and mine your library. Immich is one plan plus a volume sized to your photos, with your whole history entirely yours and exportable.',
+      a: 'Google One and iCloud+ price storage by the month in tiers (2 TB is a common one) - both rent space and mine your library. Immich is one deployment plus a volume sized to your photos, with your whole history entirely yours and exportable.',
     },
     {
       q: 'Why a special database instead of managed Postgres?',

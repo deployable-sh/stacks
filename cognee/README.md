@@ -1,6 +1,6 @@
 # Cognee
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=cognee&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=cognee&type=stack)
 
 [Cognee](https://www.cognee.ai) - the memory engine for AI agents:
 ingest documents, chats, and data; cognify them into a knowledge graph +
@@ -20,7 +20,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000/docs
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `cognee`. Required
 variables: **`LLM_API_KEY`** (fact extraction + embeddings are LLM

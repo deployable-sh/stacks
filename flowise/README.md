@@ -1,6 +1,6 @@
 # Flowise
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=flowise&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=flowise&type=stack)
 
 [Flowise](https://flowiseai.com) - the visual builder for LLM apps:
 drag-and-drop chatflows and agentflows over 100+ integrations (models,
@@ -12,7 +12,7 @@ container + a managed Postgres.
 | Service | Role | Public |
 |---|---|---|
 | `flowise` | builder UI + runtime APIs (`:5000`) | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000     # create the admin account on first visit
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `flowise`. The managed
 Postgres is provisioned and auto-wired; required variables: the three

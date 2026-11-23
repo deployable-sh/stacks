@@ -13,7 +13,7 @@ export const pocketbase: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host PocketBase: backend-in-one-file with Docker Compose',
   seoDescription:
-    'Deploy PocketBase - SQLite database, authentication, realtime subscriptions, file storage and admin dashboard in a single container - in one step for $5/month flat.',
+    'Deploy PocketBase - SQLite database, authentication, realtime subscriptions, file storage and admin dashboard in a single container - in one step.',
   keywords: [
     'self-host pocketbase',
     'pocketbase docker compose',
@@ -51,7 +51,7 @@ export const pocketbase: AppBase = {
     },
     {
       q: 'What does PocketBase hosting cost?',
-      a: 'This template fits the $5/month 512 MiB Miget hobby plan - the cheapest full backend in the catalogue. Compare that with Firebase, where auth + database + storage costs scale per-use and per-MAU as you grow.',
+      a: 'This template fits in 512 MiB - the smallest full backend in the catalogue - on a flat resource or by the second on Usage Billing. Compare that with Firebase, where auth + database + storage costs scale per-use and per-MAU as you grow.',
     },
     {
       q: 'Why is there no required configuration?',

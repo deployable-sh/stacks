@@ -1,9 +1,9 @@
 # RabbitMQ Cluster
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=rabbitmq&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=rabbitmq&type=stack)
 
 3-node RabbitMQ 4.x cluster (quorum-queue ready), deployable locally with
-plain Docker Compose or to [Miget](https://miget.com) as a compose stack.
+plain Docker Compose or to [Lyngbak](https://lyngbak.com) as a compose stack.
 
 ## Topology
 
@@ -19,7 +19,7 @@ mounted at `/var/lib/rabbitmq/mnesia`.
 ## Files
 
 - `compose.yaml`, portable Compose file; works with plain `docker compose up`
-- `compose.miget.yaml`, Miget overrides (RAM, privacy, disk sizes), auto-layered by Miget
+- `compose.miget.yaml`, Lyngbak overrides (RAM, privacy, disk sizes), auto-layered by Lyngbak
 - `Dockerfile` + `rabbitmq.conf` + `erlang.cookie`, node image with baked cluster config
 
 ## Local
@@ -29,7 +29,7 @@ docker compose up -d --build
 open http://localhost:5000          # management UI: admin / changeme-rmq
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Apps in the same project connect with:
 

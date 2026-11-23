@@ -13,7 +13,7 @@ export const qdrant: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Qdrant vector database with Docker Compose',
   seoDescription:
-    'Deploy Qdrant - the Rust vector database behind countless RAG stacks - in one step. REST + gRPC, payload filtering, persistent volume. A flat-price alternative to Qdrant Cloud.',
+    'Deploy Qdrant - the Rust vector database behind countless RAG stacks - in one step. REST + gRPC, payload filtering, persistent volume. A self-hosted alternative to Qdrant Cloud.',
   keywords: [
     'self-host qdrant',
     'qdrant docker compose',
@@ -26,7 +26,7 @@ export const qdrant: AppBase = {
   intro: [
     'Qdrant is a vector database written in Rust: HNSW indexes, rich payload filtering, hybrid search, and a clean REST + gRPC API that every RAG framework (LangChain, LlamaIndex, Haystack) supports natively. If you are embedding documents and asking an LLM about them, this is the store in the middle.',
     'This template runs a single Qdrant node with a 10 GB persistent volume, internal-only by default - no API key is configured, so the project network is the security boundary. Your apps reach it at qdrant:6333 (REST) or :6334 (gRPC); nothing is exposed to the internet.',
-    'Vector workloads are RAM-shaped and predictable, which makes flat-price self-hosting unusually attractive: 1 GiB holds on the order of a million 768-dim vectors with quantization to spare.',
+    'Vector workloads are RAM-shaped and predictable, which makes self-hosting unusually attractive: 1 GiB holds on the order of a million 768-dim vectors with quantization to spare.',
   ],
   features: [
     'HNSW vector search with payload filtering and hybrid queries',
@@ -48,7 +48,7 @@ export const qdrant: AppBase = {
   faq: [
     {
       q: 'How much does self-hosting Qdrant cost vs Qdrant Cloud?',
-      a: 'This single-node template fits the 1 GiB Miget hobby plan at $7/month flat. Qdrant Cloud’s smallest always-on paid clusters land meaningfully higher for the same RAM, and egress/network policies differ - for side projects and internal RAG, flat $7 is hard to argue with.',
+      a: 'This single-node template fits in 1 GiB, on a flat resource or by the second on Usage Billing. Qdrant Cloud prices its always-on paid clusters by size, and egress/network policies differ - for side projects and internal RAG, a node next to your app is hard to argue with.',
     },
     {
       q: 'Is Qdrant good for RAG applications?',
@@ -56,7 +56,7 @@ export const qdrant: AppBase = {
     },
     {
       q: 'Why is the template internal-only?',
-      a: 'It ships without an API key, so it must not face the internet. Apps in the same Miget project reach qdrant:6333 privately. To expose the dashboard, set QDRANT__SERVICE__API_KEY and remove private: true - the README walks through it.',
+      a: 'It ships without an API key, so it must not face the internet. Apps in the same Lyngbak project reach qdrant:6333 privately. To expose the dashboard, set QDRANT__SERVICE__API_KEY and remove private: true - the README walks through it.',
     },
     {
       q: 'How many vectors fit in this instance?',

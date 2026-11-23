@@ -1,6 +1,6 @@
 # Langfuse
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=langfuse&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=langfuse&type=stack)
 
 [Langfuse](https://langfuse.com) v3 - open-source LLM engineering
 platform: tracing, evaluations, prompt management, and usage dashboards.
@@ -12,7 +12,7 @@ This template mirrors the official self-host topology.
 |---|---|---|
 | `web` | Langfuse UI + API (`:5000`) | yes |
 | `worker` | async ingestion/processing | no |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 | `clickhouse` | single-node ClickHouse (traces/analytics) | no |
 | `cache` | Valkey wrapper - `maxmemory-policy=noeviction` (required) | no |
 | `blob` | MinIO wrapper - S3 event/media store, bucket pre-created | no |
@@ -29,7 +29,7 @@ docker compose up -d --build
 open http://localhost:5000  # create the first user + organization
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `langfuse`. The managed
 Postgres is provisioned and auto-wired; required variables:

@@ -6,24 +6,24 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'Deploy to Miget button',
+    name: 'Deploy to Lyngbak button',
     url: `${SITE.url}/button`,
-    description: 'Generate a one-click Deploy to Miget button for any public Git repository.',
+    description: 'Generate a one-click Deploy to Lyngbak button for any public Git repository.',
   },
 ];
 ---
 
 <Base
-  title="Deploy to Miget button - one-click deploy any repo"
-  description="Generate a Deploy to Miget button for any public Git repo. It auto-detects a Compose stack, a container image, or a normal app, and deploys to Miget in one click."
-  keywords={['deploy to miget button', 'one-click deploy', 'deploy button', 'miget deploy', 'deploy badge']}
+  title="Deploy to Lyngbak button - one-click deploy any repo"
+  description="Generate a Deploy to Lyngbak button for any public Git repo. It auto-detects a Compose stack, a container image, or a normal app, and deploys to Lyngbak (formerly Miget) in one click."
+  keywords={['deploy to lyngbak button', 'one-click deploy', 'deploy button', 'lyngbak deploy', 'deploy to miget button', 'deploy badge']}
   jsonLd={jsonLd}
 >
   <section class="wrap btn-page">
-    <h1 class="bp-title">Deploy to Miget <span class="accent">button</span></h1>
+    <h1 class="bp-title">Deploy to Lyngbak <span class="accent">button</span></h1>
     <p class="bp-lead">
       A one-click deploy button for any public Git repo. Paste a repo, copy the snippet, drop it in your
-      README. Miget auto-detects what to do: a Compose stack (when a <code>compose.yaml</code> is present),
+      README. Lyngbak auto-detects what to do: a Compose stack (when a <code>compose.yaml</code> is present),
       a container image (with <code>?image=</code>), otherwise a normal app from your git repo.
     </p>
 
@@ -46,7 +46,7 @@ const jsonLd = [
 
       <div class="panel bp-out">
         <div class="bp-preview">
-          <a id="bp-prev-link" href="#" rel="noopener"><img id="bp-prev-img" src="/deploy-to-miget.svg" alt="Deploy to Miget" width="174" height="40" /></a>
+          <a id="bp-prev-link" href="#" rel="noopener"><img id="bp-prev-img" src="/deploy-to-lyngbak.svg" alt="Deploy to Lyngbak" width="174" height="40" /></a>
         </div>
 
         <div class="bp-field">
@@ -64,25 +64,25 @@ const jsonLd = [
       </div>
     </div>
 
-    <p class="bp-note">Works with public repos. For a private repo, connect GitHub in the Miget dashboard after clicking the button.</p>
+    <p class="bp-note">Works with public repos. For a private repo, connect GitHub in the Lyngbak dashboard after clicking the button.</p>
   </section>
 
   <script>
     const $ = (id: string) => document.getElementById(id) as HTMLInputElement | HTMLElement | null;
-    const SVG = 'https://miget.com/deploy-to-miget.svg';
+    const SVG = 'https://lyngbak.com/deploy-to-lyngbak.svg';
 
     function build() {
       const repo = ($('bp-repo') as HTMLInputElement).value.trim();
       const path = ($('bp-path') as HTMLInputElement).value.trim();
       const type = ($('bp-type') as HTMLSelectElement).value;
-      let url = 'https://miget.com/deploy';
+      let url = 'https://lyngbak.com/deploy';
       if (repo) {
         url += '?repo=' + repo;
         if (path) url += '&path=' + path;
         if (type) url += '&type=' + type;
       }
-      const md = `[![Deploy to Miget](${SVG})](${url})`;
-      const html = `<a href="${url}"><img src="${SVG}" alt="Deploy to Miget" height="40"></a>`;
+      const md = `[![Deploy to Lyngbak](${SVG})](${url})`;
+      const html = `<a href="${url}"><img src="${SVG}" alt="Deploy to Lyngbak" height="40"></a>`;
       ($('bp-md') as HTMLElement).textContent = repo ? md : '';
       ($('bp-html') as HTMLElement).textContent = repo ? html : '';
       ($('bp-url') as HTMLElement).textContent = repo ? url : '';
@@ -105,7 +105,7 @@ const jsonLd = [
 
   <style>
     .btn-page { padding-top: 3rem; }
-    .bp-title { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 1rem; }
+    .bp-title { font-size: clamp(2rem, 5vw, 3rem); font-weight: 300; letter-spacing: -0.03em; margin: 0 0 1rem; }
     .bp-title .accent { color: var(--accent); }
     .bp-lead { color: var(--text-muted); font-size: 1.05rem; line-height: 1.6; max-width: 72ch; margin: 0 0 2.5rem; }
     .bp-grid { display: grid; grid-template-columns: 360px 1fr; gap: 1.5rem; align-items: start; }

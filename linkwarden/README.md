@@ -1,6 +1,6 @@
 # Linkwarden
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=linkwarden&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=linkwarden&type=stack)
 
 [Linkwarden](https://linkwarden.app) - a bookmark manager that actually
 keeps your links: every save is preserved as a screenshot, PDF, readable
@@ -14,7 +14,7 @@ Postgres.
 |---|---|---|
 | `linkwarden` | app + archiving (`:3000`, fixed) | no |
 | `web` | nginx `:5000` -> `linkwarden:3000` | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -23,7 +23,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `linkwarden`. The
 managed Postgres is auto-wired. Required variables: **`NEXTAUTH_SECRET`**

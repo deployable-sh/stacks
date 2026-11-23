@@ -1,6 +1,6 @@
 # OpenClaw
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=openclaw&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=openclaw&type=stack)
 
 [OpenClaw](https://openclaw.ai), an autonomous AI agent you run yourself:
 web dashboard, scheduled tasks, plugins, persistent workspace. This
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Required variables:
 **`ANTHROPIC_API_KEY`** (the agent's model access, billed to you!),

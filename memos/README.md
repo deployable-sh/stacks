@@ -1,6 +1,6 @@
 # Memos
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=memos&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=memos&type=stack)
 
 [Memos](https://usememos.com) - the lightweight note hub: quick
 markdown notes with tags, search, and selective sharing. A single Go
@@ -14,7 +14,7 @@ docker compose up -d
 open http://localhost:5000      # first signup becomes admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `memos` - no
 variables. **Claim it immediately**: the first signup becomes the Host

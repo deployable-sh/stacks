@@ -9,12 +9,12 @@ export const minecraft: AppBase = {
   licenseTier: 'proprietary',
   licenseNote: 'server jar downloaded at runtime (nothing redistributed); operator accepts the Mojang EULA',
   tagline:
-    'A Paper/Fabric/Forge Minecraft server on flat-price compute - your world, your mods, no per-slot pricing.',
+    'A Paper/Fabric/Forge Minecraft server on your own compute - your world, your mods, no per-slot pricing.',
   category: 'Game Servers',
   status: 'stable',
   seoTitle: 'Host a Minecraft server with Docker Compose',
   seoDescription:
-    'Deploy a Minecraft Java server (Paper, Fabric, Forge, Vanilla via the itzg image) in one step for $25/month flat - no player-slot pricing, world on a persistent volume.',
+    'Deploy a Minecraft Java server (Paper, Fabric, Forge, Vanilla via the itzg image) in one step - no player-slot pricing, world on a persistent volume.',
   keywords: [
     'minecraft server hosting',
     'minecraft docker compose',
@@ -25,7 +25,7 @@ export const minecraft: AppBase = {
   ],
   intro: [
     'The itzg image is the most-deployed game server container in existence for a reason: set TYPE and VERSION, and it fetches and runs Paper, Fabric, Forge, or Vanilla - mods, datapacks, and world on a persistent volume, console via rcon.',
-    'Game hosting traditionally prices by player slots and tiers RAM behind upsells. A flat compute plan inverts that: 2 GB of Paper heap comfortably carries a 10-20 player community for $25/month, and raising MEMORY plus the plan is the entire scaling procedure.',
+    'Game hosting traditionally prices by player slots and tiers RAM behind upsells. Paying for compute instead of slots inverts that: 2 GB of Paper heap comfortably carries a 10-20 player community, and raising MEMORY plus the plan is the entire scaling procedure.',
     'Two honest notes: Mojang’s EULA is yours to accept (EULA=TRUE is deliberately not pre-set), and Minecraft speaks raw TCP - after deploy you add a public custom TCP port to the app and hand players that address. No HTTP anywhere.',
   ],
   features: [
@@ -48,7 +48,7 @@ export const minecraft: AppBase = {
   faq: [
     {
       q: 'How do players connect if the platform is HTTP-first?',
-      a: 'Miget supports custom public TCP ports: add one mapped to 25565 in the app settings and share host:port. The HTTP-on-5000 convention simply does not apply - this template is the catalogue’s first pure-TCP citizen.',
+      a: 'Lyngbak supports custom public TCP ports: add one mapped to 25565 in the app settings and share host:port. The HTTP-on-5000 convention simply does not apply - this template is the catalogue’s first pure-TCP citizen.',
     },
     {
       q: 'How many players does this run?',

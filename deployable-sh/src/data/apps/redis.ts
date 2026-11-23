@@ -11,21 +11,21 @@ export const redis: AppBase = {
   tagline: 'The in-memory data store - cache, queues, pub/sub, streams - as a single password-protected node.',
   category: 'Caches & Key-Value',
   status: 'stable',
-  seoTitle: 'Self-host Redis (standalone) on Miget',
+  seoTitle: 'Self-host Redis (standalone) on Lyngbak',
   seoDescription:
-    'Run a standalone, password-protected Redis with append-only persistence as an internal service. Cache, queues, pub/sub, and data structures on your own infrastructure for a flat plan.',
+    'Run a standalone, password-protected Redis with append-only persistence as an internal service. Cache, queues, pub/sub, and data structures on your own infrastructure.',
   keywords: [
     'self-host redis',
     'redis docker compose',
     'redis standalone',
     'elasticache alternative',
     'redis cache self-hosted',
-    'redis miget',
+    'redis lyngbak',
   ],
   intro: [
     'Redis is the in-memory data store that powers caching, job queues, pub/sub, rate-limiting, sessions, leaderboards, and streams across a huge share of modern apps. This template is a single node, password-protected, with append-only persistence on a volume.',
-    'It runs internal-only on Miget: other services in the same project connect at redis:6379 over the private network. A thin wrapper reads the password from the environment at start, so the secret is never baked into the image.',
-    'Miget also offers managed Valkey (a Redis-compatible drop-in) as an addon - reach for that when you just want a cache wired to an app. Run this when you want to own and tune Redis yourself, or step up to the sentinel (failover) and cluster (sharding) templates.',
+    'It runs internal-only on Lyngbak: other services in the same project connect at redis:6379 over the private network. A thin wrapper reads the password from the environment at start, so the secret is never baked into the image.',
+    'Lyngbak also offers managed Valkey (a Redis-compatible drop-in) as an addon - reach for that when you just want a cache wired to an app. Run this when you want to own and tune Redis yourself, or step up to the sentinel (failover) and cluster (sharding) templates.',
   ],
   features: [
     'Cache, queues, pub/sub, streams, and rich data structures',
@@ -52,7 +52,7 @@ export const redis: AppBase = {
     },
     {
       q: 'What does this save vs ElastiCache?',
-      a: 'AWS ElastiCache starts around $12+/node/month for the smallest instance and multiplies for HA, plus data transfer. This is one flat plan on your own infrastructure, with no per-node metering.',
+      a: 'AWS ElastiCache prices per node per month and multiplies for HA, plus data transfer. This runs on your own infrastructure, on a flat resource or by the second on Usage Billing.',
     },
     {
       q: 'Is my data safe across restarts?',

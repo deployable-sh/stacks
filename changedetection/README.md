@@ -1,6 +1,6 @@
 # changedetection.io
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=changedetection&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=changedetection&type=stack)
 
 [changedetection.io](https://changedetection.io) - watch any web page
 for changes (prices, stock, content, competitors' pages) with filters,
@@ -14,7 +14,7 @@ docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `changedetection` -
 no required variables. Set **`BASE_URL`** to the app's https domain
@@ -22,5 +22,5 @@ no required variables. Set **`BASE_URL`** to the app's https domain
 immediately** (the UI ships open).
 
 The built-in fast fetcher covers most sites without a browser. JS-heavy
-pages upstream handle with a Chrome sidecar that needs privileges a PaaS
-does not grant - that one capability is honestly out of scope here.
+pages upstream handle with a Chrome sidecar that needs privileges this
+platform does not grant - that one capability is honestly out of scope here.

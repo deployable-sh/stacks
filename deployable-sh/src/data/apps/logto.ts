@@ -13,7 +13,7 @@ export const logto: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Logto: the open-source Auth0 alternative',
   seoDescription:
-    'Deploy Logto - drop-in sign-in pages, OIDC, social logins, organizations and MFA with framework SDKs - in one step on a managed Postgres for $25/month. No MAU pricing.',
+    'Deploy Logto - drop-in sign-in pages, OIDC, social logins, organizations and MFA with framework SDKs - in one step on a managed Postgres. No MAU pricing.',
   keywords: [
     'self-host logto',
     'logto docker compose',
@@ -38,7 +38,7 @@ export const logto: AppBase = {
   topology: [
     { service: 'logto', role: 'auth endpoint (:3001) + admin console (:3002)', isPublic: 'no' },
     { service: 'web-auth / web-admin', role: 'nginx :5000 proxies - two public domains', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ENDPOINT / ADMIN_ENDPOINT', what: 'the two apps’ https domains after first deploy' },
@@ -51,7 +51,7 @@ export const logto: AppBase = {
   faq: [
     {
       q: 'How does Logto compare to Auth0 pricing?',
-      a: 'Auth0’s free tier now covers 25k MAU, but paid starts at $35-70/month for the first thousand-MAU steps and climbs steeply. Logto here is $25/month with no user counting - and the developer experience (hosted pages, SDK quickstarts) is the part it cloned best.',
+      a: 'Auth0’s free tier now covers 25k MAU, but paid plans price per thousand-MAU step and climb steeply. Logto here has no user counting - and the developer experience (hosted pages, SDK quickstarts) is the part it cloned best.',
     },
     {
       q: 'Why does it need two domains?',
@@ -59,7 +59,7 @@ export const logto: AppBase = {
     },
     {
       q: 'Which IdP in this catalogue should I pick?',
-      a: 'Logto if you want Auth0-style drop-in auth for a product fast. Zitadel for passkeys-first B2B multi-tenancy. authentik for visually-designed flows across many internal apps. Keycloak for maximum protocol surface. They are $13-25/month each - trying two is an afternoon.',
+      a: 'Logto if you want Auth0-style drop-in auth for a product fast. Zitadel for passkeys-first B2B multi-tenancy. authentik for visually-designed flows across many internal apps. Keycloak for maximum protocol surface. All four are in this catalogue - trying two is an afternoon.',
     },
   ],
 };

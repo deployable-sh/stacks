@@ -1,6 +1,6 @@
 # LiteLLM
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=litellm&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=litellm&type=stack)
 
 [LiteLLM](https://docs.litellm.ai) proxy - one OpenAI-compatible endpoint
 in front of every LLM provider (Anthropic, OpenAI, Gemini, Bedrock,
@@ -12,7 +12,7 @@ fallbacks and retries. One app container + a managed Postgres.
 | Service | Role | Public |
 |---|---|---|
 | `litellm` | proxy + admin UI at `/ui` (`:5000`) | yes (key-authenticated) |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 No config file: `STORE_MODEL_IN_DB` keeps models and (encrypted) provider
 credentials in Postgres - manage them in the admin UI without redeploys.
@@ -25,7 +25,7 @@ docker compose up -d
 open http://localhost:5000/ui
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `litellm`. The managed
 Postgres is provisioned and `DATABASE_URL` auto-wired; required variables:

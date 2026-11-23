@@ -1,6 +1,6 @@
 # Jellyfin
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=jellyfin&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=jellyfin&type=stack)
 
 [Jellyfin](https://jellyfin.org) - the free, self-hosted media server:
 stream your movies, TV shows, music, and photos to any device through a
@@ -22,7 +22,7 @@ docker compose up -d --build
 open http://localhost:5000      # complete the setup wizard (first user = admin)
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `jellyfin`. After first
 deploy set **`PUBLISHED_SERVER_URL`** to the app's https domain (used by
@@ -30,7 +30,7 @@ client auto-discovery). Complete the setup wizard immediately - the first
 account created becomes admin, so the fresh instance is briefly open.
 Upload media to the 100 GB `media` volume; resize it to your library.
 
-> **GPU note:** a PaaS does not pass through a GPU, so transcoding is
+> **GPU note:** Lyngbak does not pass through a GPU, so transcoding is
 > CPU-only. Direct-play (when the client supports the source format) uses
 > almost no CPU and works great; software transcoding costs roughly one
 > core per 1080p stream, so size the plan accordingly or prefer
@@ -39,7 +39,6 @@ Upload media to the 100 GB `media` volume; resize it to your library.
 Media and the SQLite databases need a real filesystem (library scanning,
 random writes), so everything lives on RWO volumes - keep `replicas` at 1.
 
-Plex is moving features behind Plex Pass ($6.99/month, lifetime jumping to
-$749.99 on Jul 1 2026); Netflix and friends rent you a rotating catalogue.
-Jellyfin is one plan streaming a library that is entirely yours, with no
+Plex is moving features behind Plex Pass, a paid subscription; Netflix and
+friends rent you a rotating catalogue. Jellyfin is one stack streaming a library that is entirely yours, with no
 account upsell. GPL-2.0.

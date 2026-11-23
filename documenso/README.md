@@ -1,6 +1,6 @@
 # Documenso
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=documenso&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=documenso&type=stack)
 
 [Documenso](https://documenso.com) - the open-source DocuSign
 alternative: signing workflows, templates, teams, and an API, with real
@@ -12,7 +12,7 @@ no volumes (the signing cert rides env as base64).
 | Service | Role | Public |
 |---|---|---|
 | `documenso` | app + API (`:5000`) | yes |
-| `db` | Postgres 14+ - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres 14+ - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## The signing certificate
 
@@ -30,7 +30,7 @@ docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `documenso`. The
 managed Postgres is provisioned and auto-wired. Required variables:

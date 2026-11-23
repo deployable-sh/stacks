@@ -1,6 +1,6 @@
 # Umami
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=umami&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=umami&type=stack)
 
 [Umami](https://umami.is) v3 - privacy-first web analytics: no cookies,
 no cross-site tracking, GDPR/PECR-friendly, with a clean dashboard and a
@@ -12,7 +12,7 @@ no cross-site tracking, GDPR/PECR-friendly, with a clean dashboard and a
 | Service | Role | Public |
 |---|---|---|
 | `umami` | dashboard + collection API (`:5000`) | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -22,7 +22,7 @@ docker compose up -d
 open http://localhost:5000 # admin / umami - change it immediately
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `umami`. The managed
 Postgres is provisioned and `DATABASE_URL` auto-wired; one required

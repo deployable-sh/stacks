@@ -1,6 +1,6 @@
 # Garage
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=garage&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=garage&type=stack)
 
 [Garage](https://garagehq.deuxfleurs.fr) - the S3-compatible object
 store the self-hosting community moved to after MinIO archived its open
@@ -23,7 +23,7 @@ management UI (which now does more than MinIO's gutted console did).
 cp .env.example .env && docker compose up -d --build
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `garage`. Required
 variables: **`GARAGE_RPC_SECRET`** (hex) and **`GARAGE_ADMIN_TOKEN`**.

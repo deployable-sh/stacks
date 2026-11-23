@@ -8,12 +8,12 @@ export const listmonk: AppBase = {
   license: 'AGPL-3.0',
   licenseTier: 'network',
   tagline:
-    'Self-hosted newsletters and mailing lists - millions of subscribers on a flat plan, sent through any relay you like.',
+    'Self-hosted newsletters and mailing lists - millions of subscribers with no per-subscriber fee, sent through any relay you like.',
   category: 'Email & Newsletters',
   status: 'stable',
   seoTitle: 'Self-host listmonk: newsletters and mailing lists',
   seoDescription:
-    'Deploy listmonk - subscriber management, campaigns, templates and analytics on a managed Postgres - in one step for $13/month. Replace per-subscriber newsletter pricing; send via SES, Resend, or any SMTP.',
+    'Deploy listmonk - subscriber management, campaigns, templates and analytics on a managed Postgres - in one step. Replace per-subscriber newsletter pricing; send via SES, Resend, or any SMTP.',
   keywords: [
     'self-host listmonk',
     'listmonk docker compose',
@@ -24,8 +24,8 @@ export const listmonk: AppBase = {
   ],
   intro: [
     'Newsletter SaaS prices by subscriber count, which means your bill grows precisely when your project succeeds. listmonk decouples that: a single Go binary on Postgres that manages subscribers, double opt-in, campaigns, templates, and analytics - while delivery goes through whatever relay you configure.',
-    'That architecture is the honest one for a PaaS: platforms cannot send port-25 mail credibly (nobody can, from shared IPs), so listmonk hands delivery to SES (~$0.10 per 1,000 emails), Resend, Postmark, or Mailgun - configured in the admin UI - and owns everything else.',
-    'This template is fully env-driven on a managed Postgres, with listmonk’s idempotent install/upgrade running on every deploy. A 50,000-subscriber list that costs hundreds monthly on hosted platforms runs here for $13 plus relay postage.',
+    'That architecture is the honest one for this platform: platforms cannot send port-25 mail credibly (nobody can, from shared IPs), so listmonk hands delivery to SES (~$0.10 per 1,000 emails), Resend, Postmark, or Mailgun - configured in the admin UI - and owns everything else.',
+    'This template is fully env-driven on a managed Postgres, with listmonk’s idempotent install/upgrade running on every deploy. A 50,000-subscriber list that hosted platforms price by subscriber count runs here with no per-subscriber fee - only relay postage.',
   ],
   features: [
     'Subscriber management with double opt-in and custom attributes',
@@ -37,7 +37,7 @@ export const listmonk: AppBase = {
   ],
   topology: [
     { service: 'listmonk', role: 'admin + public pages (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [{ name: 'LISTMONK_ADMIN_PASSWORD', what: 'first-run admin bootstrap (with LISTMONK_ADMIN_USER)' }],
   ramMiB: 1536,
@@ -47,7 +47,7 @@ export const listmonk: AppBase = {
   faq: [
     {
       q: 'What does sending actually cost?',
-      a: 'The relay’s rates: Amazon SES is ~$0.10 per 1,000 emails, Resend Pro is $20/month for 50k, Postmark $15/month for 10k. listmonk adds no per-subscriber or per-send fee on top - a 100k-send month through SES costs about $10 in postage plus this $13 plan.',
+      a: 'The relay’s rates: Amazon SES is ~$0.10 per 1,000 emails, Resend Pro is $20/month for 50k, Postmark $15/month for 10k. listmonk adds no per-subscriber or per-send fee on top - a 100k-send month through SES costs about $10 in postage.',
     },
     {
       q: 'Why not just use the relay’s own campaign tools?',

@@ -14,7 +14,7 @@ export const zitadel: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Zitadel: passkeys-first identity with Docker Compose',
   seoDescription:
-    'Deploy Zitadel - OIDC, SAML, passkeys, and B2B multi-tenant organizations in a single Go binary on a managed Postgres - in one step for $13/month. The modern Okta alternative.',
+    'Deploy Zitadel - OIDC, SAML, passkeys, and B2B multi-tenant organizations in a single Go binary on a managed Postgres - in one step. The modern Okta alternative.',
   keywords: [
     'self-host zitadel',
     'zitadel docker compose',
@@ -26,7 +26,7 @@ export const zitadel: AppBase = {
   intro: [
     'Zitadel is the newest generation of identity server: passkeys as a first-class login method, multi-tenant organizations baked into the data model (each B2B customer gets an org with its own users, policies, and branding), and custom logic via JS actions - all in a single stateless Go binary that idles around half a gigabyte.',
     'The deployment is the cleanest in the identity lane: one container plus the managed Postgres, fully env-configured, with the masterkey as the only generated secret. The one sharp edge is flagged loudly: the external domain is baked into instance data at first setup - set the final domain before the first deploy.',
-    'For B2B SaaS builders the comparison is Okta and WorkOS: $6/user/month with a $1,500 annual minimum on one side, $125/month per SSO connection on the other. Zitadel ships SSO connections and orgs as ordinary features of a $13/month stack.',
+    'For B2B SaaS builders the comparison is Okta and WorkOS: $6/user/month with a $1,500 annual minimum on one side, $125/month per SSO connection on the other. Zitadel ships SSO connections and orgs as ordinary features of a self-hosted stack.',
   ],
   features: [
     'Passkeys-first login, plus OIDC, OAuth2, and SAML',
@@ -38,7 +38,7 @@ export const zitadel: AppBase = {
   ],
   topology: [
     { service: 'zitadel', role: 'identity server (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ZITADEL_MASTERKEY', what: 'exactly 32 characters' },
@@ -52,7 +52,7 @@ export const zitadel: AppBase = {
   faq: [
     {
       q: 'Zitadel, authentik, or Keycloak?',
-      a: 'Zitadel for passkeys-first UX, B2B multi-tenancy, and the smallest footprint; authentik for visual flow design and ops comfort; Keycloak for maximum protocol depth and enterprise lineage. All three are in this catalogue at $13-25/month - deploying two to compare costs less than a week of any identity SaaS.',
+      a: 'Zitadel for passkeys-first UX, B2B multi-tenancy, and the smallest footprint; authentik for visual flow design and ops comfort; Keycloak for maximum protocol depth and enterprise lineage. All three are in this catalogue, so you can deploy two and compare.',
     },
     {
       q: 'What is the external-domain warning about?',
@@ -64,7 +64,7 @@ export const zitadel: AppBase = {
     },
     {
       q: 'How does it compare to Okta or WorkOS for B2B?',
-      a: 'Okta Workforce starts at $6/user/month with a $1,500/year minimum; WorkOS charges $125/month per SSO connection. Zitadel makes each customer an organization with their own SSO config - unlimited orgs and connections, on the flat plan.',
+      a: 'Okta Workforce prices per user per month with an annual minimum; WorkOS charges per SSO connection. Zitadel makes each customer an organization with their own SSO config - unlimited orgs and connections.',
     },
   ],
 };

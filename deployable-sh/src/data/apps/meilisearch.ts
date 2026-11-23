@@ -8,7 +8,7 @@ export const meilisearch: AppBase = {
   license: 'MIT',
   licenseTier: 'permissive',
   tagline:
-    'Instant, typo-tolerant search in a single container - the Algolia experience at a flat self-hosted price.',
+    'Instant, typo-tolerant search in a single container - the Algolia experience with no per-search meter.',
   category: 'Search & Vectors',
   status: 'stable',
   seoTitle: 'Self-host Meilisearch: instant search with Docker Compose',
@@ -25,7 +25,7 @@ export const meilisearch: AppBase = {
   intro: [
     'Meilisearch is the open-source answer to "search that feels like Algolia": results as you type in under 50 ms, typo tolerance that just works, faceting, filtering, synonyms, and lately hybrid semantic search. It is a single Rust binary, which makes it a perfect self-hosting citizen.',
     'This template runs Meilisearch in production mode behind a master key - keyless requests are rejected - with a 5 GB volume for indexes. It is public on its app domain by design: derive scoped search keys (GET /keys) for browsers, keep the master key server-side, and you have a complete search backend.',
-    'Where Algolia meters by the thousand searches and records, this is a flat $7/month for most projects. Search is the funnel feature users notice; the bill should not be.',
+    'Where Algolia meters by the thousand searches and records, here searches and records are not metered. Search is the funnel feature users notice; the bill should not be.',
   ],
   features: [
     'Sub-50 ms instant search with built-in typo tolerance',
@@ -47,11 +47,11 @@ export const meilisearch: AppBase = {
   faq: [
     {
       q: 'Is Meilisearch a real Algolia alternative?',
-      a: 'For most product search, docs search, and app search use cases - yes. Same instant-results UX, InstantSearch-compatible libraries, typo tolerance and faceting. What you give up is Algolia’s global edge network and some enterprise analytics; what you gain is a flat price and your data on your infrastructure.',
+      a: 'For most product search, docs search, and app search use cases - yes. Same instant-results UX, InstantSearch-compatible libraries, typo tolerance and faceting. What you give up is Algolia’s global edge network and some enterprise analytics; what you gain is no per-search metering and your data on your infrastructure.',
     },
     {
       q: 'How much does self-hosted Meilisearch cost vs Algolia or Meilisearch Cloud?',
-      a: 'This template runs on the $7/month 1 GiB Miget hobby plan, flat, with no per-search or per-record metering. Algolia and Meilisearch Cloud both price by usage tiers that typically exceed that within the first serious project.',
+      a: 'This template runs on 1 GiB with no per-search or per-record metering - you pay for the compute it reserves, on a flat resource or by the second on Usage Billing. Algolia and Meilisearch Cloud both price by usage tiers on searches and records.',
     },
     {
       q: 'Is it safe that Meilisearch is publicly reachable?',

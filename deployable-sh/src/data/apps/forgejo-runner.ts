@@ -13,7 +13,7 @@ export const forgejoRunner: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host a Forgejo Actions runner (works with Codeberg)',
   seoDescription:
-    'Deploy a Forgejo Actions runner in one step - host-mode jobs, GitHub-Actions-compatible syntax, serves self-hosted Forgejo or Codeberg. $13/month flat, no minute metering.',
+    'Deploy a Forgejo Actions runner in one step - host-mode jobs, GitHub-Actions-compatible syntax, serves self-hosted Forgejo or Codeberg. No minute metering.',
   keywords: [
     'forgejo runner docker',
     'codeberg actions runner',

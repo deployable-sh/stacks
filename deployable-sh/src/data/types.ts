@@ -58,7 +58,7 @@ export interface AppData {
   seoTitle: string;
   seoDescription: string;
   keywords: string[];
-  /** Optional long-form production guide (miget.com blog) */
+  /** Optional long-form production guide (lyngbak.com blog) */
   guideUrl?: string;
   /** Curated complementary stacks (slugs); absent -> same-category siblings render instead */
   related?: string[];

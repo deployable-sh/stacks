@@ -12,7 +12,7 @@ export const linkwarden: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Linkwarden: bookmark manager with page archiving',
   seoDescription:
-    'Deploy Linkwarden - bookmarks that auto-archive as screenshots, PDFs, and readable HTML - in one step on a managed Postgres for $25/month. Outlives Pocket and Raindrop.',
+    'Deploy Linkwarden - bookmarks that auto-archive as screenshots, PDFs, and readable HTML - in one step on a managed Postgres. Outlives Pocket and Raindrop.',
   keywords: [
     'self-host linkwarden',
     'linkwarden docker compose',
@@ -37,7 +37,7 @@ export const linkwarden: AppBase = {
   topology: [
     { service: 'linkwarden', role: 'app + archiving (:3000, fixed)', isPublic: 'no' },
     { service: 'web', role: 'nginx :5000 -> linkwarden:3000', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'NEXTAUTH_SECRET', what: 'session secret' },

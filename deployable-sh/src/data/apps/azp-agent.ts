@@ -8,12 +8,12 @@ export const azpAgent: AppBase = {
   license: 'MIT',
   licenseTier: 'permissive',
   tagline:
-    'A self-hosted Azure DevOps agent from Microsoft’s official recipe - $13/month vs $40/month per hosted parallel job.',
+    'A self-hosted Azure DevOps agent from Microsoft’s official recipe - your own compute instead of a fee per hosted parallel job.',
   category: 'Dev Tools',
   status: 'stable',
   seoTitle: 'Self-host an Azure Pipelines agent with Docker Compose',
   seoDescription:
-    'Deploy an Azure DevOps self-hosted agent in one step - built from Microsoft’s official Dockerfile recipe, auto-registering into your pool. $13/month flat vs $40/month per Microsoft-hosted parallel job.',
+    'Deploy an Azure DevOps self-hosted agent in one step - built from Microsoft’s official Dockerfile recipe, auto-registering into your pool. Your own compute instead of a fee per Microsoft-hosted parallel job.',
   keywords: [
     'azure pipelines self-hosted agent',
     'azure devops agent docker',
@@ -23,7 +23,7 @@ export const azpAgent: AppBase = {
     'azure pipelines docker compose',
   ],
   intro: [
-    'Azure DevOps prices CI by the parallel job: $40/month per Microsoft-hosted pipeline, $15/month per additional self-hosted one - and the free grant for new organizations currently requires a request form. Bringing your own agent is the documented, encouraged escape hatch.',
+    'Azure DevOps prices CI by the parallel job: a monthly fee per Microsoft-hosted pipeline, a smaller one per additional self-hosted one - and the free grant for new organizations currently requires a request form. Bringing your own agent is the documented, encouraged escape hatch.',
     'Microsoft ships no agent container image; their docs provide a Dockerfile recipe instead - which is exactly what this template packages. On first boot the agent downloads itself from your organization, registers into the pool with your PAT, and starts taking jobs; on shutdown it deregisters cleanly.',
     'Script, checkout, and task steps run in-container. The usual platform note applies: no Docker daemon, so container jobs and Docker tasks stay on hosted agents or switch to rootless builders.',
   ],
@@ -33,7 +33,7 @@ export const azpAgent: AppBase = {
     'Pool-based targeting: pool: Default in your YAML',
     'Service-principal auth supported upstream if PATs are banned',
     'Extend the Dockerfile with your toolchains',
-    'Unlimited minutes - the plan is the bill',
+    'Unlimited minutes - no per-minute billing',
   ],
   topology: [
     { service: 'agent', role: 'Azure Pipelines agent, outbound to dev.azure.com', isPublic: 'no - no ingress needed' },
@@ -50,7 +50,7 @@ export const azpAgent: AppBase = {
   faq: [
     {
       q: 'What does this replace, cost-wise?',
-      a: 'Each Microsoft-hosted parallel job is $40/month; each extra self-hosted parallel job license is $15/month (the first is free). The agent’s compute here rides the same flat plan as the rest of your stack - so a second and third pipeline cost license fees only, not VM bills.',
+      a: 'Azure DevOps charges a monthly fee per Microsoft-hosted parallel job and a lower license fee per extra self-hosted parallel job (the first is free). The agent’s compute here can share a flat resource with the rest of your stack - so a second and third pipeline cost license fees, not separate VM bills.',
     },
     {
       q: 'Why is there no official agent image?',

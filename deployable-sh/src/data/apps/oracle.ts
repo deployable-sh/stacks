@@ -14,7 +14,7 @@ export const oracle: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Oracle Database Free with Docker Compose',
   seoDescription:
-    'Deploy Oracle Database Free (26ai) in one step for $25/month - legal for production under Oracle’s Free Use Terms, with hard caps of 2 cores, 2 GB RAM and 12 GB user data. Multi-arch image.',
+    'Deploy Oracle Database Free (26ai) in one step - legal for production under Oracle’s Free Use Terms, with hard caps of 2 cores, 2 GB RAM and 12 GB user data. Multi-arch image.',
   keywords: [
     'oracle database docker compose',
     'oracle database free production',
@@ -63,11 +63,11 @@ export const oracle: AppBase = {
     },
     {
       q: 'How do applications connect?',
-      a: 'From the same Miget project: oracle:1521/FREEPDB1 - e.g. jdbc:oracle:thin:@//oracle:1521/FREEPDB1 with the app user, or sqlplus app/<password>@//oracle:1521/FREEPDB1. The instance is private with no ingress route.',
+      a: 'From the same Lyngbak project: oracle:1521/FREEPDB1 - e.g. jdbc:oracle:thin:@//oracle:1521/FREEPDB1 with the app user, or sqlplus app/<password>@//oracle:1521/FREEPDB1. The instance is private with no ingress route.',
     },
     {
       q: 'How does this compare to Oracle’s cloud database pricing?',
-      a: 'OCI’s always-on managed Oracle offerings meter ECPUs and storage by the hour and land at multiples of this $25/month plan. Oracle even has an Always Free tier on OCI - the honest comparison - but it ties you to OCI; this template puts the same free engine next to your apps on your platform.',
+      a: 'OCI’s always-on managed Oracle offerings meter ECPUs and storage by the hour. Oracle even has an Always Free tier on OCI - the honest comparison - but it ties you to OCI; this template puts the same free engine next to your apps on your platform.',
     },
   ],
 };

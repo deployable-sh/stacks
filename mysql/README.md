@@ -1,13 +1,13 @@
 # MySQL (standalone)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mysql&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mysql&type=stack)
 
 [MySQL](https://www.mysql.com) 8.4 LTS - the world's most popular open-
 source relational database, as a single self-hosted node. Configured
 entirely through the official image's environment variables, with data on
 a volume.
 
-> Miget offers **managed MySQL** as an addon (backups, failover handled
+> Lyngbak offers **managed MySQL** as an addon (backups, failover handled
 > for you) - prefer it for most apps. This template is for full control of
 > the version and configuration, or a private in-project database.
 
@@ -18,7 +18,7 @@ cp .env.example .env && docker compose up -d
 mysql -h127.0.0.1 -uroot -p"$MYSQL_ROOT_PASSWORD"
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `mysql`. It is
 **internal-only** (no public port) - apps in the same project connect at
@@ -29,5 +29,5 @@ created on first boot. Data persists on the volume; keep `replicas` at 1
 
 For high availability see **mysql-innodb-cluster** (Group Replication) or
 **percona-xtradb-cluster**. AWS RDS for MySQL starts around $15/month for
-the smallest instance and more for Multi-AZ; this is one flat plan on your
-own infrastructure. GPLv2.
+the smallest instance and more for Multi-AZ; this runs on your own
+infrastructure. GPLv2.

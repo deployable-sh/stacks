@@ -23,7 +23,7 @@ export const karakeep: AppBase = {
   ],
   intro: [
     'Karakeep (the app formerly known as Hoarder) is a "bookmark everything" hub: save links, notes, and images, and it automatically crawls and archives the page so your links never rot, takes a screenshot, full-text indexes everything for instant search, and can auto-tag with AI. Native mobile apps and a browser extension are included.',
-    'It is a three-service stack: the app and its built-in workers (port 5000, on embedded SQLite), a Meilisearch instance for search, and a headless Chrome for crawling and screenshots. On Miget the search and browser run as private sidecars; the app is the only public service.',
+    'It is a three-service stack: the app and its built-in workers (port 5000, on embedded SQLite), a Meilisearch instance for search, and a headless Chrome for crawling and screenshots. On Lyngbak the search and browser run as private sidecars; the app is the only public service.',
     'The AI tagging is the modern twist, and it stays on your terms: point it at this catalogue’s ollama or litellm to keep inference on your own infrastructure, or plug in an OpenAI key. Leave it off and everything else still works.',
   ],
   features: [
@@ -51,7 +51,7 @@ export const karakeep: AppBase = {
   faq: [
     {
       q: 'What does this replace?',
-      a: 'Pocket (shut down in 2025) and Raindrop.io Pro ($3/month) for read-it-later and bookmarking. Karakeep adds full-page archiving, real search, and optional AI tagging, with everything on infrastructure you own.',
+      a: 'Pocket (shut down in 2025) and Raindrop.io Pro (a monthly subscription) for read-it-later and bookmarking. Karakeep adds full-page archiving, real search, and optional AI tagging, with everything on infrastructure you own.',
     },
     {
       q: 'Do I need an OpenAI key?',
@@ -59,7 +59,7 @@ export const karakeep: AppBase = {
     },
     {
       q: 'Why three services?',
-      a: 'The app and its workers run together on SQLite; Meilisearch powers instant full-text search; and a headless Chrome renders pages for archiving and screenshots. Miget has no managed substitute for those two, so they run as private sidecars.',
+      a: 'The app and its workers run together on SQLite; Meilisearch powers instant full-text search; and a headless Chrome renders pages for archiving and screenshots. Lyngbak has no managed substitute for those two, so they run as private sidecars.',
     },
   ],
 };

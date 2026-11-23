@@ -1,6 +1,6 @@
 # ClickHouse Cluster
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=clickhouse&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=clickhouse&type=stack)
 
 3-node [ClickHouse](https://clickhouse.com) cluster, one shard, three
 replicas, with **embedded ClickHouse Keeper** (no separate ZooKeeper pods).
@@ -14,7 +14,7 @@ curl "localhost:8123/?query=SELECT+host_name,host_address+FROM+system.clusters+W
   -u app:local-dev-only-change-me
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. One required variable:
 **`CLICKHOUSE_PASSWORD`**. Apps in the project connect to any node:

@@ -7,12 +7,12 @@ export const actual: AppBase = {
   upstreamUrl: 'https://actualbudget.org',
   license: 'MIT',
   licenseTier: 'permissive',
-  tagline: 'Local-first envelope budgeting - end-to-end encrypted, synced by a $5 server you own.',
+  tagline: 'Local-first envelope budgeting - end-to-end encrypted, synced by a server you own.',
   category: 'Productivity & PM',
   status: 'stable',
   seoTitle: 'Self-host Actual Budget: open-source envelope budgeting',
   seoDescription:
-    'Deploy Actual Budget - local-first envelope budgeting with end-to-end encrypted sync - in one step for $5/month. The open-source YNAB alternative.',
+    'Deploy Actual Budget - local-first envelope budgeting with end-to-end encrypted sync - in one step. The open-source YNAB alternative.',
   keywords: [
     'self-host actual budget',
     'actual budget docker compose',
@@ -41,7 +41,7 @@ export const actual: AppBase = {
   faq: [
     {
       q: 'How does this compare to YNAB?',
-      a: 'Same envelope methodology; YNAB charges ~$110/year and holds your data. Actual is $5/month of server (which can share a plan with everything else here), with budgets end-to-end encrypted - the server operator (you, but it matters on principle) cannot read them.',
+      a: 'Same envelope methodology; YNAB charges a yearly subscription and holds your data. Actual is a small server you run (which can share a resource with everything else here), with budgets end-to-end encrypted - the server operator (you, but it matters on principle) cannot read them.',
     },
     {
       q: 'What does end-to-end encryption mean here?',

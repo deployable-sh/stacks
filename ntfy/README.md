@@ -1,6 +1,6 @@
 # ntfy
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=ntfy&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=ntfy&type=stack)
 
 [ntfy](https://ntfy.sh) - push notifications as an HTTP primitive:
 `curl -d "backup done" https://your-domain/alerts` and every subscribed
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 curl -u admin:yourpass -d "hello" localhost:5000/test
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `ntfy`. Required
 variables: **`NTFY_BASE_URL`** (the app's https domain) and

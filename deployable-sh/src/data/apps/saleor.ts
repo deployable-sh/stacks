@@ -25,7 +25,7 @@ export const saleor: AppBase = {
   intro: [
     'Saleor is what e-commerce looks like when the API comes first: a single GraphQL endpoint covering products, channels, checkout, payments, and orders, built for teams shipping custom storefronts. BSD-3 licensed, with official images - the rare headless commerce platform that is genuinely deployable rather than scaffold-only.',
     'This template mirrors the official saleor-platform topology: API core and Celery worker on a managed Postgres, a noeviction Valkey broker, the dashboard SPA, and a migrate sidecar that applies migrations and bootstraps your superuser. The API and dashboard each get their own domain via thin nginx proxies.',
-    'The pricing contrast is the starkest on this site: Saleor Cloud starts at $1,599/month (Select tier, then 0.8% of GMV overage). The identical BSD core on this stack runs $25-49/month with no GMV arithmetic at all.',
+    'The pricing contrast is the starkest on this site: Saleor Cloud starts at $1,599/month (Select tier, then 0.8% of GMV overage). The identical BSD core on this stack has no GMV arithmetic at all.',
   ],
   features: [
     'GraphQL-first API: products, channels, checkout, payments, orders',
@@ -53,8 +53,8 @@ export const saleor: AppBase = {
     'Eight services but lean ones: 1 GiB each for API and worker carries real stores. Keep the api and dashboard image tags on the same minor version when upgrading.',
   faq: [
     {
-      q: 'Why is Saleor Cloud $1,599/month when this is $25?',
-      a: 'Saleor Cloud is positioned for funded mid-market teams: its Select tier bundles $200K/month GMV, SLAs, and their ops. The BSD-3 core is the same software - self-hosting trades their ops team for your deploy button, and removes GMV percentages from your unit economics entirely.',
+      q: 'Why is Saleor Cloud $1,599/month when the core is free?',
+      a: 'Saleor Cloud is positioned for funded mid-market teams: its Select tier bundles a GMV allowance, SLAs, and their ops. The BSD-3 core is the same software - self-hosting trades their ops team for your deploy button, and removes GMV percentages from your unit economics entirely.',
     },
     {
       q: 'Saleor or PrestaShop - which one for my shop?',

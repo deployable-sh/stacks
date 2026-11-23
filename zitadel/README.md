@@ -1,6 +1,6 @@
 # Zitadel
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=zitadel&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=zitadel&type=stack)
 
 [Zitadel](https://zitadel.com) - modern identity infrastructure: OIDC,
 SAML, passkeys-first login, multi-tenant organizations, and JS actions
@@ -22,7 +22,7 @@ open http://localhost:5000
 # zitadel-admin@zitadel.localhost / Password1! (forced change on login)
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `zitadel`. The
 managed Postgres is provisioned and auto-wired. Required variables:
@@ -34,7 +34,7 @@ trio (see above). First login: `zitadel-admin@zitadel.localhost` /
 Zitadel vs the catalogue's `keycloak` and `authentik`: pick Zitadel for
 passkeys-first UX, B2B multi-tenancy (each customer gets an org), and
 the smallest footprint; Keycloak for enterprise-protocol breadth;
-authentik for visual flow design. All three run on a flat plan instead
+authentik for visual flow design. All three run on your own compute instead
 of per-MAU pricing.
 
 License note: Zitadel moved from Apache-2.0 to AGPL-3.0 with v3 (2025) -

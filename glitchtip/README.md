@@ -1,6 +1,6 @@
 # GlitchTip
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=glitchtip&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=glitchtip&type=stack)
 
 [GlitchTip](https://glitchtip.com), open-source, Sentry-API-compatible
 error tracking (point any Sentry SDK at its DSN) at a fraction of
@@ -13,7 +13,7 @@ self-hosted Sentry's footprint.
 | `web` | UI + API (`:5000`) | yes |
 | `worker` | Celery worker + beat | no |
 | `migrate` | idempotent Django migrations, then idles | no |
-| `db` / `queue` | Postgres / Valkey, real containers locally, **managed services on Miget** | no |
+| `db` / `queue` | Postgres / Valkey, real containers locally, **managed services on Lyngbak** | no |
 
 ## Local
 
@@ -23,7 +23,7 @@ docker compose up -d
 open http://localhost:5000     # register the first user (becomes superuser)
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Managed Postgres + Valkey are
 provisioned and auto-wired; the only required variable is **`SECRET_KEY`**

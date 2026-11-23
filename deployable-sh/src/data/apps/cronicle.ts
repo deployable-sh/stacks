@@ -13,7 +13,7 @@ export const cronicle: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Cronicle: cron with a web UI via Docker Compose',
   seoDescription:
-    'Deploy Cronicle - a cron replacement with a web UI, run history, job chaining, retries and alerting - in one step for $5/month. Stop losing crontabs to forgotten servers.',
+    'Deploy Cronicle - a cron replacement with a web UI, run history, job chaining, retries and alerting - in one step. Stop losing crontabs to forgotten servers.',
   keywords: [
     'self-host cronicle',
     'cron with web ui',

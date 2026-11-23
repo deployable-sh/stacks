@@ -1,6 +1,6 @@
 # Valkey Sentinel (HA)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=valkey-sentinel&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=valkey-sentinel&type=stack)
 
 High availability for [Valkey](https://valkey.io) with automatic failover,
 using Valkey's built-in Sentinel (the same design as Redis Sentinel). One
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d --build
 valkey-cli -p 26379 -a "$VALKEY_PASSWORD" sentinel get-master-addr-by-name mymaster
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `valkey-sentinel`. All
 six services are **internal-only**. Required variable:
