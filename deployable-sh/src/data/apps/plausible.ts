@@ -23,7 +23,7 @@ export const plausible: AppBase = {
   ],
   intro: [
     'Plausible is privacy-friendly web analytics: a clean, single-page dashboard that tells you what you need to know without cookies, without collecting personal data, and without a consent banner. The tracking script is roughly 75x smaller than Google Analytics. This is the self-hosted Community Edition.',
-    'It is a real analytics stack: the app and a managed Postgres for accounts and settings, plus a ClickHouse sidecar that stores the event data. Miget has no managed ClickHouse, so it runs as a private sidecar - a thin wrapper bakes the four tuning configs from Plausible’s official setup (ClickHouse otherwise assumes a 16 GB box) and another bakes the database migration step Plausible does not run on its own.',
+    'It is a real analytics stack: the app and a managed Postgres for accounts and settings, plus a ClickHouse sidecar that stores the event data. Lyngbak has no managed ClickHouse, so it runs as a private sidecar - a thin wrapper bakes the four tuning configs from Plausible’s official setup (ClickHouse otherwise assumes a 16 GB box) and another bakes the database migration step Plausible does not run on its own.',
     'You already have lighter analytics in this catalogue with umami; Plausible adds funnels, goals, custom events, and a more polished dashboard for when a project needs them - all with the visitor data sitting on infrastructure you own.',
   ],
   features: [
@@ -54,11 +54,11 @@ export const plausible: AppBase = {
     },
     {
       q: 'Why does it need ClickHouse?',
-      a: 'Plausible stores pageview events in ClickHouse, a columnar database built for fast analytics queries. Miget has no managed ClickHouse, so this template runs it as a private sidecar with a durable volume and the official low-resource tuning baked in.',
+      a: 'Plausible stores pageview events in ClickHouse, a columnar database built for fast analytics queries. Lyngbak has no managed ClickHouse, so this template runs it as a private sidecar with a durable volume and the official low-resource tuning baked in.',
     },
     {
       q: 'What does it cost compared to Plausible Cloud?',
-      a: 'Plausible Cloud starts at $9/month metered by pageviews. Self-hosted is one flat plan regardless of traffic, with the visitor data on your own infrastructure - the trade is that you run the ClickHouse sidecar yourself.',
+      a: 'Plausible Cloud prices by pageviews. Self-hosted, traffic is not metered - you pay for the compute the stack reserves, on a flat resource or by the second on Usage Billing - and the visitor data stays on your own infrastructure; the trade is that you run the ClickHouse sidecar yourself.',
     },
   ],
 };

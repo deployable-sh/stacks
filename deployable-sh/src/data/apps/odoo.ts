@@ -13,7 +13,7 @@ export const odoo: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Odoo Community with Docker Compose',
   seoDescription:
-    'Deploy Odoo Community 18 - CRM, sales, inventory, accounting, projects, website, and ecommerce - in one step on a managed Postgres for $25/month. The per-user-free Odoo Online alternative.',
+    'Deploy Odoo Community 18 - CRM, sales, inventory, accounting, projects, website, and ecommerce - in one step on a managed Postgres. The per-user-free Odoo Online alternative.',
   keywords: [
     'self-host odoo',
     'odoo docker compose',
@@ -25,7 +25,7 @@ export const odoo: AppBase = {
   intro: [
     'Odoo is the open-source business suite that actually spans the business: CRM, sales, inventory, accounting, manufacturing, projects, HR, a website builder, and ecommerce, all sharing one data model, with a large app store on top. The Community edition (LGPL-3) is genuinely capable on its own.',
     'This template runs Odoo 18 on a managed Postgres in threaded mode, which keeps websockets and live chat on a single HTTP port - so the whole thing serves from :5000 with no second longpolling port to route. A thin entrypoint writes Odoo’s config from env (the master password has no env var upstream), keeping the secret out of the image.',
-    'Odoo Online charges per user per month ($38.90 Standard, $76.20 Custom); Community self-hosted is unlimited users on a flat plan - you trade Enterprise-only modules and official support for that.',
+    'Odoo Online charges per user per month ($38.90 Standard, $76.20 Custom); Community self-hosted is unlimited users, not priced per user - you trade Enterprise-only modules and official support for that.',
   ],
   features: [
     'CRM, sales, inventory, accounting, projects, manufacturing, HR',
@@ -37,7 +37,7 @@ export const odoo: AppBase = {
   ],
   topology: [
     { service: 'odoo', role: 'web + all apps (:5000, threaded)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - real container locally, **managed Postgres on Miget**', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - real container locally, **managed Postgres on Lyngbak**', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ODOO_ADMIN_PASSWORD', what: 'master password (gates DB create/drop/backup)' },
@@ -50,7 +50,7 @@ export const odoo: AppBase = {
   faq: [
     {
       q: 'How does this compare to Odoo Online pricing?',
-      a: 'Odoo Online is per-user: Standard $38.90/user/month, Custom $76.20 - a 10-person company is $389-762/month. Community self-hosted here is $25/month flat with unlimited users. You give up Enterprise-only apps (some accounting/studio features) and official support.',
+      a: 'Odoo Online is per-user: Standard and Custom are both priced per user per month, so the bill scales with headcount. Community self-hosted here has unlimited users and no per-user fee. You give up Enterprise-only apps (some accounting/studio features) and official support.',
     },
     {
       q: 'Why is it pinned to Odoo 18, and why threaded mode?',

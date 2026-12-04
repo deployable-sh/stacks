@@ -1,6 +1,6 @@
 # PrestaShop
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=prestashop&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=prestashop&type=stack)
 
 [PrestaShop](https://www.prestashop-project.org) 9 - the open-source
 storefront that runs a huge share of European e-commerce: catalogue,
@@ -14,7 +14,7 @@ by a self-hosted MySQL.
 |---|---|---|
 | `prestashop` | shop + back office at `/admin` (`:80`) | no |
 | `web` | nginx `:5000` -> `prestashop:80` | yes |
-| `db` | MySQL 8 container (local and on Miget) | no |
+| `db` | MySQL 8 container (local and on Lyngbak) | no |
 
 ## The one thing to get right
 
@@ -31,7 +31,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000        # back office at /admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `prestashop`. The
 MySQL container is deployed alongside the app. Required variables:

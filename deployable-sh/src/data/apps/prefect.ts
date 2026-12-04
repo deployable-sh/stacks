@@ -13,7 +13,7 @@ export const prefect: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Prefect 3 server with Docker Compose',
   seoDescription:
-    'Deploy a Prefect 3 server - UI, API, and schedules on a managed Postgres, with outbound-polling workers - for $13/month flat. The Pythonic alternative to Prefect Cloud per-seat plans.',
+    'Deploy a Prefect 3 server - UI, API, and schedules on a managed Postgres, with outbound-polling workers. The Pythonic alternative to Prefect Cloud per-seat plans.',
   keywords: [
     'self-host prefect',
     'prefect docker compose',
@@ -24,8 +24,8 @@ export const prefect: AppBase = {
   ],
   intro: [
     'Prefect’s pitch is that orchestration should feel like Python: decorate a function, deploy it, and the server handles schedules, retries, state, and a clean UI of every run. No DAG files, no DSL - flows are code in your repo.',
-    'The architecture is PaaS-shaped by design: this template runs the server (UI + API + scheduler, basic-auth protected) on a managed Postgres, while WORKERS - the processes that execute your flow code - run as separate apps polling outbound, exactly like this catalogue’s CI runners. No ingress to workers, scale them per workload.',
-    'Prefect Cloud’s team plans start around $100/month; the open-source server is the full orchestration engine at $13.',
+    'The architecture fits the platform by design: this template runs the server (UI + API + scheduler, basic-auth protected) on a managed Postgres, while WORKERS - the processes that execute your flow code - run as separate apps polling outbound, exactly like this catalogue’s CI runners. No ingress to workers, scale them per workload.',
+    'Prefect Cloud’s team plans start around $100/month; the open-source server is the full orchestration engine, self-hosted.',
   ],
   features: [
     'Flows as decorated Python functions - no DSL, no DAG files',
@@ -37,7 +37,7 @@ export const prefect: AppBase = {
   ],
   topology: [
     { service: 'prefect', role: 'server: UI + API + scheduler (:5000, basic auth)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'PREFECT_AUTH_STRING', what: 'user:password basic auth (clients use the same value)' },
@@ -51,7 +51,7 @@ export const prefect: AppBase = {
   faq: [
     {
       q: 'Kestra or Prefect - the catalogue has both?',
-      a: 'By language of thought: Kestra is declarative YAML authored in the UI (zero code-deployment story); Prefect is Python in your repo with the ergonomics Python people expect. Data teams split on this honestly - both are flat-priced here, so taste can decide.',
+      a: 'By language of thought: Kestra is declarative YAML authored in the UI (zero code-deployment story); Prefect is Python in your repo with the ergonomics Python people expect. Data teams split on this honestly - both run here on the same terms, so taste can decide.',
     },
     {
       q: 'Where does my flow code actually run?',
@@ -59,7 +59,7 @@ export const prefect: AppBase = {
     },
     {
       q: 'How does this compare to Prefect Cloud?',
-      a: 'Cloud’s free Hobby tier is genuinely useful (2 users, 5 deployments); paid starts around $100/month. The self-hosted server has no user or deployment caps - Cloud adds their ops, RBAC, and push-work pools on top of the same engine.',
+      a: 'Cloud’s free Hobby tier is genuinely useful (2 users, 5 deployments); beyond it, Cloud is a paid subscription. The self-hosted server has no user or deployment caps - Cloud adds their ops, RBAC, and push-work pools on top of the same engine.',
     },
   ],
 };

@@ -13,7 +13,7 @@ export const usesend: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host useSend: the open-source Resend alternative',
   seoDescription:
-    'Deploy useSend - transactional email API, campaigns, contacts and analytics over your own AWS SES (~$0.10/1k emails) - in one step on a managed Postgres for $25/month.',
+    'Deploy useSend - transactional email API, campaigns, contacts and analytics over your own AWS SES (~$0.10/1k emails) - in one step on a managed Postgres.',
   keywords: [
     'self-host usesend',
     'unsend self-hosted',
@@ -54,7 +54,7 @@ export const usesend: AppBase = {
   faq: [
     {
       q: 'How does the cost compare to Resend?',
-      a: 'Resend Pro is $20/month for 50k emails, $35 for 100k. useSend is $25/month infrastructure plus SES postage (~$0.10/1k): 100k emails ≈ $35 total, 500k ≈ $75 - and the curve flattens where Resend’s tiers climb. Below ~50k/month, Resend’s simplicity honestly wins; above it, owning the platform does.',
+      a: 'Resend Pro prices by monthly email volume, in tiers. useSend is the compute the stack reserves plus SES postage (~$0.10/1k) - and the curve flattens where Resend’s tiers climb. At low volume Resend’s simplicity honestly wins; at high volume, owning the platform does.',
     },
     {
       q: 'Why is AWS SES required rather than any SMTP?',

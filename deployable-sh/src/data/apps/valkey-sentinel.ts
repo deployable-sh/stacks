@@ -10,7 +10,7 @@ export const valkeySentinel: AppBase = {
   tagline: 'Highly-available Valkey with automatic failover - one master, two replicas, three sentinels. BSD.',
   category: 'Caches & Key-Value',
   status: 'stable',
-  seoTitle: 'Self-host Valkey Sentinel (HA failover) on Miget',
+  seoTitle: 'Self-host Valkey Sentinel (HA failover) on Lyngbak',
   seoDescription:
     'Deploy a Valkey Sentinel HA topology - one master, two replicas, three sentinels - with automatic failover. BSD-licensed, Redis-protocol compatible. Sentinel clients route to the current master.',
   keywords: [
@@ -57,7 +57,7 @@ export const valkeySentinel: AppBase = {
     },
     {
       q: 'What does this save vs managed HA caches?',
-      a: 'Managed HA Redis/Valkey (ElastiCache Multi-AZ, Redis Cloud, Aiven) bills per node per month plus transfer. This is one flat plan on your own infrastructure for the whole topology.',
+      a: 'Managed HA Redis/Valkey (ElastiCache Multi-AZ, Redis Cloud, Aiven) bills per node per month plus transfer. This runs the whole topology on your own infrastructure, on a flat resource or by the second on Usage Billing.',
     },
   ],
 };

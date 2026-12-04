@@ -23,7 +23,7 @@ export const beszel: AppBase = {
   ],
   intro: [
     'Beszel is a refreshingly small server monitoring tool: CPU, memory, disk, network, temperatures, and per-container Docker stats, with history and configurable alerts (email, webhooks, ntfy, and more). The hub is a single Go binary embedding PocketBase, so it idles in well under 256 MB.',
-    'This template deploys the hub - the dashboard and database. The actual metrics come from lightweight agents you install on the machines you want to watch (your own VPS, bare-metal, or home server). An agent inside a Miget container would only see its own sandbox, so agents are not deployed here; install them where your workloads run and point them at this hub.',
+    'This template deploys the hub - the dashboard and database. The actual metrics come from lightweight agents you install on the machines you want to watch (your own VPS, bare-metal, or home server). An agent inside a Lyngbak container would only see its own sandbox, so agents are not deployed here; install them where your workloads run and point them at this hub.',
     'A thin wrapper sets the hub’s listen port to 5000 (its only port control is a command-line flag). Everything else is one volume and the embedded database - about as light as a monitoring stack gets.',
   ],
   features: [
@@ -31,7 +31,7 @@ export const beszel: AppBase = {
     'History plus alerts (email, webhook, ntfy, and more)',
     'Tiny footprint - Go binary + embedded PocketBase',
     'Multi-system dashboard from one hub',
-    'Agents installed on your own machines (not on the PaaS)',
+    'Agents installed on your own machines (not on Lyngbak)',
     'MIT-licensed; port-5000 wrapper',
   ],
   topology: [
@@ -49,11 +49,11 @@ export const beszel: AppBase = {
   faq: [
     {
       q: 'Why is only the hub deployed, not the agent?',
-      a: 'The agent monitors a real host (CPU, disk, Docker socket). Inside a Miget container it would only see its own sandbox, which is useless. So you deploy the hub here and install agents on the actual machines you want to watch - they dial back to this hub.',
+      a: 'The agent monitors a real host (CPU, disk, Docker socket). Inside a Lyngbak container it would only see its own sandbox, which is useless. So you deploy the hub here and install agents on the actual machines you want to watch - they dial back to this hub.',
     },
     {
       q: 'What does this save vs Datadog?',
-      a: 'Datadog and similar bill per host per month and meter retention. Beszel is one tiny ~$5/month plan watching as many of your machines as you like, with the data on your own infrastructure.',
+      a: 'Datadog and similar bill per host per month and meter retention. Beszel is one tiny deployment watching as many of your machines as you like, with the data on your own infrastructure.',
     },
     {
       q: 'How do I add a machine?',

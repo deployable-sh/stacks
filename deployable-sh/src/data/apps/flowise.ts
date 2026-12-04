@@ -14,7 +14,7 @@ export const flowise: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Flowise: visual LLM app builder with Docker Compose',
   seoDescription:
-    'Deploy Flowise - drag-and-drop chatflows and agents over 100+ LLM integrations, with APIs and embeddable widgets - in one step on a managed Postgres. No prediction caps, flat price.',
+    'Deploy Flowise - drag-and-drop chatflows and agents over 100+ LLM integrations, with APIs and embeddable widgets - in one step on a managed Postgres. No prediction caps.',
   keywords: [
     'self-host flowise',
     'flowise docker compose',
@@ -39,7 +39,7 @@ export const flowise: AppBase = {
   ],
   topology: [
     { service: 'flowise', role: 'builder UI + runtime APIs (:5000)', isPublic: 'yes (accounts)' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'JWT_AUTH_TOKEN_SECRET / JWT_REFRESH_TOKEN_SECRET / EXPRESS_SESSION_SECRET', what: 'session signing (openssl rand -hex 32 each)' },
@@ -54,7 +54,7 @@ export const flowise: AppBase = {
   faq: [
     {
       q: 'How does this compare to Flowise Cloud and Dify Cloud?',
-      a: 'Flowise Cloud Starter is $35/month capped at 10,000 predictions; Dify Cloud Professional is $59/month for 5,000 message credits. Self-hosted Flowise is $13/month with no prediction meter - the flows run against your own provider keys.',
+      a: 'Flowise Cloud prices by predictions (Starter is capped at 10,000), and Dify Cloud by message credits (5,000 on Professional). Self-hosted Flowise has no prediction meter - the flows run against your own provider keys.',
     },
     {
       q: 'Where did the FLOWISE_USERNAME/PASSWORD login go?',

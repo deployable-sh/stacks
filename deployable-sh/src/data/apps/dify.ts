@@ -14,7 +14,7 @@ export const dify: AppBase = {
   status: 'experimental',
   seoTitle: 'Self-host Dify: the LLM app platform with Docker Compose',
   seoDescription:
-    'Deploy Dify - visual LLM app builder with RAG, agents, and workflows - as a faithful 11-service stack for $49/month flat. No message-credit metering; honest complexity notes included.',
+    'Deploy Dify - visual LLM app builder with RAG, agents, and workflows - as a faithful 11-service stack. No message-credit metering; honest complexity notes included.',
   keywords: [
     'self-host dify',
     'dify docker compose',
@@ -26,7 +26,7 @@ export const dify: AppBase = {
   intro: [
     'Dify is the most complete LLM app platform in open source: a visual builder for chatbots, agents, and multi-step workflows, with built-in RAG over your documents, model management across providers, annotations, and usage observability. 120k+ GitHub stars say the demand is real.',
     'It is also, honestly, the heaviest template in this catalogue: eleven services mirroring upstream’s compose at the 1.14 line - api/worker/beat, web, the plugin daemon, a code-execution sandbox with its squid egress guard, same-origin nginx routing (which eliminates post-deploy URL variables), plus its own Postgres, noeviction Valkey, and bundled Qdrant. The experimental badge means exactly that: validate on a dev project, bump the version-locked images together.',
-    'Two honest notes carried from the license and pricing pages: self-hosting is single-tenant by license (one shared Dify for multiple customer tenants needs upstream permission), and Dify Cloud meters message credits ($59/month for 5,000) - which self-hosting does not.',
+    'Two honest notes carried from the license and pricing pages: self-hosting is single-tenant by license (one shared Dify for multiple customer tenants needs upstream permission), and Dify Cloud meters message credits - which self-hosting does not.',
   ],
   features: [
     'Visual builder: chatbots, agents, and multi-step workflows',
@@ -61,7 +61,7 @@ export const dify: AppBase = {
     },
     {
       q: 'How does the cost compare to Dify Cloud?',
-      a: 'Dify Cloud Professional is $59/month per workspace with 5,000 message credits and caps on apps and documents. This stack is $49/month flat with no credit metering - the LLM calls themselves bill at your providers either way (cap them via the litellm template).',
+      a: 'Dify Cloud Professional prices per workspace, with 5,000 message credits and caps on apps and documents. This stack has no credit metering - you pay for the compute it reserves, and the LLM calls themselves bill at your providers either way (cap them via the litellm template).',
     },
     {
       q: 'Why so many services?',

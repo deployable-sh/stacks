@@ -1,6 +1,6 @@
 # Karakeep
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=karakeep&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=karakeep&type=stack)
 
 [Karakeep](https://karakeep.app) (formerly Hoarder) - a self-hosted
 "bookmark everything" app: save links, notes, and images, and it
@@ -28,7 +28,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # the first signup becomes admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `karakeep`. Meilisearch
 and Chrome run as **private** sidecars; only `karakeep` is public.
@@ -43,6 +43,7 @@ redeploy to lock it down. AI auto-tagging is optional - set
 `OLLAMA_BASE_URL` to point at this catalogue's **ollama** or **litellm**
 (keeping inference on your own infrastructure), or `OPENAI_API_KEY`.
 
-Raindrop.io's Pro plan is $3/month and Pocket shut down in 2025; Karakeep
+Raindrop.io sells Pro as a monthly subscription and Pocket shut down in
+2025; Karakeep
 gives you archiving, search, and AI tagging on infrastructure you own.
 AGPL-3.0.

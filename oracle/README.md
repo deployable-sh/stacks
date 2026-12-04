@@ -1,6 +1,6 @@
 # Oracle Database Free
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=oracle&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=oracle&type=stack)
 
 [Oracle Database Free](https://www.oracle.com/database/free/) (the 26ai
 line) - the actual Oracle Database, free for development AND production
@@ -22,7 +22,7 @@ cp .env.example .env && docker compose up -d
 sqlplus app/$APP_USER_PASSWORD@//localhost:1521/FREEPDB1
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `oracle`. Required
 variables: **`ORACLE_PASSWORD`** (SYS/SYSTEM) and **`APP_USER_PASSWORD`**

@@ -1,6 +1,6 @@
 # Uptime Kuma
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=uptime-kuma&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=uptime-kuma&type=stack)
 
 [Uptime Kuma](https://github.com/louislam/uptime-kuma) v2 - self-hosted
 uptime monitoring: HTTP(S)/TCP/DNS/ping checks, alerting to 100+
@@ -14,7 +14,7 @@ docker compose up -d
 open http://localhost:5000   # the setup wizard creates the admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `uptime-kuma` - no
 variables. Open the app's domain and run the first-boot wizard (pick

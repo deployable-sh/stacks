@@ -7,23 +7,23 @@ export const mysql: AppBase = {
   upstreamUrl: 'https://www.mysql.com',
   license: 'GPL-2.0',
   licenseTier: 'copyleft',
-  tagline: 'The world`s most popular open-source database, as a single self-hosted node on a flat plan.',
+  tagline: 'The world’s most popular open-source database, as a single self-hosted node.',
   category: 'Databases',
   status: 'stable',
-  seoTitle: 'Self-host MySQL (standalone) on Miget',
+  seoTitle: 'Self-host MySQL (standalone) on Lyngbak',
   seoDescription:
-    'Run a standalone MySQL 8.4 LTS node configured by the official image`s environment variables, internal-only on your own infrastructure. Full control of version and config for one flat plan.',
+    'Run a standalone MySQL 8.4 LTS node configured by the official image’s environment variables, internal-only on your own infrastructure. Full control of version and config.',
   keywords: [
     'self-host mysql',
     'mysql docker compose',
     'mysql 8.4',
     'rds alternative',
     'mysql self-hosted',
-    'mysql miget',
+    'mysql lyngbak',
   ],
   intro: [
-    'MySQL is the most widely deployed open-source relational database, behind a huge share of web apps and frameworks. This template is a single MySQL 8.4 LTS node, configured entirely through the official image`s environment variables, with data on a volume and an app database and user created on first boot.',
-    'It runs internal-only on Miget - apps in the same project connect at mysql:3306. Miget also offers managed MySQL as an addon (backups and failover handled for you), which is the better choice for most apps; this template is for full control of the version and configuration.',
+    'MySQL is the most widely deployed open-source relational database, behind a huge share of web apps and frameworks. This template is a single MySQL 8.4 LTS node, configured entirely through the official image’s environment variables, with data on a volume and an app database and user created on first boot.',
+    'It runs internal-only on Lyngbak - apps in the same project connect at mysql:3306. Lyngbak also offers managed MySQL as an addon (backups and failover handled for you), which is the better choice for most apps; this template is for full control of the version and configuration.',
     'For high availability, the catalogue has mysql-innodb-cluster (Group Replication) and percona-xtradb-cluster (synchronous multi-primary); for the MariaDB fork, see the mariadb templates.',
   ],
   features: [
@@ -52,7 +52,7 @@ export const mysql: AppBase = {
     },
     {
       q: 'What does this save vs RDS?',
-      a: 'AWS RDS for MySQL starts around $15/month for the smallest instance and roughly doubles for Multi-AZ, plus storage and transfer. This is one flat plan on your own infrastructure.',
+      a: 'AWS RDS for MySQL prices by instance size, roughly doubling for Multi-AZ, plus storage and transfer. This runs on your own infrastructure, on a flat resource or by the second on Usage Billing.',
     },
     {
       q: 'How do I get high availability?',

@@ -12,7 +12,7 @@ export const freescout: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host FreeScout: free help desk and shared inbox',
   seoDescription:
-    'Deploy FreeScout - email-based help desk and shared inbox with mailboxes, saved replies, and modules - in one step on a self-hosted MySQL for $13/month. The per-agent-free Zendesk/Help Scout alternative.',
+    'Deploy FreeScout - email-based help desk and shared inbox with mailboxes, saved replies, and modules - in one step on a self-hosted MySQL. The per-agent-free Zendesk/Help Scout alternative.',
   keywords: [
     'self-host freescout',
     'freescout docker compose',
@@ -24,7 +24,7 @@ export const freescout: AppBase = {
   intro: [
     'FreeScout is the help desk that looks and feels like Help Scout but costs nothing per agent: a shared inbox over email, with conversations, mailboxes, tags, saved replies, assignments, and a module ecosystem for live chat, telephony, and more. AGPL, and genuinely lightweight.',
     'This template uses the actively-maintained nfrastack image (the once-popular tiredofit image is now deprecated) on a self-hosted MySQL. The image’s nginx is told to listen on 5000 (NGINX_LISTEN_PORT), so it is the public entrypoint directly - no separate proxy. File-based cache means no Redis; attachments, the app key, and installed modules live on the data volume.',
-    'Support tooling is per-agent everywhere else - Zendesk $55, Help Scout $25, Freshdesk $19 per agent per month. FreeScout is $13/month flat with unlimited agents; modules are one-time licenses, not subscriptions.',
+    'Support tooling is per-agent everywhere else - Zendesk, Help Scout, and Freshdesk all price per agent per month. FreeScout has unlimited agents; modules are one-time licenses, not subscriptions.',
   ],
   features: [
     'Shared inbox over email: conversations, assignments, tags',
@@ -36,7 +36,7 @@ export const freescout: AppBase = {
   ],
   topology: [
     { service: 'freescout', role: 'help desk (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'MySQL 8 container (local and on Miget)', isPublic: 'no' },
+    { service: 'db', role: 'MySQL 8 container (local and on Lyngbak)', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ADMIN_EMAIL / ADMIN_PASS', what: 'first admin account' },
@@ -48,7 +48,7 @@ export const freescout: AppBase = {
   faq: [
     {
       q: 'How does the cost compare to Zendesk or Help Scout?',
-      a: 'Zendesk Suite Team is $55/agent/month, Help Scout Standard $25/seat, Freshdesk Growth $19/agent. A 5-agent team is $95-275/month - versus $13/month flat here, agents uncounted. FreeScout’s paid modules are one-time licenses, not recurring seats.',
+      a: 'Zendesk Suite Team, Help Scout Standard, and Freshdesk Growth all price per agent or seat each month, so the bill grows with the team. Here agents are uncounted - you pay for the compute the stack reserves. FreeScout’s paid modules are one-time licenses, not recurring seats.',
     },
     {
       q: 'Which image does this use?',

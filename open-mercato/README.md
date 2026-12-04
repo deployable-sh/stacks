@@ -1,6 +1,6 @@
 # Open Mercato
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=open-mercato&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=open-mercato&type=stack)
 
 [Open Mercato](https://github.com/open-mercato/open-mercato) - the MIT
 "AI-engineering foundation framework": multi-tenant CRM/ERP/commerce
@@ -30,7 +30,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000/backend
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `open-mercato`.
 Required variables: **`JWT_SECRET`**, **`MEILISEARCH_MASTER_KEY`**,

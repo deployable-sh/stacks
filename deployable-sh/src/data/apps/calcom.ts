@@ -12,19 +12,19 @@ export const calcom: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Cal.com: the open-source Calendly alternative',
   seoDescription:
-    'Deploy Cal.com - booking pages, availability rules, team round-robin, workflows, and calendar sync - stateless on a managed Postgres. A flat-priced Calendly alternative on your own domain.',
+    'Deploy Cal.com - booking pages, availability rules, team round-robin, workflows, and calendar sync - stateless on a managed Postgres. A Calendly alternative without per-seat pricing, on your own domain.',
   keywords: [
     'self-host cal.com',
     'calcom docker compose',
     'calendly alternative self-hosted',
     'open source scheduling',
     'booking page self-hosted',
-    'cal.com miget',
+    'cal.com lyngbak',
   ],
   intro: [
     'Cal.com is open-source scheduling done properly: personal and team booking pages, fine-grained availability, round-robin and collective events, reminders and workflows, routing forms, and two-way sync with Google, Office 365, and CalDAV calendars. It is the self-hosted answer to Calendly.',
-    'The app is effectively stateless - every booking, event type, and connection lives in a managed Postgres - so this template is just the app plus the database. PORT moves it onto Miget’s public port with no wrapper, and migrations run on start.',
-    'The reason to self-host is the same as always: scheduling tools meter features per seat, which scales with your team rather than your usage. Cal.com is one flat plan, on your own domain, with the booking data in a Postgres you control.',
+    'The app is effectively stateless - every booking, event type, and connection lives in a managed Postgres - so this template is just the app plus the database. PORT moves it onto Lyngbak’s public port with no wrapper, and migrations run on start.',
+    'The reason to self-host is the same as always: scheduling tools meter features per seat, which scales with your team rather than your usage. Cal.com is one deployment with no per-seat fee, on your own domain, with the booking data in a Postgres you control.',
   ],
   features: [
     'Personal and team booking pages with availability rules',
@@ -32,7 +32,7 @@ export const calcom: AppBase = {
     'Workflows, reminders, and routing forms',
     'Two-way calendar sync (Google, Office 365, CalDAV)',
     'Stateless app on managed Postgres - disposable container',
-    'AGPLv3 core; flat pricing instead of per-seat',
+    'AGPLv3 core; no per-seat pricing',
   ],
   topology: [
     { service: 'calcom', role: 'scheduling app (stateless, :5000)', isPublic: 'yes' },
@@ -50,7 +50,7 @@ export const calcom: AppBase = {
   faq: [
     {
       q: 'What does this save vs Calendly?',
-      a: 'Calendly is $12-16/user/month and gates features per seat, so a team multiplies fast. Cal.com self-hosted is one flat plan for everyone, with your booking data on your own infrastructure.',
+      a: 'Calendly prices per user per month and gates features per seat, so a team multiplies fast. Cal.com self-hosted is one deployment for everyone, with no per-seat fee and your booking data on your own infrastructure.',
     },
     {
       q: 'Why does the database need the citext extension?',

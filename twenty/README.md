@@ -1,6 +1,6 @@
 # Twenty
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=twenty&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=twenty&type=stack)
 
 [Twenty](https://twenty.com) - the open-source CRM rethought for this
 decade: a modern data model (any object, custom fields), pipelines,
@@ -14,7 +14,7 @@ on a managed Postgres, with a noeviction Valkey for the job queue.
 | `server` | app + API (`:5000`); runs migrations on start | yes |
 | `worker` | BullMQ jobs: email sync, imports, workflows, webhooks | no |
 | `broker` | Valkey, noeviction (BullMQ requirement) | no |
-| `db` | Postgres 16 - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres 16 - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -23,7 +23,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `twenty`. The managed
 Postgres is provisioned and auto-wired. Required variables:

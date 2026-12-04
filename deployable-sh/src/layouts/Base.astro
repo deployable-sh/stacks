@@ -23,6 +23,9 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.url).href;
     {keywords.length > 0 && <meta name="keywords" content={keywords.join(', ')} />}
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="generator" content={Astro.generator} />
 
@@ -31,11 +34,11 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.url).href;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:image" content={new URL('/ogv2.png', SITE.url).href} />
+    <meta property="og:image" content={new URL('/ogv3.png', SITE.url).href} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={new URL('/ogv2.png', SITE.url).href} />
+    <meta name="twitter:image" content={new URL('/ogv3.png', SITE.url).href} />
 
     {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
 
@@ -64,14 +67,15 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.url).href;
     <header class="site-header">
       <div class="wrap header-inner">
         <a href="/" class="logo" aria-label="deployable.sh home">
-          <span class="logo-prompt">$</span> deployable<span class="logo-tld">.sh</span><span class="cursor" aria-hidden="true"></span>
+          deployable<span class="logo-tld">.sh</span>
+          <span class="logo-by">by <img src="/lyngbak-lockup.svg" alt="Lyngbak" height="14" /></span>
         </a>
         <nav class="site-nav" aria-label="Main">
           <a href="/#catalogue">Catalogue</a>
           <a href="/#how-it-works">How it works</a>
           <a href="/button">Deploy button</a>
           <a href={SITE.repoUrl} rel="noopener">GitHub</a>
-          <a href={SITE.migetAppUrl} class="nav-cta" rel="noopener">Deploy on Miget</a>
+          <a href={SITE.templatesUrl} class="nav-cta">Templates on Lyngbak</a>
         </nav>
       </div>
     </header>
@@ -83,18 +87,19 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.url).href;
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div>
-          <p class="footer-logo"><span class="logo-prompt">$</span> deployable.sh</p>
+          <p class="footer-logo">deployable<span class="logo-tld">.sh</span></p>
           <p class="footer-tag">{SITE.tagline}</p>
           <p class="footer-note">
-            Pricing comparisons as of {SITE.pricingAsOf}. Sources linked on each page; vendors change prices - check theirs, and ours.
+            The open-source template catalogue behind <a href={SITE.templatesUrl}>Lyngbak templates</a>. Lyngbak was
+            formerly Miget.
           </p>
         </div>
         <nav class="footer-links" aria-label="Footer">
           <a href="/#catalogue">Catalogue</a>
           <a href={SITE.repoUrl} rel="noopener">Templates on GitHub</a>
-          <a href={SITE.migetUrl} rel="noopener">Miget</a>
-          <a href={SITE.migetPlansUrl} rel="noopener">Miget plans</a>
-          <a href={SITE.migetDocsUrl} rel="noopener">Miget docs</a>
+          <a href={SITE.lyngbakUrl}>Lyngbak</a>
+          <a href={SITE.plansUrl}>Plans</a>
+          <a href={SITE.docsUrl}>Docs</a>
           <a href="/llms.txt">llms.txt</a>
         </nav>
       </div>
@@ -134,253 +139,82 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.url).href;
 
 <style is:global>
   :root {
-    --bg: #0e0b1f;
-    --bg-raise: #120e26;
-    --bg-panel: #16112e;
-    --border: rgba(167, 139, 220, 0.16);
-    --border-bright: rgba(167, 139, 220, 0.32);
-    --text: #f4f1fa;
-    --text-muted: #9a93b5;
-    --text-dim: #6b6480;
-    --accent: #a78bdc;
-    --accent-dim: #6b46a8;
-    --accent-glow: rgba(107, 70, 168, 0.18);
-    --grad: linear-gradient(110deg, #3b2370, #6b46a8);
-    --amber: #ffc76b;
-    --red: #e07e8f;
-    --mono: 'SF Mono', ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace;
-    --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --page: #faf9f7;
+    --white: #ffffff;
+    --ink: #111827;
+    --ink2: #4b5068;
+    --ink3: #636880;
+    --purple: #371b53;
+    --purple-hover: #4a2570;
+    --purple-light: rgba(55, 27, 83, 0.06);
+    --purple-border: rgba(55, 27, 83, 0.18);
+    --lilac: #c9bde0;
+    --dark: #0b0614;
+    --line: #efeee9;
+    --border: rgba(0, 0, 0, 0.12);
+    --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+    --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    /* names the button page still uses */
+    --bg: var(--white);
+    --text: var(--ink);
+    --text-muted: var(--ink2);
+    --text-dim: var(--ink3);
+    --accent: var(--purple);
+    --accent-dim: var(--purple-border);
+    --accent-glow: var(--purple-light);
+    --red: #b91c1c;
   }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--purple); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code { font-family: var(--mono); font-size: 0.85em; color: var(--purple); background: var(--purple-light); padding: 0.1em 0.4em; border-radius: 4px; }
+  pre code { color: inherit; background: none; padding: 0; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+  .accent { color: var(--purple); }
+  .panel { background: var(--white); border: 1px solid var(--line); border-radius: 8px; padding: 24px; }
 
-  * { box-sizing: border-box; }
+  .btn { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 4px; border: 1px solid rgba(0, 0, 0, 0.5); color: var(--ink); font-size: 14px; font-weight: 500; text-decoration: none; transition: background 0.25s, color 0.25s, border-color 0.25s; }
+  .btn:hover { text-decoration: none; background: var(--purple); border-color: var(--purple); color: #fff; }
+  .btn-primary { background: var(--purple); border-color: var(--purple); color: #fff; }
+  .btn-primary:hover { background: var(--purple-hover); border-color: var(--purple-hover); }
+  .btn-light { background: #fff; border-color: #fff; color: var(--purple); }
+  .btn-light:hover { background: var(--page); border-color: var(--page); color: var(--purple); }
+  .btn-ghost-light { border-color: rgba(255, 255, 255, 0.5); color: #fff; }
+  .btn-ghost-light:hover { background: rgba(255, 255, 255, 0.12); border-color: #fff; }
 
-  html {
-    background: var(--bg);
-    color-scheme: dark;
-    scroll-behavior: smooth;
-  }
-
-  body {
-    margin: 0;
-    font-family: var(--sans);
-    color: var(--text);
-    line-height: 1.65;
-    font-size: 16px;
-    background:
-      radial-gradient(circle 640px at 88% -6%, rgba(107, 70, 168, 0.30), transparent 60%),
-      radial-gradient(circle 520px at 2% 6%, rgba(107, 70, 168, 0.16), transparent 60%),
-      linear-gradient(rgba(167, 139, 220, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(167, 139, 220, 0.05) 1px, transparent 1px),
-      var(--bg);
-    background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px, 100% 100%;
-    background-attachment: fixed, fixed, scroll, scroll, fixed;
-  }
-
-  .wrap {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 1.25rem;
-  }
-
-  h1, h2, h3, h4 {
-    font-family: var(--sans);
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    line-height: 1.16;
-    color: var(--text);
-  }
-
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; text-underline-offset: 3px; }
-
-  code {
-    font-family: var(--mono);
-    font-size: 0.875em;
-    background: var(--bg-panel);
-    border: 1px solid var(--border);
-    border-radius: 4px;
-    padding: 0.1em 0.35em;
-    color: var(--text);
-  }
-
-  pre {
-    background: var(--bg-panel);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 1rem 1.25rem;
-    overflow-x: auto;
-    font-family: var(--mono);
-    font-size: 0.85rem;
-    line-height: 1.6;
-  }
-  pre code { background: none; border: none; padding: 0; }
-
-  /* header */
-  .site-header {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    backdrop-filter: blur(12px);
-    background: rgba(14, 11, 31, 0.82);
-    border-bottom: 1px solid var(--border);
-  }
-  .header-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 60px;
-  }
-  .logo {
-    font-family: var(--mono);
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: var(--text);
-  }
+  .site-header { position: sticky; top: 0; z-index: 10; background: rgba(250, 249, 247, 0.9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; }
+  .logo { display: flex; align-items: baseline; gap: 2px; font-size: 18px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
   .logo:hover { text-decoration: none; }
-  .logo-prompt { color: var(--accent); }
-  .logo-tld { color: var(--text-muted); }
-  .cursor {
-    display: inline-block;
-    width: 0.55em;
-    height: 1.05em;
-    margin-left: 2px;
-    background: var(--accent);
-    vertical-align: text-bottom;
-    animation: blink 1.2s steps(2) infinite;
-  }
-  @keyframes blink { 50% { opacity: 0; } }
-  @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  .logo-tld { color: var(--purple); }
+  .logo-by { display: inline-flex; align-items: center; gap: 6px; margin-left: 12px; font-size: 12px; font-weight: 400; color: var(--ink3); }
+  .logo-by img { display: block; height: 14px; width: auto; }
+  .site-nav { display: flex; align-items: center; gap: 20px; font-size: 14px; }
+  .site-nav a { color: var(--ink2); }
+  .site-nav .nav-cta { color: #fff; background: var(--purple); padding: 8px 14px; border-radius: 4px; }
+  .site-nav .nav-cta:hover { background: var(--purple-hover); text-decoration: none; }
 
-  .site-nav { display: flex; gap: 1.5rem; align-items: center; }
-  .site-nav a {
-    color: var(--text-muted);
-    font-size: 0.9rem;
-    font-family: var(--mono);
-  }
-  .site-nav a:hover { color: var(--text); text-decoration: none; }
-  .nav-cta {
-    color: #fff !important;
-    background: var(--grad);
-    padding: 0.4rem 0.9rem;
-    border-radius: 6px;
-    font-weight: 600;
-  }
-  .nav-cta:hover { filter: brightness(1.12); text-decoration: none; }
-  @media (max-width: 720px) {
-    .site-nav { gap: 0.9rem; }
+  main { min-height: 70vh; }
+  .site-footer { margin-top: 96px; padding: 48px 0; border-top: 1px solid var(--line); }
+  .footer-inner { display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
+  .footer-logo { font-size: 18px; font-weight: 600; margin: 0 0 6px; }
+  .footer-tag, .footer-note { margin: 0 0 6px; font-size: 14px; color: var(--ink2); max-width: 420px; }
+  .footer-note { color: var(--ink3); font-size: 13px; }
+  .footer-links { display: grid; grid-template-columns: repeat(2, auto); gap: 8px 32px; font-size: 14px; align-content: start; }
+  .footer-links a { color: var(--ink2); }
+
+  #cookie-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 20; max-width: 560px; margin: 0 auto; display: flex; align-items: center; gap: 16px; padding: 14px 16px; background: var(--white); border: 1px solid var(--line); border-radius: 8px; font-size: 14px; color: var(--ink2); }
+  #cookie-banner[hidden] { display: none; }
+  #cookie-banner p { margin: 0; flex: 1; }
+  .cookie-actions { display: flex; gap: 8px; }
+  .cookie-actions button { font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 4px; cursor: pointer; border: 1px solid var(--border); background: var(--white); color: var(--ink); }
+  #cookie-accept { background: var(--purple); border-color: var(--purple); color: #fff; }
+
+  @media (max-width: 860px) {
     .site-nav a:not(.nav-cta) { display: none; }
+    .wrap { padding: 0 20px; }
+    .logo-by { display: none; }
   }
-
-  /* footer */
-  .site-footer {
-    margin-top: 5rem;
-    border-top: 1px solid var(--border);
-    background: var(--bg-raise);
-  }
-  .footer-inner {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 2rem;
-    padding: 2.5rem 1.25rem 3rem;
-  }
-  .footer-logo { font-family: var(--mono); font-weight: 700; margin: 0 0 0.25rem; }
-  .footer-tag { color: var(--text-muted); margin: 0 0 1rem; font-size: 0.9rem; }
-  .footer-note { color: var(--text-dim); font-size: 0.8rem; max-width: 48ch; margin: 0; }
-  .footer-links { display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.9rem; font-family: var(--mono); }
-  .footer-links a { color: var(--text-muted); }
-  .footer-links a:hover { color: var(--accent); }
-  @media (max-width: 720px) { .footer-inner { grid-template-columns: 1fr; } }
-
-  /* shared bits */
-  .badge {
-    display: inline-block;
-    font-family: var(--mono);
-    font-size: 0.72rem;
-    padding: 0.15rem 0.55rem;
-    border-radius: 99px;
-    border: 1px solid var(--border-bright);
-    color: var(--text-muted);
-    white-space: nowrap;
-  }
-  .badge-accent { border-color: var(--accent-dim); color: var(--accent); background: var(--accent-glow); }
-  .badge-amber { border-color: #8a6a3a; color: var(--amber); background: rgba(255, 180, 84, 0.08); }
-
-  .btn {
-    display: inline-block;
-    font-family: var(--mono);
-    font-weight: 600;
-    font-size: 0.95rem;
-    padding: 0.65rem 1.3rem;
-    border-radius: 8px;
-    border: 1px solid transparent;
-  }
-  .btn-primary { background: var(--grad); color: #fff; }
-  .btn-primary:hover { filter: brightness(1.12); text-decoration: none; }
-  .btn-ghost { border-color: var(--border-bright); color: var(--text); }
-  .btn-ghost:hover { border-color: var(--accent-dim); color: var(--accent); text-decoration: none; }
-
-  table.data {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.9rem;
-  }
-  table.data th, table.data td {
-    text-align: left;
-    padding: 0.6rem 0.8rem;
-    border-bottom: 1px solid var(--border);
-    vertical-align: top;
-  }
-  table.data th {
-    font-family: var(--mono);
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--text-dim);
-    font-weight: 600;
-  }
-  table.data td:first-child { font-family: var(--mono); font-size: 0.85rem; }
-  table.data tr.hl td { background: var(--accent-glow); }
-
-  .panel {
-    background: var(--bg-panel);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.5rem;
-  }
-
-  .section-title {
-    font-size: 1.35rem;
-    margin: 3rem 0 1rem;
-  }
-  .section-title .hash { color: var(--accent); margin-right: 0.4rem; }
-
-  .table-scroll { overflow-x: auto; }
-
-  #cookie-banner {
-    position: fixed;
-    left: 1rem;
-    right: 1rem;
-    bottom: 1rem;
-    max-width: 26rem;
-    margin-left: auto;
-    z-index: 100;
-    background: var(--bg-panel);
-    border: 1px solid var(--border, #2a2344);
-    border-radius: 8px;
-    padding: 1rem;
-    font-size: 0.85rem;
-    color: var(--text-muted);
-  }
-  #cookie-banner p { margin: 0 0 0.7rem; }
-  .cookie-actions { display: flex; gap: 0.5rem; }
-  .cookie-actions button {
-    font: inherit;
-    padding: 0.35rem 0.9rem;
-    border-radius: 6px;
-    border: 1px solid var(--border, #2a2344);
-    background: transparent;
-    color: var(--text);
-    cursor: pointer;
-  }
-  #cookie-accept { background: var(--accent); border-color: var(--accent); color: var(--bg); }
 </style>

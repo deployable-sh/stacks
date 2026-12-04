@@ -1,6 +1,6 @@
 # Bagisto
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=bagisto&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=bagisto&type=stack)
 
 [Bagisto](https://bagisto.com) - the open-source Laravel ecommerce
 platform: catalog, cart, checkout, multi-channel and multi-currency
@@ -13,7 +13,7 @@ image in external-DB mode on a self-hosted MySQL, behind a thin nginx proxy.
 |---|---|---|
 | `bagisto` | storefront + admin at `/admin` (`:80`) | no |
 | `web` | nginx `:5000` -> `bagisto:80` | yes |
-| `db` | MySQL 8 container (local and on Miget) | no |
+| `db` | MySQL 8 container (local and on Lyngbak) | no |
 
 ## Local
 
@@ -22,7 +22,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # admin at /admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `bagisto`. The MySQL
 container is deployed alongside the app - and because `DB_HOST` points

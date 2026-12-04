@@ -57,7 +57,7 @@ export const redpanda: AppBase = {
     },
     {
       q: 'How much does self-hosting Redpanda cost?',
-      a: 'The full 3-broker cluster plus Console fits an 8 GiB Miget plan: $49/month hobby or $85/month Professional, flat. Redpanda Cloud and managed Kafka services are usage-priced and typically land far higher for an always-on 3-node cluster.',
+      a: 'The full 3-broker cluster plus Console fits in 8 GiB, on a flat resource or by the second on Usage Billing. Redpanda Cloud and managed Kafka services are usage-priced, which an always-on 3-node cluster pays around the clock.',
     },
     {
       q: 'How do I use the schema registry?',

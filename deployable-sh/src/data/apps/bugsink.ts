@@ -14,7 +14,7 @@ export const bugsink: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Bugsink: single-container Sentry-compatible error tracking',
   seoDescription:
-    'Deploy Bugsink - Sentry-SDK-compatible error tracking in one container plus a managed Postgres - in one step. Error tracking for $20/month flat, no event quotas.',
+    'Deploy Bugsink - Sentry-SDK-compatible error tracking in one container plus a managed Postgres - in one step. Error tracking with no event quotas.',
   keywords: [
     'self-host bugsink',
     'bugsink docker compose',
@@ -38,7 +38,7 @@ export const bugsink: AppBase = {
   ],
   topology: [
     { service: 'bugsink', role: 'UI + API + ingestion (:5000); migrates on start', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'SECRET_KEY', what: 'Django secret' },
@@ -53,7 +53,7 @@ export const bugsink: AppBase = {
   faq: [
     {
       q: 'Bugsink or GlitchTip - which should I pick?',
-      a: 'Bugsink if you want the absolute minimum to operate (one container, $13-20/month plans) and primarily need error tracking. GlitchTip if you also want performance monitoring, uptime checks, and a multi-worker ingestion pipeline. Both speak Sentry SDK.',
+      a: 'Bugsink if you want the absolute minimum to operate (one container, 2 GiB in all) and primarily need error tracking. GlitchTip if you also want performance monitoring, uptime checks, and a multi-worker ingestion pipeline. Both speak Sentry SDK.',
     },
     {
       q: 'Does Bugsink work with my language’s Sentry SDK?',
@@ -61,7 +61,7 @@ export const bugsink: AppBase = {
     },
     {
       q: 'How much does self-hosted error tracking cost with Bugsink?',
-      a: 'The stack totals 2 GiB: $13/month hobby fits it exactly, $25/month gives comfortable headroom. Compare to event-metered SaaS where one crash-looping client can exhaust a monthly quota in minutes.',
+      a: 'The stack totals 2 GiB, on a flat resource or by the second on Usage Billing; a little more RAM gives comfortable headroom. Compare to event-metered SaaS where one crash-looping client can exhaust a monthly quota in minutes.',
     },
     {
       q: 'Can Bugsink handle production traffic?',

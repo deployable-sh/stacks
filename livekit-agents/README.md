@@ -1,6 +1,6 @@
 # LiveKit Agents
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=livekit-agents&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=livekit-agents&type=stack)
 
 A voice AI agent worker on the [LiveKit Agents](https://docs.livekit.io/agents/)
 framework: it joins LiveKit rooms and converses - Deepgram for ears,
@@ -24,7 +24,7 @@ locally; STT/TTS/LLM are API calls.
 cp .env.example .env && docker compose up -d --build
 ```
 
-## On Miget
+## On Lyngbak
 
 Deploy the `livekit` template first (or use LiveKit Cloud), then create
 a Compose Stack pointing at this repo, path `livekit-agents`, with

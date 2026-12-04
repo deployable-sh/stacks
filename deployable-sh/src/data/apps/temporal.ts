@@ -12,7 +12,7 @@ export const temporal: AppBase = {
   status: 'experimental',
   seoTitle: 'Self-host Temporal with Docker Compose',
   seoDescription:
-    'Deploy Temporal - durable workflow execution with retries, timers, and complete history - plus the web UI on a managed Postgres for $13/month. Self-hosted alternative to Temporal Cloud.',
+    'Deploy Temporal - durable workflow execution with retries, timers, and complete history - plus the web UI on a managed Postgres. Self-hosted alternative to Temporal Cloud.',
   keywords: [
     'self-host temporal',
     'temporal docker compose',
@@ -24,23 +24,23 @@ export const temporal: AppBase = {
   intro: [
     'Temporal is a different category from the other orchestrators here: durable execution. You write workflows as ordinary code - in Go, Java, Python, TypeScript, .NET - and Temporal guarantees they run to completion despite process crashes, machine restarts, and deploys, replaying from a complete event history with automatic retries and durable timers.',
     'This template pairs the server with the web UI on a managed Postgres. It is marked experimental because it uses temporalio/auto-setup (the single-process image upstream now deprecates in favor of the multi-service server) - the simplest possible self-host, with the honest caveat attached rather than hidden.',
-    'The server speaks raw gRPC on :7233 for your workers (internal, no ingress); the UI is the public entry. Temporal Cloud starts at $100/month plus per-action billing; this is the engine, flat.',
+    'The server speaks raw gRPC on :7233 for your workers (internal, no ingress); the UI is the public entry. Temporal Cloud starts at $100/month plus per-action billing; this is the engine, with no per-action meter.',
   ],
   features: [
     'Durable workflows in Go, Java, Python, TypeScript, .NET',
     'Automatic retries, durable timers, and full replay history',
     'Web UI for workflows, namespaces, and event inspection',
-    'Workers dial the server over private gRPC - clean PaaS shape',
+    'Workers dial the server over private gRPC - no ingress to workers',
     'Managed Postgres (state + visibility) auto-wired',
     'MIT-licensed server and UI',
   ],
   topology: [
     { service: 'temporal', role: 'server (frontend gRPC :7233)', isPublic: 'no' },
     { service: 'ui', role: 'web UI (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres, two databases - managed on Miget', isPublic: 'no' },
+    { service: 'db', role: 'Postgres, two databases - managed on Lyngbak', isPublic: 'no' },
   ],
   requiredVars: [
-    { name: 'SKIP_DB_CREATE', what: 'true on Miget after pre-creating the two databases (see template README)' },
+    { name: 'SKIP_DB_CREATE', what: 'true on Lyngbak after pre-creating the two databases (see template README)' },
   ],
   ramMiB: 2304,
   diskGB: 5,
@@ -53,7 +53,7 @@ export const temporal: AppBase = {
     },
     {
       q: 'Why experimental, and what is the database step?',
-      a: 'It uses the auto-setup image, which upstream deprecated for production in favor of the multi-service server - it works well at small-to-medium scale, and the badge says so. On Miget’s single-role managed Postgres you pre-create two databases (temporal, temporal_visibility) once and set SKIP_DB_CREATE=true; the README has the two SQL lines.',
+      a: 'It uses the auto-setup image, which upstream deprecated for production in favor of the multi-service server - it works well at small-to-medium scale, and the badge says so. On Lyngbak’s single-role managed Postgres you pre-create two databases (temporal, temporal_visibility) once and set SKIP_DB_CREATE=true; the README has the two SQL lines.',
     },
     {
       q: 'How do my workers connect?',

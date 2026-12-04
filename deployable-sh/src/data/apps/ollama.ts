@@ -19,12 +19,12 @@ export const ollama: AppBase = {
     'run llm locally self-hosted',
     'local llm server',
     'ollama openai compatible api',
-    'ollama miget',
+    'ollama lyngbak',
   ],
   related: ['open-webui', 'litellm', 'flowise'],
   intro: [
     'Ollama is the simplest way to run open large language models behind an HTTP API: pull a model (Llama, Mistral, Qwen, Gemma, Phi, and many more) and serve it with OpenAI-compatible endpoints, on infrastructure you own. OLLAMA_HOST puts the API on port 5000; there are no external dependencies.',
-    'Read the caveat first, because it is the whole story: real inference wants a GPU. A PaaS typically does not pass one through, so on CPU you are limited to small models (~1-3B parameters) and responses are slow. Ollama still runs, and small models are genuinely useful for embeddings, classification, and lightweight chat - just size expectations to CPU. This template is marked experimental for exactly that reason.',
+    'Read the caveat first, because it is the whole story: real inference wants a GPU. This template runs on CPU, where you are limited to small models (~1-3B parameters) and responses are slow. Ollama still runs, and small models are genuinely useful for embeddings, classification, and lightweight chat - just size expectations to CPU. This template is marked experimental for exactly that reason.',
     'It is best used as a building block: keep it private and front it with this catalogue’s litellm for keys, rate limits, and an OpenAI-compatible gateway, or add open-webui for a chat UI. Models are large, so the model volume is the thing to size.',
   ],
   features: [
@@ -49,7 +49,7 @@ export const ollama: AppBase = {
   faq: [
     {
       q: 'Is it usable without a GPU?',
-      a: 'For small models, yes - 1-3B models run on CPU and are useful for embeddings, classification, and light chat, just slowly. For 7B+ at interactive speed you really want a GPU, which a PaaS generally cannot provide. That is why this template is experimental.',
+      a: 'For small models, yes - 1-3B models run on CPU and are useful for embeddings, classification, and light chat, just slowly. For 7B+ at interactive speed you really want a GPU, and this one runs on CPU. That is why this template is experimental.',
     },
     {
       q: 'Should I expose it publicly?',

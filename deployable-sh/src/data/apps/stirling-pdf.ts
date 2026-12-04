@@ -13,7 +13,7 @@ export const stirlingPdf: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Stirling-PDF: 50+ PDF tools on your server',
   seoDescription:
-    'Deploy Stirling-PDF - merge, split, compress, OCR, sign, redact, convert - in one step for $7/month. Documents never leave your infrastructure.',
+    'Deploy Stirling-PDF - merge, split, compress, OCR, sign, redact, convert - in one step. Documents never leave your infrastructure.',
   keywords: [
     'self-host stirling pdf',
     'stirling pdf docker compose',
@@ -42,7 +42,7 @@ export const stirlingPdf: AppBase = {
   faq: [
     {
       q: 'Why not just use the free PDF websites?',
-      a: 'Because "free PDF site" means uploading contracts, payslips, and medical records to an unknown party’s server. Stirling-PDF gives the whole team the same tools where the documents already live - for one $7/month plan instead of per-seat PDF-suite licenses.',
+      a: 'Because "free PDF site" means uploading contracts, payslips, and medical records to an unknown party’s server. Stirling-PDF gives the whole team the same tools where the documents already live - with no per-seat PDF-suite licenses.',
     },
     {
       q: 'Does OCR work for my language?',

@@ -10,7 +10,7 @@ export const mysqlInnodbCluster: AppBase = {
   tagline: 'Native MySQL HA via Group Replication - 3 nodes, automatic primary election and failover.',
   category: 'Databases',
   status: 'experimental',
-  seoTitle: 'Self-host MySQL InnoDB Cluster (Group Replication) on Miget',
+  seoTitle: 'Self-host MySQL InnoDB Cluster (Group Replication) on Lyngbak',
   seoDescription:
     'Deploy 3-node MySQL high availability using Group Replication - the engine behind InnoDB Cluster - with automatic primary election and a one-shot init that forms the group. Smoke-tested locally.',
   keywords: [
@@ -19,11 +19,11 @@ export const mysqlInnodbCluster: AppBase = {
     'mysql high availability',
     'mysql automatic failover',
     'innodb cluster self-hosted',
-    'mysql group replication miget',
+    'mysql group replication lyngbak',
   ],
   intro: [
     'MySQL InnoDB Cluster is the native MySQL high-availability stack, built on Group Replication: a group of nodes that replicate synchronously, elect a primary automatically, and fail over without manual intervention. This template runs three nodes and a one-shot init that configures the recovery accounts and forms the group.',
-    'Group Replication is the fiddliest topology in this catalogue - it depends on stable inter-node addressing (each node`s group address, the seeds list, and the IP allowlist) and is sensitive to node-identity changes. The nodes are configured with the loose- option prefix so they boot cleanly before the plugin loads, and the init is idempotent. It was smoke-tested locally to a three-member ONLINE group.',
+    'Group Replication is the fiddliest topology in this catalogue - it depends on stable inter-node addressing (each node’s group address, the seeds list, and the IP allowlist) and is sensitive to node-identity changes. The nodes are configured with the loose- option prefix so they boot cleanly before the plugin loads, and the init is idempotent. It was smoke-tested locally to a three-member ONLINE group.',
     'This template ships no MySQL Router (its 8.4 image is not published on Docker Hub), so apps connect to a node directly or you add a Router alongside. For simpler synchronous HA, percona-xtradb-cluster and mariadb-galera are easier to operate.',
   ],
   features: [
@@ -49,7 +49,7 @@ export const mysqlInnodbCluster: AppBase = {
   faq: [
     {
       q: 'How is this different from Percona XtraDB Cluster?',
-      a: 'Both give synchronous, automatic-failover HA. This uses MySQL`s own Group Replication (the InnoDB Cluster engine) in single-primary mode; PXC and mariadb-galera use Galera multi-primary. Group Replication is the native MySQL stack but the most operationally sensitive of the three.',
+      a: 'Both give synchronous, automatic-failover HA. This uses MySQL’s own Group Replication (the InnoDB Cluster engine) in single-primary mode; PXC and mariadb-galera use Galera multi-primary. Group Replication is the native MySQL stack but the most operationally sensitive of the three.',
     },
     {
       q: 'Why no MySQL Router?',

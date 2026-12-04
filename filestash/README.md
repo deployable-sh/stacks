@@ -1,10 +1,10 @@
 # Filestash
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=filestash&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=filestash&type=stack)
 
 [Filestash](https://www.filestash.app) - the polished web file manager
 over S3: browse, upload, preview (images, video, office docs), edit, and
-share files that live in **Miget Buckets**. AGPL, very actively
+share files that live in **Lyngbak Buckets**. AGPL, very actively
 maintained, runs in 128 MB.
 
 ## Topology
@@ -21,13 +21,13 @@ docker compose up -d --build
 open http://localhost:5000          # then /admin to configure
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `filestash` - no
 required variables. Then, promptly:
 
 1. Visit `/admin` and set the admin password (first visitor claims it).
-2. Add a connection: backend **S3**, endpoint = your Miget bucket's S3
+2. Add a connection: backend **S3**, endpoint = your Lyngbak bucket's S3
    endpoint, access/secret keys from the bucket. Path-style addressing
    is always forced by Filestash, so S3-compatible endpoints just work.
    Pre-fill credentials to drop users straight into the bucket.

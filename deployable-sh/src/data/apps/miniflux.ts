@@ -12,7 +12,7 @@ export const miniflux: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Miniflux: the fast, minimalist RSS reader',
   seoDescription:
-    'Deploy Miniflux - a single Go binary RSS/Atom reader with a REST API and Google Reader / Fever compatibility - on a managed Postgres for $7/month. Feedly Pro money, none of the lock-in.',
+    'Deploy Miniflux - a single Go binary RSS/Atom reader with a REST API and Google Reader / Fever compatibility - on a managed Postgres. No source limits, none of the lock-in.',
   keywords: [
     'self-host miniflux',
     'miniflux docker compose',
@@ -49,7 +49,7 @@ export const miniflux: AppBase = {
   faq: [
     {
       q: 'What does this save vs Feedly or Inoreader?',
-      a: 'Feedly Pro is $7/month and Inoreader Pro is roughly $7-9, both capping sources and feeds at higher tiers. Miniflux self-hosted is $7/month flat with no source limit, no ads, and your reading history in a Postgres you control.',
+      a: 'Feedly Pro and Inoreader Pro are monthly subscriptions, both capping sources and feeds by tier. Miniflux self-hosted has no source limit, no ads, and your reading history in a Postgres you control.',
     },
     {
       q: 'Can I keep using my phone’s RSS app?',

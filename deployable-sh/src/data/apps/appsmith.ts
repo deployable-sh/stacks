@@ -13,7 +13,7 @@ export const appsmith: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Appsmith: open-source Retool alternative with Docker Compose',
   seoDescription:
-    'Deploy Appsmith CE - the open-source low-code builder for internal tools and admin panels - in one step. Unlimited builders and users at a flat price; compare against Retool per-seat pricing.',
+    'Deploy Appsmith CE - the open-source low-code builder for internal tools and admin panels - in one step. Unlimited builders and users; compare against Retool per-seat pricing.',
   keywords: [
     'self-host appsmith',
     'appsmith docker compose',
@@ -53,7 +53,7 @@ export const appsmith: AppBase = {
   faq: [
     {
       q: 'How does self-hosted Appsmith compare to Retool pricing?',
-      a: 'Retool Team runs ~$150/month for a small team (5 builders + 20 end users, billed annually) and grows with every seat. This stack is $49/month flat with unlimited users - the crossover happens at roughly two users, and internal tools always grow viewers.',
+      a: 'Retool Team prices per seat, builders and end users alike, and grows with every seat. Self-hosted Appsmith CE has unlimited users - you pay for the compute the stack reserves, and internal tools always grow viewers.',
     },
     {
       q: 'Why is there an nginx proxy in the stack?',

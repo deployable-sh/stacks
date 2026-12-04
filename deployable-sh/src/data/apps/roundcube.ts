@@ -13,7 +13,7 @@ export const roundcube: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Roundcube webmail with Docker Compose',
   seoDescription:
-    'Deploy Roundcube - the standard open-source webmail client over any IMAP/SMTP provider - in one step on a managed Postgres for $13/month. Own the interface; bring any mailbox.',
+    'Deploy Roundcube - the standard open-source webmail client over any IMAP/SMTP provider - in one step on a managed Postgres. Own the interface; bring any mailbox.',
   keywords: [
     'self-host roundcube',
     'roundcube docker compose',
@@ -23,7 +23,7 @@ export const roundcube: AppBase = {
     'webmail any provider',
   ],
   intro: [
-    'A webmail client is the honest way to self-host email on a PaaS: the mail server stays wherever deliverability lives (Fastmail, Gmail, your VPS Dovecot), and you own the interface - the part that holds your sessions, contacts, and habits. Roundcube has been the standard for two decades: folders, search, filters, address book, responsive Elastic skin.',
+    'A webmail client is the honest way to self-host email on a shared platform: the mail server stays wherever deliverability lives (Fastmail, Gmail, your VPS Dovecot), and you own the interface - the part that holds your sessions, contacts, and habits. Roundcube has been the standard for two decades: folders, search, filters, address book, responsive Elastic skin.',
     'This template runs it stateless on a managed Postgres (settings, contacts, caches), behind a thin proxy. Two variables point it at your provider; users log in with their own mailbox credentials.',
     'The deliberately absent piece is stated, not hidden: no SMTP server ships here, because nothing on shared cloud IPs can credibly deliver port-25 mail. Client here, relay where it belongs - the same honest split as the listmonk template.',
   ],
@@ -38,7 +38,7 @@ export const roundcube: AppBase = {
   topology: [
     { service: 'roundcube', role: 'webmail (:80, fixed)', isPublic: 'no' },
     { service: 'web', role: 'nginx :5000 -> roundcube:80', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'IMAP_HOST', what: 'e.g. ssl://imap.fastmail.com' },
@@ -51,7 +51,7 @@ export const roundcube: AppBase = {
   faq: [
     {
       q: 'Does this replace Fastmail or Google Workspace?',
-      a: 'It replaces their web INTERFACE, not their servers: you keep paying ~$5-7/user for the mailbox and deliverability, while the UI, session data, and contacts live on your infrastructure. Full mail-server self-hosting needs port 25 and IP reputation no shared platform can offer - this split is the honest one.',
+      a: 'It replaces their web INTERFACE, not their servers: you keep paying your provider per user for the mailbox and deliverability, while the UI, session data, and contacts live on your infrastructure. Full mail-server self-hosting needs port 25 and IP reputation no shared platform can offer - this split is the honest one.',
     },
     {
       q: 'Can different users connect different providers?',

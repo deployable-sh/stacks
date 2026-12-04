@@ -8,12 +8,12 @@ export const ntfy: AppBase = {
   license: 'Apache-2.0 / GPL-2.0',
   licenseTier: 'copyleft',
   licenseNote: 'dual-licensed',
-  tagline: 'Push notifications as an HTTP primitive - curl a topic, every subscribed phone buzzes. $5/month, private.',
+  tagline: 'Push notifications as an HTTP primitive - curl a topic, every subscribed phone buzzes. Self-hosted, private.',
   category: 'Monitoring & Analytics',
   status: 'stable',
   seoTitle: 'Self-host ntfy: push notifications via HTTP',
   seoDescription:
-    'Deploy ntfy - push notifications to phones and browsers via simple HTTP PUT, with private topics and declarative users - in one step for $5/month.',
+    'Deploy ntfy - push notifications to phones and browsers via simple HTTP PUT, with private topics and declarative users - in one step.',
   keywords: [
     'self-host ntfy',
     'ntfy docker compose',
@@ -45,7 +45,7 @@ export const ntfy: AppBase = {
   faq: [
     {
       q: 'Why self-host instead of using ntfy.sh?',
-      a: 'The public server is great for casual use, but topics are guess-protected, reserved names cost a subscription, and your alert content transits someone else’s box. Self-hosted: deny-all auth, your domain, unlimited topics, $5/month.',
+      a: 'The public server is great for casual use, but topics are guess-protected, reserved names cost a subscription, and your alert content transits someone else’s box. Self-hosted: deny-all auth, your domain, unlimited topics.',
     },
     {
       q: 'How do my apps and templates send to it?',

@@ -1,6 +1,6 @@
 # MariaDB Galera Cluster
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mariadb-galera&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mariadb-galera&type=stack)
 
 3-node [MariaDB](https://mariadb.org) 11.8 LTS cluster with
 [Galera](https://galeracluster.com) synchronous multi-primary
@@ -22,7 +22,7 @@ cp .env.example .env && docker compose up -d --build
 mysql -h 127.0.0.1 -u app -p$MARIADB_APP_PASSWORD app
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `mariadb-galera`.
 Required variables: **`MARIADB_ROOT_PASSWORD`** and

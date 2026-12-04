@@ -1,6 +1,6 @@
 # Mattermost
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mattermost&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mattermost&type=stack)
 
 [Mattermost](https://mattermost.com) - open-source team chat: channels,
 threads, DMs, voice calls, slash commands, integrations, and plugins.
@@ -12,7 +12,7 @@ so no proxy.
 | Service | Role | Public |
 |---|---|---|
 | `mattermost` | server + web/mobile API (`:5000`) | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000      # the first account becomes the system admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `mattermost`. The
 managed Postgres is provisioned and the datasource auto-wired (plain

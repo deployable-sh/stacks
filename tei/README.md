@@ -1,6 +1,6 @@
 # Text Embeddings Inference (TEI)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=tei&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=tei&type=stack)
 
 [TEI](https://github.com/huggingface/text-embeddings-inference) - Hugging
 Face's Rust embeddings server: small models like `BAAI/bge-small-en-v1.5`
@@ -18,7 +18,7 @@ curl localhost:5000/v1/embeddings -H 'Content-Type: application/json' \
   -d '{"input": "hello world"}'
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `tei` - no variables
 (set `MODEL_ID` to swap models; one model per instance). The model

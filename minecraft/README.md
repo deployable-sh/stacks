@@ -1,6 +1,6 @@
 # Minecraft Server
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=minecraft&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=minecraft&type=stack)
 
 Minecraft Java Edition via
 [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io) -
@@ -21,7 +21,7 @@ docker compose up -d
 # connect to localhost:25565
 ```
 
-## On Miget
+## On Lyngbak
 
 1. Create a Compose Stack pointing at this repo, path `minecraft`, with
    **`EULA=TRUE`** (plus TYPE/VERSION/MEMORY to taste).

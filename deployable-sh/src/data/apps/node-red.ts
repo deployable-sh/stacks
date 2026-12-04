@@ -12,7 +12,7 @@ export const nodeRed: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Node-RED with enforced admin auth',
   seoDescription:
-    'Deploy Node-RED - visual flow-based automation with thousands of community nodes - in one step for $5/month, with bcrypt admin auth enforced at boot (an open editor is RCE).',
+    'Deploy Node-RED - visual flow-based automation with thousands of community nodes - in one step, with bcrypt admin auth enforced at boot (an open editor is RCE).',
   keywords: [
     'self-host node-red',
     'node-red docker compose',

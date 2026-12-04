@@ -1,6 +1,6 @@
 # FreeScout
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=freescout&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=freescout&type=stack)
 
 [FreeScout](https://freescout.net) - the free, open-source help desk and
 shared inbox: email-based ticketing, multiple mailboxes, saved replies,
@@ -12,7 +12,7 @@ Self-hosted MySQL.
 | Service | Role | Public |
 |---|---|---|
 | `freescout` | help desk (`:5000`) | yes |
-| `db` | MySQL 8 container (local and on Miget) | no |
+| `db` | MySQL 8 container (local and on Lyngbak) | no |
 
 This template uses the actively-maintained
 [`nfrastack/freescout`](https://github.com/nfrastack/container-freescout)
@@ -27,7 +27,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # log in with ADMIN_EMAIL / ADMIN_PASS
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `freescout`. The
 MySQL container is deployed alongside the app; required variables:
@@ -39,7 +39,7 @@ Attachments, the app key, and installed modules all live on the `/data`
 volume - keep `replicas` at 1 (modules and files are on local disk).
 FreeScout uses file-based cache and sessions, so no Redis is needed.
 
-The economics: Zendesk Suite Team is $55/agent/month, Help Scout
-$25/seat, Freshdesk $19/agent. FreeScout is $13/month flat with
-unlimited agents; optional one-time-license modules add features without
+The economics: Zendesk, Help Scout and Freshdesk all price per agent per
+month. FreeScout has unlimited agents and you pay for the compute it
+reserves; optional one-time-license modules add features without
 a subscription.

@@ -1,6 +1,6 @@
 # Cronicle
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=cronicle&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=cronicle&type=stack)
 
 [Cronicle](https://github.com/jhuckaby/Cronicle), a cron replacement with
 a web UI: schedules, run history, chaining, retries, and alerts. Single
@@ -13,7 +13,7 @@ docker compose up -d
 open http://localhost:5000      # admin / admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, no variables. **Change the
 default `admin`/`admin` password immediately** (the UI is public). Jobs run

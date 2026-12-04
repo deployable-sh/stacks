@@ -1,6 +1,6 @@
 # Supabase Lite (core API only)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=supabase-lite&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=supabase-lite&type=stack)
 
 The budget cut of the [supabase](../supabase) template: Postgres, Auth
 (GoTrue) and REST (PostgREST) behind the Kong gateway - the four services
@@ -10,12 +10,12 @@ fits a 2 GiB plan (~1.7 GiB allocated) with room to spare.
 
 Studio + postgres-meta deploy by default so the dashboard works out of
 the box. Don't need it? Locally run only the core four
-(`docker compose up db rest auth kong`); on Miget stop or remove the
+(`docker compose up db rest auth kong`); on Lyngbak stop or remove the
 `studio` and `meta` apps - the APIs keep working without them.
 
 ## The sizing
 
-Measured on Miget under 16 and 48 concurrent REST readers
+Measured on Lyngbak under 16 and 48 concurrent REST readers
 plus signup and write loops, with the supabase-js example in `example/`
 running concurrently, against hard no-swap memory limits.
 
@@ -53,7 +53,7 @@ docker compose up -d --build
 open http://localhost:5000       # Studio via Kong (dashboard basic auth)
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `supabase-lite`.
 Required variables: `POSTGRES_PASSWORD`, `JWT_SECRET`, `ANON_KEY`,

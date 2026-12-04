@@ -14,7 +14,7 @@ export const phoenix: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Arize Phoenix: LLM tracing and evals in one container',
   seoDescription:
-    'Deploy Arize Phoenix - OpenTelemetry-native LLM tracing, evaluations, datasets, and a prompt playground in a single container - for $13/month. The lightweight Langfuse alternative.',
+    'Deploy Arize Phoenix - OpenTelemetry-native LLM tracing, evaluations, datasets, and a prompt playground in a single container. The lightweight Langfuse alternative.',
   keywords: [
     'self-host phoenix arize',
     'phoenix llm tracing docker',
@@ -26,7 +26,7 @@ export const phoenix: AppBase = {
   intro: [
     'Not every team needs a six-service observability platform on day one. Phoenix puts LLM tracing, evaluations, datasets, and a prompt playground in a single container with SQLite on a volume - up in seconds, OpenTelemetry-native, with auto-instrumentation for LangChain, LlamaIndex, and raw OpenAI clients.',
     'In this catalogue it is the deliberate counterpart to langfuse: start here when you want traces this afternoon; graduate to the full stack when volume and team workflows demand it. Both speak OTel, so your instrumentation survives the move.',
-    'Auth is on, telemetry is off, and the secret is one variable. Arize’s hosted product (AX) starts at $50/month past the free tier - this is $13 with your data on your volume.',
+    'Auth is on, telemetry is off, and the secret is one variable. Arize’s hosted product (AX) starts at $50/month past the free tier - this keeps your data on your volume.',
   ],
   features: [
     'OTel-native tracing: spans, latencies, token counts, costs',

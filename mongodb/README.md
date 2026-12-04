@@ -1,9 +1,9 @@
 # MongoDB Replica Set
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mongodb&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mongodb&type=stack)
 
 3-node MongoDB 8 replica set (`rs0`), deployable locally with plain Docker
-Compose or to [Miget](https://miget.com) as a compose stack.
+Compose or to [Lyngbak](https://lyngbak.com) as a compose stack.
 
 ## Topology
 
@@ -21,7 +21,7 @@ sleeps, the platform has no one-shot job services.
 ## Files
 
 - `compose.yaml`, portable Compose file; works with plain `docker compose up`
-- `compose.miget.yaml`, Miget overrides (RAM, privacy, disk sizes), auto-layered by Miget
+- `compose.miget.yaml`, Lyngbak overrides (RAM, privacy, disk sizes), auto-layered by Lyngbak
 
 ## Local
 
@@ -31,7 +31,7 @@ docker compose exec mongo-1 mongosh --eval 'rs.status().members.map(m => m.state
 # → [ 'PRIMARY', 'SECONDARY', 'SECONDARY' ]
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Apps in the same project
 connect with:
@@ -47,7 +47,7 @@ Writes go to the elected primary automatically; use
 
 **This template enables no authentication**, the project network is the
 boundary (every service is `private: true`; nothing gets a public domain,
-and Miget's namespace isolation keeps other projects out). This mirrors a
+and Lyngbak's namespace isolation keeps other projects out). This mirrors a
 plain `docker run mongo` and the usual local-dev setup. Do not mark any
 member public. If you need in-cluster auth, MongoDB requires a keyfile
 shared by all members plus a root user, that variant needs a small custom

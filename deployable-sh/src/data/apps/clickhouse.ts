@@ -25,7 +25,7 @@ export const clickhouse: AppBase = {
   intro: [
     'ClickHouse is the open-source column store that made sub-second analytics over billions of rows ordinary. This template runs a real replicated cluster - one shard, three replicas - with ClickHouse Keeper embedded in the server nodes, so there are no separate ZooKeeper or Keeper pods to deploy and feed.',
     'Tables created ON CLUSTER main with the ReplicatedMergeTree engine replicate across all three nodes; any node can take writes and queries. Each node owns a 20 GB volume, and the whole cluster is internal-only - apps in the project connect to any node over HTTP (:8123) or the native protocol (:9000).',
-    'One required variable (CLICKHOUSE_PASSWORD) and you have the analytics backend that ClickHouse Cloud meters by the compute-hour - at a flat monthly price.',
+    'One required variable (CLICKHOUSE_PASSWORD) and you have the analytics backend that ClickHouse Cloud meters by the compute-hour - on a flat resource or by the second on Usage Billing.',
   ],
   features: [
     'One shard × three replicas with ReplicatedMergeTree - survive any single node loss',
@@ -47,7 +47,7 @@ export const clickhouse: AppBase = {
   faq: [
     {
       q: 'How does this compare to ClickHouse Cloud pricing?',
-      a: 'ClickHouse Cloud bills compute per hour plus storage, which is excellent for spiky workloads but adds up for always-on ones. This cluster is a flat $49/month (8 GiB hobby plan) or $169/month Professional - predictable, with your data on your volumes.',
+      a: 'ClickHouse Cloud bills compute per hour plus storage, which is excellent for spiky workloads but adds up for always-on ones. This cluster fits in 8 GiB, on a flat resource or by the second on Usage Billing - predictable, with your data on your volumes.',
     },
     {
       q: 'Do I need ZooKeeper for ClickHouse replication?',

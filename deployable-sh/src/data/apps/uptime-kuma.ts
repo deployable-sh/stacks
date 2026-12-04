@@ -8,12 +8,12 @@ export const uptimeKuma: AppBase = {
   license: 'MIT',
   licenseTier: 'permissive',
   tagline:
-    'The beloved self-hosted uptime monitor - unlimited checks, 100+ notification providers, status pages - for $5/month.',
+    'The beloved self-hosted uptime monitor - unlimited checks, 100+ notification providers, status pages.',
   category: 'Monitoring & Analytics',
   status: 'stable',
   seoTitle: 'Self-host Uptime Kuma: uptime monitoring with Docker Compose',
   seoDescription:
-    'Deploy Uptime Kuma v2 - self-hosted uptime monitoring with unlimited monitors, status pages, and 100+ alert integrations - in one step for $5/month flat. The UptimeRobot alternative.',
+    'Deploy Uptime Kuma v2 - self-hosted uptime monitoring with unlimited monitors, status pages, and 100+ alert integrations - in one step. The UptimeRobot alternative.',
   keywords: [
     'self-host uptime kuma',
     'uptime kuma docker compose',
@@ -47,7 +47,7 @@ export const uptimeKuma: AppBase = {
   faq: [
     {
       q: 'How does this compare to UptimeRobot or Better Stack pricing?',
-      a: 'UptimeRobot Solo is $8/month for 10 monitors; Better Stack adds $25/month per 50 monitors. Uptime Kuma on the $5/month plan has no monitor count at all - and the status pages, multi-location-style checks, and SMS-grade alerting (via your providers) come with it.',
+      a: 'UptimeRobot Solo covers 10 monitors; Better Stack adds monitors in blocks of 50. Uptime Kuma has no monitor count at all - and the status pages, multi-location-style checks, and SMS-grade alerting (via your providers) come with it.',
     },
     {
       q: 'Can Uptime Kuma monitor my other apps in the same project?',

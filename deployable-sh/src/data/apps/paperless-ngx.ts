@@ -12,7 +12,7 @@ export const paperlessNgx: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Paperless-ngx: document management with OCR',
   seoDescription:
-    'Deploy Paperless-ngx - OCR, auto-tagging, and full-text search over all your documents - in one step on a managed Postgres for $25/month. The self-hosted document archive everyone loves.',
+    'Deploy Paperless-ngx - OCR, auto-tagging, and full-text search over all your documents - in one step on a managed Postgres. The self-hosted document archive everyone loves.',
   keywords: [
     'self-host paperless-ngx',
     'paperless docker compose',

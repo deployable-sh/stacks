@@ -38,7 +38,7 @@ export const prestashop: AppBase = {
   topology: [
     { service: 'prestashop', role: 'shop + back office at /admin (:80)', isPublic: 'no' },
     { service: 'web', role: 'nginx :5000 -> prestashop:80', isPublic: 'yes' },
-    { service: 'db', role: 'MySQL 8 container (local and on Miget)', isPublic: 'no' },
+    { service: 'db', role: 'MySQL 8 container (local and on Lyngbak)', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'PS_DOMAIN', what: 'the FINAL domain, set before first deploy - it is baked into the database at install' },
@@ -53,7 +53,7 @@ export const prestashop: AppBase = {
   faq: [
     {
       q: 'How does this compare to Shopify economically?',
-      a: 'Shopify Basic is $29/month plus 2.9% + 30¢ per card transaction - and 2% extra if you use a non-Shopify gateway. PrestaShop here is $25/month flat with 0% platform fees; at €5,000 of monthly sales the percentage alone exceeds the entire infrastructure bill.',
+      a: 'Shopify Basic is a monthly plan plus a percentage and a fixed fee per card transaction - and an extra percentage if you use a non-Shopify gateway. PrestaShop here has 0% platform fees: you pay for the compute, not for each sale.',
     },
     {
       q: 'What is the PS_DOMAIN warning about?',

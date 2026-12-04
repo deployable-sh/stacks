@@ -1,6 +1,6 @@
 # MySQL InnoDB Cluster (Group Replication)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mysql-innodb-cluster&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mysql-innodb-cluster&type=stack)
 
 3-node high availability using [MySQL Group
 Replication](https://dev.mysql.com/doc/refman/8.4/en/group-replication.html)
@@ -26,7 +26,7 @@ mysql -h127.0.0.1 -uroot -p"$MYSQL_ROOT_PASSWORD" \
 # -> three rows, all ONLINE (one PRIMARY, two SECONDARY)
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `mysql-innodb-cluster`.
 All four services are **internal-only**; the init forms the group once and

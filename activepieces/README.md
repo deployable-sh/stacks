@@ -1,6 +1,6 @@
 # Activepieces
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=activepieces&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=activepieces&type=stack)
 
 [Activepieces](https://www.activepieces.com) - open-source automation:
 a visual flow builder with 280+ pieces (apps), branching and loops, AI
@@ -13,7 +13,7 @@ all-in-one container on a managed Postgres + a noeviction Valkey.
 |---|---|---|
 | `activepieces` | UI + API + worker (all-in-one, `:5000`) | yes |
 | `broker` | Valkey, noeviction (BullMQ queue) | no |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -22,7 +22,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000      # create the admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `activepieces`. The
 managed Postgres is provisioned and auto-wired. Required variables:
@@ -37,4 +37,4 @@ live in Postgres.
 Activepieces, n8n, or Node-RED? Activepieces for a clean MIT Zapier-style
 builder with AI pieces; n8n (queue mode, also here) for the deepest
 integration catalog and code nodes; Node-RED for device/MQTT wiring.
-Pick by ecosystem - all flat-priced.
+Pick by ecosystem - none of them meters runs.

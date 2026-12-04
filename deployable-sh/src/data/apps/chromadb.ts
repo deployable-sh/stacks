@@ -13,7 +13,7 @@ export const chromadb: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host ChromaDB (Chroma) with Docker Compose',
   seoDescription:
-    'Deploy Chroma - the embedding database with the famously simple API - as a persistent server in one step. Python and JS clients, persistent volume, flat monthly price instead of usage-metered cloud.',
+    'Deploy Chroma - the embedding database with the famously simple API - as a persistent server in one step. Python and JS clients, persistent volume, no per-query metering instead of usage-metered cloud.',
   keywords: [
     'self-host chromadb',
     'chroma docker compose',
@@ -47,11 +47,11 @@ export const chromadb: AppBase = {
   faq: [
     {
       q: 'How do I migrate from local Chroma to this server?',
-      a: 'Change chromadb.PersistentClient(path=...) to chromadb.HttpClient(host="chroma", port=8000) in apps deployed to the same Miget project. The collection API is identical; re-ingest or copy your data once.',
+      a: 'Change chromadb.PersistentClient(path=...) to chromadb.HttpClient(host="chroma", port=8000) in apps deployed to the same Lyngbak project. The collection API is identical; re-ingest or copy your data once.',
     },
     {
       q: 'Chroma Cloud vs self-hosting - when does each make sense?',
-      a: 'Chroma Cloud is serverless and usage-priced, great for spiky or tiny workloads. Self-hosting here is a flat $7/month (1 GiB hobby plan) with no per-query metering - predictable for always-on apps, and your embeddings stay on your infrastructure.',
+      a: 'Chroma Cloud is serverless and usage-priced, great for spiky or tiny workloads. Self-hosting here is 1 GiB of compute with no per-query metering - predictable for always-on apps, and your embeddings stay on your infrastructure.',
     },
     {
       q: 'Why is there no authentication on this template?',

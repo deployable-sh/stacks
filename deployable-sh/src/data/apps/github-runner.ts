@@ -8,12 +8,12 @@ export const githubRunner: AppBase = {
   license: 'MIT',
   licenseTier: 'permissive',
   tagline:
-    'A self-hosted GitHub Actions runner - your workflows on flat-price compute, zero per-minute billing.',
+    'A self-hosted GitHub Actions runner - your workflows on your own compute, zero per-minute billing.',
   category: 'Dev Tools',
   status: 'stable',
   seoTitle: 'Self-host a GitHub Actions runner with Docker Compose',
   seoDescription:
-    'Deploy a self-hosted GitHub Actions runner in one step for $13/month flat. PAT-based auto-registration, ephemeral mode, replicas for scale - and no $0.006/minute metering.',
+    'Deploy a self-hosted GitHub Actions runner in one step. PAT-based auto-registration, ephemeral mode, replicas for scale - and no per-minute metering.',
   keywords: [
     'self-hosted github actions runner',
     'github runner docker compose',
@@ -23,16 +23,16 @@ export const githubRunner: AppBase = {
     'actions runner paas',
   ],
   intro: [
-    'GitHub Actions minutes are the quiet line item that grows with every push: $0.006/minute for Linux 2-core past the included quota, more for bigger machines. A self-hosted runner removes the meter - and gets you exactly the CPU, RAM, and caching behavior you choose.',
+    'GitHub Actions minutes are the quiet line item that grows with every push: billed per minute for Linux 2-core past the included quota, more for bigger machines. A self-hosted runner removes the meter - and gets you exactly the CPU, RAM, and caching behavior you choose.',
     'This template uses the de-facto env-driven runner image with PAT-based auto-registration: set a token and a repo (or org), deploy, and the runner appears in Settings > Actions. Registration state persists across redeploys; EPHEMERAL mode plus replicas gives clean-slate scale-out.',
-    'The honest constraint, documented rather than discovered: run: steps and JS/composite actions work fully; container: jobs and Docker container actions need a daemon a PaaS does not expose - image builds go through kaniko or buildah instead.',
+    'The honest constraint, documented rather than discovered: run: steps and JS/composite actions work fully; container: jobs and Docker container actions need a daemon this platform does not expose - image builds go through kaniko or buildah instead.',
   ],
   features: [
     'PAT-based auto-registration: deploy and it appears in GitHub',
     'Repo or org scope; custom labels for runs-on targeting',
     'Ephemeral mode + replicas for clean parallel runners',
     'Registration survives redeploys (state volume)',
-    'No per-minute billing - the plan is the whole CI bill',
+    'No per-minute billing - you pay for the compute the runner reserves',
     'kaniko/buildah path documented for image builds',
   ],
   topology: [
@@ -50,7 +50,7 @@ export const githubRunner: AppBase = {
   faq: [
     {
       q: 'How much does this save vs hosted runners?',
-      a: 'GitHub includes 2,000-3,000 minutes/month on Free/Team plans, then bills $0.006/min for Linux 2-core. A team burning 30,000 monthly minutes pays ~$165 in overage; this runner is $13/month flat at any volume - and you can give it more cores than the hosted 2-core default for the same price.',
+      a: 'GitHub includes 2,000-3,000 minutes/month on Free/Team plans, then bills every extra minute for Linux 2-core. This runner has no minute meter at any volume - you pay for the compute it reserves, and you can give it more cores than the hosted 2-core default.',
     },
     {
       q: 'What workflows will NOT work on it?',
@@ -58,7 +58,7 @@ export const githubRunner: AppBase = {
     },
     {
       q: 'How do I run more jobs in parallel?',
-      a: 'Set EPHEMERAL=true and raise replicas - each replica registers itself, takes one job, deregisters, repeats. Clean state per job, parallelism equal to replica count, all inside the same flat plan.',
+      a: 'Set EPHEMERAL=true and raise replicas - each replica registers itself, takes one job, deregisters, repeats. Clean state per job, parallelism equal to replica count.',
     },
     {
       q: 'Is a PAT in env safe?',

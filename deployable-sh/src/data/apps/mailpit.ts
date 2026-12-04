@@ -8,12 +8,12 @@ export const mailpit: AppBase = {
   license: 'MIT',
   licenseTier: 'permissive',
   tagline:
-    'The dev mail catcher - every test email from every app in your project, in one searchable UI, for $5/month.',
+    'The dev mail catcher - every test email from every app in your project, in one searchable UI.',
   category: 'Email & Newsletters',
   status: 'stable',
   seoTitle: 'Self-host Mailpit: dev email testing with Docker Compose',
   seoDescription:
-    'Deploy Mailpit - the modern MailHog successor: SMTP sink + web UI with search and HTML preview - in one step for $5/month. Replaces paid email-testing sandboxes.',
+    'Deploy Mailpit - the modern MailHog successor: SMTP sink + web UI with search and HTML preview - in one step. Replaces paid email-testing sandboxes.',
   keywords: [
     'self-host mailpit',
     'mailpit docker compose',
@@ -24,8 +24,8 @@ export const mailpit: AppBase = {
   ],
   intro: [
     'Every stack sends email eventually - signups, resets, invoices - and testing it against real inboxes is how staging secrets leak and customers get confused. Mailpit is the modern answer (MailHog stopped updating in 2020): an SMTP sink that catches everything, with a fast UI for search, HTML preview, and link checking.',
-    'The project-network deployment is the killer version of it: every app in your Miget project points its SMTP settings at mailpit:1025 - Ghost, Chatwoot, Keycloak, Typebot, anything - and all their mail lands in one authenticated UI. No per-inbox setup, no third party seeing your test data.',
-    'One tiny Go container, one variable, $5/month. Hosted email-testing sandboxes charge ~$14/month for 500 test emails; Mailpit keeps your last 5,000 with no meter.',
+    'The project-network deployment is the killer version of it: every app in your Lyngbak project points its SMTP settings at mailpit:1025 - Ghost, Chatwoot, Keycloak, Typebot, anything - and all their mail lands in one authenticated UI. No per-inbox setup, no third party seeing your test data.',
+    'One tiny Go container, one variable. Hosted email-testing sandboxes charge ~$14/month for 500 test emails; Mailpit keeps your last 5,000 with no meter.',
   ],
   features: [
     'Catches all SMTP from the project network (mailpit:1025)',
@@ -33,7 +33,7 @@ export const mailpit: AppBase = {
     'Basic-auth protected UI; messages persist on the volume',
     'MIT, actively maintained - the de-facto MailHog successor',
     'Zero configuration beyond one auth variable',
-    'The cheapest genuinely useful template in the catalogue',
+    'One of the smallest genuinely useful templates in the catalogue',
   ],
   topology: [
     { service: 'mailpit', role: 'web UI (:5000 public) + SMTP sink (:1025 project-internal)', isPublic: 'UI only' },
@@ -46,7 +46,7 @@ export const mailpit: AppBase = {
   faq: [
     {
       q: 'How is this different from Mailtrap?',
-      a: 'Same job - catch test email before it reaches humans - without the meter: Mailtrap’s testing plans start around $14/month for 500 test emails. Mailpit on the $5 plan keeps 5,000 with full search, and your message contents never leave your project.',
+      a: 'Same job - catch test email before it reaches humans - without the meter: Mailtrap’s testing plans are priced by volume, starting at 500 test emails. Mailpit keeps 5,000 with full search, and your message contents never leave your project.',
     },
     {
       q: 'How do apps send to it?',

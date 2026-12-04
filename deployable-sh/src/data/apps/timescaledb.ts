@@ -14,7 +14,7 @@ export const timescaledb: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host TimescaleDB: time-series Postgres with Docker Compose',
   seoDescription:
-    'Deploy TimescaleDB - Postgres with hypertables, 90%+ columnar compression, and continuous aggregates - in one step. The flat-price alternative to Timescale/Tiger Cloud and InfluxDB Cloud.',
+    'Deploy TimescaleDB - Postgres with hypertables, 90%+ columnar compression, and continuous aggregates - in one step. The self-hosted alternative to Timescale/Tiger Cloud and InfluxDB Cloud.',
   keywords: [
     'self-host timescaledb',
     'timescaledb docker compose',
@@ -26,7 +26,7 @@ export const timescaledb: AppBase = {
   intro: [
     'Time-series data has a way of arriving: metrics, sensor readings, prices, events. TimescaleDB is the answer for teams who want it in Postgres - real SQL, joins against business tables, every Postgres driver and ORM - with the time-series machinery (partitioning, compression, downsampling) handled by the extension.',
     'Hypertables auto-partition by time behind a normal table interface. Columnar compression routinely cuts metrics-shaped data by 90%+. Continuous aggregates keep rollups (per-minute, per-hour) incrementally up to date so dashboards stop re-scanning raw data.',
-    'This template runs a single node with the extension preloaded, internal-only - databases never get a public domain - with a 20 GB volume. It exists precisely because managed Postgres offerings (Miget’s included) do not ship the timescaledb extension. One password and your apps connect at timescaledb:5432.',
+    'This template runs a single node with the extension preloaded, internal-only - databases never get a public domain - with a 20 GB volume. It exists precisely because managed Postgres offerings (Lyngbak’s included) do not ship the timescaledb extension. One password and your apps connect at timescaledb:5432.',
   ],
   features: [
     'Hypertables: automatic time partitioning behind a plain-table interface',
@@ -52,7 +52,7 @@ export const timescaledb: AppBase = {
     },
     {
       q: 'How does this compare to Timescale (Tiger) Cloud pricing?',
-      a: 'Managed Timescale prices compute per hour plus storage, which is excellent for elastic workloads and adds up for always-on ones. This node is $13/month flat (2 GiB hobby plan) - and your metrics never leave your project network.',
+      a: 'Managed Timescale prices compute per hour plus storage, which is excellent for elastic workloads and adds up for always-on ones. This node fits in 2 GiB, on a flat resource or by the second on Usage Billing - and your metrics never leave your project network.',
     },
     {
       q: 'Is TimescaleDB a real InfluxDB alternative?',
@@ -60,7 +60,7 @@ export const timescaledb: AppBase = {
     },
     {
       q: 'How do applications connect?',
-      a: 'From the same Miget project: postgres://app:<password>@timescaledb:5432/app - any Postgres client works. The node is private with no ingress route; if you need external access, tunnel through your apps rather than exposing the database.',
+      a: 'From the same Lyngbak project: postgres://app:<password>@timescaledb:5432/app - any Postgres client works. The node is private with no ingress route; if you need external access, tunnel through your apps rather than exposing the database.',
     },
     {
       q: 'How much data fits in 20 GB?',

@@ -327,7 +327,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
       { name: 'Odoo Online', plan: 'Standard', usd: 389, priceNote: '$38.90/user/mo (monthly) at 10 users; $31.10 annual', url: 'https://www.odoo.com/pricing' },
       { name: 'Odoo Online', plan: 'Custom', usd: 762, priceNote: '$76.20/user/mo at 10 users - adds Studio, multi-company, external API', url: 'https://www.odoo.com/pricing' },
     ],
-    note: 'Community self-hosted is unlimited users; you trade Enterprise-only apps and official support for a flat plan.',
+    note: 'Community self-hosted is unlimited users; you trade Enterprise-only apps and official support for no per-user fee.',
   },
   bagisto: {
     rows: [
@@ -349,7 +349,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
       { name: 'Help Scout', plan: 'Standard', usd: 125, priceNote: '$25/seat/mo at 5 seats', url: 'https://www.helpscout.com/pricing/' },
       { name: 'Freshdesk', plan: 'Growth', usd: 95, priceNote: '$19/agent/mo at 5 agents', url: 'https://www.freshworks.com/freshdesk/pricing/' },
     ],
-    note: 'Help desks price per agent; FreeScout is flat with unlimited agents (modules are one-time licenses).',
+    note: 'Help desks price per agent; FreeScout has unlimited agents and no per-agent fee (modules are one-time licenses).',
   },
   openobserve: {
     rows: [
@@ -382,7 +382,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
     rows: [
       { name: 'YNAB', plan: 'annual', usd: 9, priceNote: '$109/yr (or $14.99 monthly) - the methodology Actual implements, plus bank sync', url: 'https://www.ynab.com/pricing' },
     ],
-    note: 'Actual is free software; the $5 plan is the sync server. YNAB’s bank sync is the one feature you trade (community bridges exist).',
+    note: 'Actual is free software; the only infrastructure is the small sync server. YNAB’s bank sync is the one feature you trade (community bridges exist).',
   },
   'stirling-pdf': {
     rows: [
@@ -707,7 +707,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
         url: 'https://workos.com/pricing',
       },
     ],
-    note: 'Zitadel models each B2B customer as an organization with its own SSO config - unlimited orgs and connections on the flat plan.',
+    note: 'Zitadel models each B2B customer as an organization with its own SSO config - unlimited orgs and connections, with no per-organization fee.',
   },
   mailpit: {
     rows: [
@@ -793,7 +793,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
         url: 'https://www.datadoghq.com/pricing/',
       },
     ],
-    note: 'Observability meters compound with growth; a flat self-hosted stack turns the bill into a constant.',
+    note: 'Observability meters compound with growth; a self-hosted stack is billed for the compute it reserves, not per host or per gigabyte.',
   },
   'open-webui': {
     rows: [
@@ -812,7 +812,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
         url: 'https://claude.com/pricing',
       },
     ],
-    note: 'Self-hosted, the team pays raw API token prices (via the litellm template) plus $13/month for the UI - no seats.',
+    note: 'Self-hosted, the team pays raw API token prices (via the litellm template) plus the compute the UI reserves - no seats.',
   },
   flowise: {
     rows: [
@@ -933,7 +933,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
         url: 'https://aws.amazon.com/rds/sqlserver/pricing/',
       },
     ],
-    note: 'Honest math: tiny Azure tiers undercut self-hosting on sticker price. The case here is locality (same project network as your apps), no per-database billing, and a plan that also runs the apps.',
+    note: 'Honest math: tiny Azure tiers undercut self-hosting on sticker price. The case here is locality (same project network as your apps), no per-database billing, and one workspace that also runs the apps.',
   },
   oracle: {
     rows: [
@@ -1051,7 +1051,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
         url: 'https://about.gitlab.com/pricing/',
       },
     ],
-    note: 'For private team forges the per-seat math compounds; Forgejo is a flat plan with unlimited repos, users, and Actions minutes bounded only by your compute.',
+    note: 'For private team forges the per-seat math compounds; Forgejo has no seat fee, with unlimited repos, users, and Actions minutes bounded only by your compute.',
   },
   'uptime-kuma': {
     rows: [
@@ -1198,7 +1198,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
         url: 'https://www.appsmith.com/pricing',
       },
     ],
-    note: 'Per-seat pricing is the whole story here: self-hosted Appsmith CE has unlimited users at a flat infrastructure price.',
+    note: 'Per-seat pricing is the whole story here: self-hosted Appsmith CE has unlimited users, billed for the compute it reserves.',
   },
   tooljet: {
     rows: [
@@ -1248,7 +1248,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
       { name: 'ClickUp', plan: 'Unlimited', usd: 70, priceNote: '$7/user/mo at 10 users', url: 'https://clickup.com/pricing' },
       { name: 'Jira', plan: 'Standard', usd: 75, priceNote: '~$7.53/user/mo at 10 users', url: 'https://www.atlassian.com/software/jira/pricing' },
     ],
-    note: 'Project tools meter every seat; Plane self-hosted is one flat plan for the whole team.',
+    note: 'Project tools meter every seat; Plane self-hosted is one deployment for the whole team, with no per-seat fee.',
   },
   docmost: {
     rows: [
@@ -1285,14 +1285,14 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
       { name: 'Flagsmith', plan: 'Start-Up', usd: 40, priceNote: '$40/mo flat, then scales', url: 'https://www.flagsmith.com/pricing' },
       { name: 'LaunchDarkly', plan: 'usage-based', usd: null, priceNote: '~$10 per connection + per-MAU - scales with your traffic', url: 'https://launchdarkly.com/pricing/' },
     ],
-    note: 'Flag services meter MAU or connections; Unleash self-hosted is flat and evaluates flags on your own infrastructure.',
+    note: 'Flag services meter MAU or connections; Unleash self-hosted has no MAU or connection meter and evaluates flags on your own infrastructure.',
   },
   'docker-registry': {
     rows: [
       { name: 'Docker Hub', plan: 'Pro', usd: 9, priceNote: '$9/user/mo annual ($11 monthly); meters pull rates', url: 'https://www.docker.com/pricing/' },
       { name: 'GitHub Packages', plan: 'private storage', usd: null, priceNote: '~$0.25/GB-mo storage + $0.50/GB egress for private repos', url: 'https://docs.github.com/en/billing/managing-billing-for-github-packages/about-billing-for-github-packages' },
     ],
-    note: 'Hosted registries meter seats, storage, and pull rates; self-hosted is one small plan plus Bucket storage, unlimited private repos.',
+    note: 'Hosted registries meter seats, storage, and pull rates; self-hosted is one small stack plus Bucket storage, unlimited private repos.',
   },
   owncast: {
     rows: [
@@ -1314,7 +1314,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
       { name: 'Notion', plan: 'Plus (sites)', usd: 100, priceNote: '$10/seat/mo at 10 seats to publish as a site', url: 'https://www.notion.com/pricing' },
       { name: 'GitBook', plan: 'Premium', usd: 40, priceNote: '$8/editor/mo at 5 editors - hosted docs', url: 'https://www.gitbook.com/pricing' },
     ],
-    note: 'Writebook is free software; the only cost is the small plan it runs on. The comparisons are what hosted publishing charges for the same job.',
+    note: 'Writebook is free software; the only cost is the compute it runs on. The comparisons are what hosted publishing charges for the same job.',
   },
   fizzy: {
     rows: [
@@ -1343,28 +1343,28 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
       { name: 'Calendly', plan: 'Teams', usd: 160, priceNote: '$16/seat/mo at 10 seats', url: 'https://calendly.com/pricing' },
       { name: 'Calendly', plan: 'Standard', usd: 120, priceNote: '$12/seat/mo at 10 seats', url: 'https://calendly.com/pricing' },
     ],
-    note: 'Scheduling tools meter per seat; Cal.com self-hosted is one flat plan for the whole team.',
+    note: 'Scheduling tools meter per seat; Cal.com self-hosted is one deployment for the whole team, with no per-seat fee.',
   },
   jellyfin: {
     rows: [
       { name: 'Netflix', plan: 'Standard', usd: 15, priceNote: '$15.49/mo - a rotating catalogue you do not own', url: 'https://www.netflix.com' },
       { name: 'Plex Pass', plan: 'Monthly', usd: 7, priceNote: '$6.99/mo; lifetime rises to $749.99 on Jul 1 2026', url: 'https://www.plex.tv/plex-pass/' },
     ],
-    note: 'Jellyfin is free software; you pay only for the plan it runs on, and the library is yours.',
+    note: 'Jellyfin is free software; you pay only for the compute it runs on, and the library is yours.',
   },
   plausible: {
     rows: [
       { name: 'Fathom', plan: 'Starter', usd: 15, priceNote: '$15/mo (100k pageviews)', url: 'https://usefathom.com/pricing' },
       { name: 'Plausible Cloud', plan: 'Growth', usd: 9, priceNote: 'from $9/mo, metered by pageviews', url: 'https://plausible.io/#pricing' },
     ],
-    note: 'Self-hosted Plausible is one flat plan regardless of traffic, with visitor data on your own infrastructure.',
+    note: 'Self-hosted Plausible is not metered by pageviews, with visitor data on your own infrastructure.',
   },
   bookstack: {
     rows: [
       { name: 'Notion', plan: 'Business', usd: 200, priceNote: '$20/seat/mo at 10 seats', url: 'https://www.notion.com/pricing' },
       { name: 'Confluence', plan: 'Standard', usd: 60, priceNote: '~$6/user/mo at 10 users', url: 'https://www.atlassian.com/software/confluence/pricing' },
     ],
-    note: 'BookStack is free software on a flat plan; no per-seat metering.',
+    note: 'BookStack is free software with no per-seat metering.',
   },
   audiobookshelf: {
     rows: [
@@ -1382,7 +1382,7 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
     rows: [
       { name: 'Datadog', plan: 'Pro', usd: 150, priceNote: '~$15/host/mo at 10 hosts (annual)', url: 'https://www.datadoghq.com/pricing/' },
     ],
-    note: 'Monitoring SaaS bills per host and meters retention; Beszel watches as many machines as you like on one tiny plan.',
+    note: 'Monitoring SaaS bills per host and meters retention; Beszel watches as many machines as you like from one tiny stack.',
   },
   dawarich: {
     rows: [
@@ -1407,79 +1407,79 @@ export const SAAS_PRICING: Record<string, { rows: SaasCompareRow[]; note?: strin
       { name: 'AWS ElastiCache', plan: 'cache.t4g.micro', usd: 12, priceNote: 'smallest on-demand node/mo; HA doubles it', url: 'https://aws.amazon.com/elasticache/pricing/' },
       { name: 'Redis Cloud', plan: 'Fixed', usd: 5, priceNote: 'from $5/mo for a tiny instance, scales with memory', url: 'https://redis.io/pricing/' },
     ],
-    note: 'Managed Redis/Valkey bills per node (and per AZ for HA); this is one flat plan on your own infrastructure.',
+    note: 'Managed Redis/Valkey bills per node (and per AZ for HA); this runs on your own infrastructure, billed for the compute it reserves.',
   },
   valkey: {
     rows: [
       { name: 'AWS ElastiCache', plan: 'Valkey, cache.t4g.micro', usd: 12, priceNote: 'smallest on-demand node/mo (ElastiCache now defaults to Valkey)', url: 'https://aws.amazon.com/elasticache/pricing/' },
       { name: 'Aiven', plan: 'Caching Startup', usd: 31, priceNote: 'smallest managed Valkey plan/mo', url: 'https://aiven.io/pricing' },
     ],
-    note: 'Managed caches bill per node; self-hosted Valkey is one flat plan, BSD-licensed.',
+    note: 'Managed caches bill per node; self-hosted Valkey is billed for the compute it reserves, BSD-licensed.',
   },
   'redis-sentinel': {
     rows: [
       { name: 'AWS ElastiCache', plan: 'Multi-AZ (2 nodes)', usd: 24, priceNote: 'primary + replica on-demand/mo for the smallest size', url: 'https://aws.amazon.com/elasticache/pricing/' },
       { name: 'Redis Cloud', plan: 'HA (multi-AZ)', usd: 28, priceNote: 'highly-available tier, scales with memory', url: 'https://redis.io/pricing/' },
     ],
-    note: 'Managed HA caches bill per node per AZ; this runs the whole failover topology on one flat plan.',
+    note: 'Managed HA caches bill per node per AZ; this runs the whole failover topology in one stack, billed for the compute it reserves.',
   },
   'valkey-sentinel': {
     rows: [
       { name: 'AWS ElastiCache', plan: 'Multi-AZ (2 nodes)', usd: 24, priceNote: 'primary + replica on-demand/mo for the smallest size', url: 'https://aws.amazon.com/elasticache/pricing/' },
       { name: 'Aiven', plan: 'Caching Business', usd: 80, priceNote: 'smallest HA managed Valkey plan/mo', url: 'https://aiven.io/pricing' },
     ],
-    note: 'Managed HA caches bill per node; the whole Sentinel topology here is one flat plan, BSD-licensed.',
+    note: 'Managed HA caches bill per node; the whole Sentinel topology here is one stack, billed for the compute it reserves, BSD-licensed.',
   },
   'redis-cluster': {
     rows: [
       { name: 'AWS ElastiCache', plan: 'cluster mode (6 nodes)', usd: 72, priceNote: '3 shards + 3 replicas on-demand/mo at the smallest size', url: 'https://aws.amazon.com/elasticache/pricing/' },
       { name: 'Redis Cloud', plan: 'Flexible (sharded)', usd: null, priceNote: 'priced by memory + throughput across shards', url: 'https://redis.io/pricing/' },
     ],
-    note: 'Managed cluster mode bills every shard and replica; self-hosted is one flat plan.',
+    note: 'Managed cluster mode bills every shard and replica; self-hosted is one stack, billed for the compute it reserves.',
   },
   'valkey-cluster': {
     rows: [
       { name: 'AWS ElastiCache', plan: 'cluster mode (6 nodes)', usd: 72, priceNote: '3 shards + 3 replicas on-demand/mo at the smallest size', url: 'https://aws.amazon.com/elasticache/pricing/' },
     ],
-    note: 'Managed sharded caches bill every node; the full 6-node cluster here is one flat plan, BSD-licensed.',
+    note: 'Managed sharded caches bill every node; the full 6-node cluster here is one stack, billed for the compute it reserves, BSD-licensed.',
   },
   mysql: {
     rows: [
       { name: 'AWS RDS', plan: 'db.t4g.micro', usd: 15, priceNote: 'smallest single-AZ instance/mo + storage', url: 'https://aws.amazon.com/rds/mysql/pricing/' },
       { name: 'PlanetScale', plan: 'Scaler', usd: 39, priceNote: 'from $39/mo, then usage-based', url: 'https://planetscale.com/pricing' },
     ],
-    note: 'Managed MySQL bills per instance (and per AZ for HA) plus storage/transfer; this is one flat plan.',
+    note: 'Managed MySQL bills per instance (and per AZ for HA) plus storage/transfer; here it is billed for the compute it reserves.',
   },
   mariadb: {
     rows: [
       { name: 'AWS RDS for MariaDB', plan: 'db.t4g.micro', usd: 15, priceNote: 'smallest single-AZ instance/mo + storage', url: 'https://aws.amazon.com/rds/mariadb/pricing/' },
       { name: 'Aiven for MySQL', plan: 'Startup', usd: 31, priceNote: 'smallest managed plan/mo', url: 'https://aiven.io/pricing' },
     ],
-    note: 'Managed MariaDB/MySQL bills per instance; self-hosted is one flat plan.',
+    note: 'Managed MariaDB/MySQL bills per instance; self-hosted is billed for the compute it reserves.',
   },
   'mariadb-replication': {
     rows: [
       { name: 'AWS RDS', plan: 'primary + read replica', usd: 30, priceNote: 'two smallest instances/mo + storage', url: 'https://aws.amazon.com/rds/mysql/pricing/' },
     ],
-    note: 'A managed read replica is a second billed instance; here the primary + replica is one flat plan.',
+    note: 'A managed read replica is a second billed instance; here the primary + replica is one stack, billed for the compute it reserves.',
   },
   'percona-server': {
     rows: [
       { name: 'AWS RDS', plan: 'db.t4g.micro', usd: 15, priceNote: 'smallest single-AZ MySQL instance/mo + storage', url: 'https://aws.amazon.com/rds/mysql/pricing/' },
     ],
-    note: 'No managed cloud offers Percona Server instrumentation on a small flat plan; self-hosting does.',
+    note: 'No managed cloud offers Percona Server instrumentation at this small size; self-hosting does.',
   },
   'percona-xtradb-cluster': {
     rows: [
       { name: 'AWS RDS', plan: 'Multi-AZ', usd: 30, priceNote: 'standby instance roughly doubles the bill, smallest size', url: 'https://aws.amazon.com/rds/mysql/pricing/' },
       { name: 'Aiven for MySQL', plan: 'Business (HA)', usd: 80, priceNote: 'smallest HA managed plan/mo', url: 'https://aiven.io/pricing' },
     ],
-    note: 'Managed synchronous HA bills every node/AZ; the 3-node cluster here is one flat plan.',
+    note: 'Managed synchronous HA bills every node/AZ; the 3-node cluster here is one stack, billed for the compute it reserves.',
   },
   'mysql-innodb-cluster': {
     rows: [
       { name: 'AWS RDS', plan: 'Multi-AZ', usd: 30, priceNote: 'standby instance roughly doubles the bill, smallest size', url: 'https://aws.amazon.com/rds/mysql/pricing/' },
     ],
-    note: 'Managed MySQL HA bills the standby instance and per AZ; the 3-node group here is one flat plan.',
+    note: 'Managed MySQL HA bills the standby instance and per AZ; the 3-node group here is one stack, billed for the compute it reserves.',
   },
 };

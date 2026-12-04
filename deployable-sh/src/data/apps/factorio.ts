@@ -9,12 +9,12 @@ export const factorio: AppBase = {
   licenseTier: 'proprietary',
   licenseNote: 'commercial game; the headless server is free to host, players own the game',
   tagline:
-    'A headless Factorio server - the factory grows while everyone sleeps, for $13/month.',
+    'A headless Factorio server - the factory grows while everyone sleeps.',
   category: 'Game Servers',
   status: 'stable',
   seoTitle: 'Host a Factorio server with Docker Compose',
   seoDescription:
-    'Deploy a headless Factorio server (community-standard image) in one step for $13/month - autosaves on a volume, mods auto-updated, one UDP port.',
+    'Deploy a headless Factorio server (community-standard image) in one step - autosaves on a volume, mods auto-updated, one UDP port.',
   keywords: [
     'factorio server hosting',
     'factorio docker compose',
@@ -25,7 +25,7 @@ export const factorio: AppBase = {
   ],
   intro: [
     'Factorio multiplayer deserves a server that never sleeps with someone’s laptop. The community-standard image runs the official headless server: a map generates on first boot, the latest save loads ever after, autosaves roll on the volume, and mods can update themselves on restart.',
-    'It is one of the lightest game servers there is - 2 GB of RAM carries factories far past the point where the real bottleneck is your friends’ ability to agree on bus layouts. $13/month flat, no slot pricing.',
+    'It is one of the lightest game servers there is - 2 GB of RAM carries factories far past the point where the real bottleneck is your friends’ ability to agree on bus layouts. No slot pricing.',
     'Factorio speaks UDP: after deploy, add a public custom UDP port to the app and share host:port. Server name, password, and admins live in server-settings.json on the volume.',
   ],
   features: [

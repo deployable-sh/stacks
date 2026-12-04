@@ -1,6 +1,6 @@
 # Forgejo
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=forgejo&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=forgejo&type=stack)
 
 [Forgejo](https://forgejo.org) - the community-governed git forge (the
 hard fork of Gitea, run by the non-profit Codeberg e.V.): repositories,
@@ -12,7 +12,7 @@ binary + a managed Postgres.
 | Service | Role | Public |
 |---|---|---|
 | `forgejo` | web UI + git over HTTPS (`:5000`) | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000      # initial setup; first user becomes admin
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `forgejo`. The managed
 Postgres is provisioned and auto-wired. After first deploy set

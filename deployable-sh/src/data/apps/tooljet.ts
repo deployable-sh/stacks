@@ -14,7 +14,7 @@ export const tooljet: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host ToolJet: low-code app builder with Docker Compose',
   seoDescription:
-    'Deploy ToolJet CE - the open-source low-code platform with visual builder, 50+ datasource connectors, and a built-in database - in one step with a managed Postgres. Flat price vs per-seat SaaS.',
+    'Deploy ToolJet CE - the open-source low-code platform with visual builder, 50+ datasource connectors, and a built-in database - in one step with a managed Postgres. No seat pricing, no app caps.',
   keywords: [
     'self-host tooljet',
     'tooljet docker compose',
@@ -25,7 +25,7 @@ export const tooljet: AppBase = {
   ],
   intro: [
     'ToolJet is the modern entry in the internal-tools race: a visual app builder with 50+ datasource connectors, JavaScript and Python in queries, workflow automation, and a built-in spreadsheet-style database (PostgREST-backed) for when you have no datasource at all yet.',
-    'This is the cleanest deployment in the Internal Tools category: the ToolJet server respects PORT, so it listens on :5000 directly - no proxy - and all state lives in Postgres, which Miget provisions as a managed service and auto-wires. The app container itself is stateless.',
+    'This is the cleanest deployment in the Internal Tools category: the ToolJet server respects PORT, so it listens on :5000 directly - no proxy - and all state lives in Postgres, which Lyngbak provisions as a managed service and auto-wires. The app container itself is stateless.',
     'Three generated secrets and you are building. ToolJet Cloud caps the free and Pro tiers by apps and end users; CE self-hosted has neither cap, which is exactly the property you want in a tool whose whole job is to multiply across your org.',
   ],
   features: [
@@ -38,7 +38,7 @@ export const tooljet: AppBase = {
   ],
   topology: [
     { service: 'tooljet', role: 'server + builder UI (:5000); bundles PostgREST', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'SECRET_KEY_BASE', what: 'session cookies (openssl rand -hex 64)' },
@@ -54,7 +54,7 @@ export const tooljet: AppBase = {
   faq: [
     {
       q: 'How does self-hosted ToolJet compare to ToolJet Cloud and Retool?',
-      a: 'ToolJet Cloud Pro is $79/month flat but caps you at 5 apps and 100 end users; Retool Team lands ~$150/month for a small team and grows per seat. This stack is $25/month flat with no app or user caps - CE gates enterprise features (SSO, audit logs), not scale.',
+      a: 'ToolJet Cloud Pro is a fixed monthly subscription but caps you at 5 apps and 100 end users; Retool Team prices per seat and grows with the team. This stack has no app or user caps - CE gates enterprise features (SSO, audit logs), not scale.',
     },
     {
       q: 'What is the ToolJet Database and do I need to set anything up?',

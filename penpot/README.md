@@ -1,6 +1,6 @@
 # Penpot
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=penpot&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=penpot&type=stack)
 
 [Penpot](https://penpot.app) - the open-source design and prototyping
 platform (the Figma alternative): SVG-native, web-based, with real
@@ -16,7 +16,7 @@ managed Postgres and a noeviction Valkey.
 | `backend` | Clojure/JVM API (:6060) | no |
 | `exporter` | Chromium PDF/PNG export (:6061) | no |
 | `broker` | Valkey, noeviction | no |
-| `db` | Postgres - **managed Postgres on Miget** | no |
+| `db` | Postgres - **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -25,7 +25,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # register the first account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `penpot`. The
 managed Postgres is auto-wired. Required variables: **`PENPOT_SECRET_KEY`**
@@ -33,9 +33,9 @@ managed Postgres is auto-wired. Required variables: **`PENPOT_SECRET_KEY`**
 **`PENPOT_PUBLIC_URI`** to the app's https domain.
 
 Strongly recommended: set **`PENPOT_OBJECTS_STORAGE_BACKEND=s3`** with a
-Miget Bucket (the S3_* vars) - design assets then live in the bucket and
+Lyngbak Bucket (the S3_* vars) - design assets then live in the bucket and
 the shared RWX volume disappears, making the backend stateless.
 
 The economics: Figma Professional is $16/full-seat/month; a 10-designer
-team is $160+/month, climbing with seats. Penpot self-hosted is
-$49/month flat, unlimited designers, files on your infrastructure.
+team is $160+/month, climbing with seats. Penpot self-hosted has
+no seat count: unlimited designers, files on your infrastructure.

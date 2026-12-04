@@ -1,6 +1,6 @@
 # Stirling-PDF
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=stirling-pdf&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=stirling-pdf&type=stack)
 
 [Stirling-PDF](https://www.stirlingpdf.com) - 50+ PDF tools in the
 browser: merge, split, compress, OCR, convert, sign, redact, watermark.
@@ -15,7 +15,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `stirling-pdf`.
 Required variable: **`ADMIN_PASSWORD`** (with login enabled, applied on

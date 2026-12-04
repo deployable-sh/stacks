@@ -39,7 +39,7 @@ export const langfuse: AppBase = {
   topology: [
     { service: 'web', role: 'Langfuse UI + API (:5000)', isPublic: 'yes' },
     { service: 'worker', role: 'async ingestion/processing', isPublic: 'no' },
-    { service: 'db', role: 'Postgres - managed service on Miget', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak', isPublic: 'no' },
     { service: 'clickhouse', role: 'single-node ClickHouse (traces, analytics)', isPublic: 'no' },
     { service: 'cache', role: 'Valkey, noeviction (queue)', isPublic: 'no' },
     { service: 'blob', role: 'MinIO S3 store (events/media), bucket pre-created', isPublic: 'no' },
@@ -58,7 +58,7 @@ export const langfuse: AppBase = {
   faq: [
     {
       q: 'How does self-hosting compare to Langfuse Cloud pricing?',
-      a: 'Langfuse Cloud Core is $29/month for 100k tracing units with graduated overage from $8 per 100k - and agentic apps burn units fast, since every span counts. This stack is $49/month flat at any volume; the crossover for a team running agents in production arrives within weeks.',
+      a: 'Langfuse Cloud prices by tracing units (Core includes 100k, with graduated overage per 100k) - and agentic apps burn units fast, since every span counts. Self-hosted, tracing units are not metered at any volume - you pay for the compute the stack reserves.',
     },
     {
       q: 'Is self-hosted Langfuse the full product?',
@@ -70,7 +70,7 @@ export const langfuse: AppBase = {
     },
     {
       q: 'How do my apps send traces to it?',
-      a: 'Point the Langfuse SDK (or OpenTelemetry exporter) at your web app domain with keys from project settings. Apps inside the same Miget project can use http://web:5000 and skip the public hop entirely.',
+      a: 'Point the Langfuse SDK (or OpenTelemetry exporter) at your web app domain with keys from project settings. Apps inside the same Lyngbak project can use http://web:5000 and skip the public hop entirely.',
     },
     {
       q: 'Does single-node ClickHouse limit me?',

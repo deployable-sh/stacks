@@ -1,6 +1,6 @@
 # NATS Cluster
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=nats&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=nats&type=stack)
 
 [NATS](https://nats.io) - the lightweight, blazing-fast messaging
 system: subjects, pub/sub, request/reply, and JetStream for persistent
@@ -26,7 +26,7 @@ docker compose up -d
 nats --server localhost:4222 pub demo "hello"
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `nats` - no
 variables. Apps in the same project connect at `nats://nats-0:4222`

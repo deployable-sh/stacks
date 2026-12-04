@@ -1,8 +1,8 @@
 # agent-box
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=agent-box&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=agent-box&type=stack)
 
-Remote AI coding agents on Miget: a persistent box with
+Remote AI coding agents on Lyngbak: a persistent box with
 [Claude Code](https://docs.anthropic.com/en/docs/claude-code),
 [opencode](https://opencode.ai) and [Kilo CLI](https://kilo.ai) preinstalled, reachable from any browser as
 a web terminal (ttyd + tmux) behind basic auth.
@@ -18,7 +18,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Required variables:
 **`TTYD_PASSWORD`** (terminal basic auth) and **`ANTHROPIC_API_KEY`**

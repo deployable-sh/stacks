@@ -1,6 +1,6 @@
 # Writebook
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=writebook&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=writebook&type=stack)
 
 [Writebook](https://once.com/writebook) - 37signals' free, self-hosted
 publishing tool: write and share books, manuals, and documentation with a
@@ -12,9 +12,9 @@ self-contained container.
 ## How it runs on port 5000
 
 Writebook serves through Thruster, which listens on port 80 by default.
-Setting **`HTTP_PORT=5000`** moves it to Miget's public port with plain
+Setting **`HTTP_PORT=5000`** moves it to Lyngbak's public port with plain
 HTTP, and **`DISABLE_SSL=true`** stops Rails from forcing HTTPS redirects
-(Miget terminates TLS in front), so no proxy wrapper is needed.
+(Lyngbak terminates TLS in front), so no proxy wrapper is needed.
 
 ## Local
 
@@ -23,7 +23,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000      # first visit sets up the admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `writebook`. Required
 variable: **`SECRET_KEY_BASE`** (a long random string,
@@ -39,6 +39,6 @@ keep `replicas` at 1 and back the volume up.
 
 Writebook is genuinely free (37signals released it at no cost), so there
 is no per-book or per-seat SaaS to compare against - the cost is just the
-small Miget plan it runs on. Gumroad, Leanpub, and Notion-as-a-site all
+compute it runs on. Gumroad, Leanpub, and Notion-as-a-site all
 take a cut or a monthly fee to host what Writebook serves from your own
 domain. MIT-licensed source.

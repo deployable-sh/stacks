@@ -13,7 +13,7 @@ export const tei: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host an embeddings API: HuggingFace TEI on CPU',
   seoDescription:
-    'Deploy Text Embeddings Inference - an OpenAI-compatible /v1/embeddings endpoint serving bge-small from CPU in ~512 MB - for $7/month. Make your RAG stack fully self-contained.',
+    'Deploy Text Embeddings Inference - an OpenAI-compatible /v1/embeddings endpoint serving bge-small from CPU in ~512 MB. Make your RAG stack fully self-contained.',
   keywords: [
     'self-hosted embeddings api',
     'text embeddings inference docker',
@@ -25,7 +25,7 @@ export const tei: AppBase = {
   intro: [
     'Embeddings are the quiet recurring cost of RAG: every document chunk and every query goes through the API meter, forever. Small open models ended that trade - bge-small at 384 dimensions handles real retrieval workloads, and Hugging Face’s TEI serves it from CPU in about half a gigabyte of RAM, no GPU anywhere.',
     'TEI is a Rust server with an OpenAI-compatible /v1/embeddings endpoint, so existing clients just change the base URL. It is internal-only by design (no built-in auth): apps in your project call http://tei:5000 over the private network.',
-    'This completes the catalogue’s self-contained RAG loop: embed with tei, store in qdrant or chromadb, generate via the litellm gateway, trace in langfuse or phoenix - with the embedding leg now costing exactly $7/month flat.',
+    'This completes the catalogue’s self-contained RAG loop: embed with tei, store in qdrant or chromadb, generate via the litellm gateway, trace in langfuse or phoenix - with the embedding leg now off the per-token meter.',
   ],
   features: [
     'OpenAI-compatible /v1/embeddings plus native /embed and /rerank',

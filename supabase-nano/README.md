@@ -1,6 +1,6 @@
 # Supabase Nano (1 GiB, dashboard included)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=supabase-nano&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=supabase-nano&type=stack)
 
 [supabase-lite](../supabase-lite) squeezed into a **1 GiB plan** - the same
 six services (Postgres, Auth, REST, Kong, Studio, postgres-meta), memory-
@@ -11,7 +11,7 @@ For hobby projects, demos and side products; heavier workloads want
 
 ## The sizing
 
-Measured on Miget under 16 and 48 concurrent REST readers
+Measured on Lyngbak under 16 and 48 concurrent REST readers
 plus signup and write loops, against hard no-swap memory limits.
 
 **Peak usage is not the sizing input here.** `kong`, `studio` and `meta`
@@ -61,7 +61,7 @@ docker compose up -d --build
 open http://localhost:5000       # Studio via Kong (dashboard basic auth)
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `supabase-nano`.
 Required variables: `POSTGRES_PASSWORD`, `JWT_SECRET`, `ANON_KEY`,

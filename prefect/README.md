@@ -1,6 +1,6 @@
 # Prefect
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=prefect&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=prefect&type=stack)
 
 [Prefect](https://www.prefect.io) 3 - workflow orchestration for Python
 people: flows are decorated functions, deployments schedule them, and
@@ -12,7 +12,7 @@ flow code runs in WORKERS that connect outbound.
 | Service | Role | Public |
 |---|---|---|
 | `prefect` | server: UI + API + scheduler (`:5000`, basic auth) | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `prefect`. The
 managed Postgres is provisioned and auto-wired. Required variable:

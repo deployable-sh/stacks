@@ -13,7 +13,7 @@ export const metabase: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Metabase: open-source BI with Docker Compose',
   seoDescription:
-    'Deploy Metabase OSS - dashboards, point-and-click questions, and SQL over your databases - in one step with a managed Postgres app database. Flat price vs Metabase Cloud’s $100/month base.',
+    'Deploy Metabase OSS - dashboards, point-and-click questions, and SQL over your databases - in one step with a managed Postgres app database. No per-user pricing vs Metabase Cloud’s $100/month base.',
   keywords: [
     'self-host metabase',
     'metabase docker compose',
@@ -37,7 +37,7 @@ export const metabase: AppBase = {
   ],
   topology: [
     { service: 'metabase', role: 'Metabase UI + API (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres app DB - managed on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres app DB - managed on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'MB_SITE_URL', what: 'set to the app’s https domain after first deploy (links and embeds)' },
@@ -50,7 +50,7 @@ export const metabase: AppBase = {
   faq: [
     {
       q: 'How does self-hosted Metabase compare to Metabase Cloud?',
-      a: 'Metabase Cloud Starter is $100/month base for 5 users plus $6 per extra user. This stack is $25/month flat with unlimited users on the identical OSS core. Cloud buys you their hosting and upgrades; the Pro feature set (SSO, sandboxing) is a separate $575/month tier in either case.',
+      a: 'Metabase Cloud Starter prices a monthly base that covers 5 users, plus a fee per extra user. This stack has no user count - unlimited users on the identical OSS core. Cloud buys you their hosting and upgrades; the Pro feature set (SSO, sandboxing) is a separate paid tier in either case.',
     },
     {
       q: 'Where does my data live?',

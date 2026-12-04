@@ -1,13 +1,13 @@
 # TimescaleDB
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=timescaledb&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=timescaledb&type=stack)
 
 [TimescaleDB](https://github.com/timescale/timescaledb) - Postgres with
 the timescaledb extension: hypertables, columnar compression, and
 continuous aggregates for time-series workloads. Single node + 20 GB
 volume, **internal-only** (databases never get a public domain).
 
-> Need plain Postgres? Use Miget's managed Postgres instead - this
+> Need plain Postgres? Use Lyngbak's managed Postgres instead - this
 > template exists because the managed service does not ship the
 > `timescaledb` extension.
 
@@ -18,7 +18,7 @@ cp .env.example .env && docker compose up -d
 psql postgres://app:$POSTGRES_PASSWORD@localhost:5432/app
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `timescaledb`. One
 required variable: **`POSTGRES_PASSWORD`**. Apps in the same project

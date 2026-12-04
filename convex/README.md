@@ -1,6 +1,6 @@
 # Convex (self-hosted)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=convex&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=convex&type=stack)
 
 [Convex](https://convex.dev) backend-as-a-service, self-hosted: reactive
 database + functions + scheduler, with the dashboard. SQLite state on a
@@ -26,7 +26,7 @@ docker compose exec backend ./generate_admin_key.sh   # login for dashboard/CLI
 open http://localhost:6791
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. One required variable:
 **`INSTANCE_SECRET`** (`openssl rand -hex 32`). After the first deploy:

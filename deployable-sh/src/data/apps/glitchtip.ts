@@ -13,7 +13,7 @@ export const glitchtip: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host GlitchTip: Sentry-compatible error tracking',
   seoDescription:
-    'Deploy GlitchTip - open-source error tracking that speaks the Sentry SDK protocol - in one step with managed Postgres and Valkey. Unlimited events at a flat monthly price.',
+    'Deploy GlitchTip - open-source error tracking that speaks the Sentry SDK protocol - in one step with managed Postgres and Valkey. Events are not metered.',
   keywords: [
     'self-host glitchtip',
     'glitchtip docker compose',
@@ -24,7 +24,7 @@ export const glitchtip: AppBase = {
   ],
   intro: [
     'Self-hosted Sentry is famously a 20+ container leviathan (Kafka, ClickHouse, Zookeeper, an army of consumers). GlitchTip implements the Sentry API - your existing Sentry SDKs just point at a new DSN - in four lean services: web, a Celery worker, Postgres, and a Redis-compatible cache. Same SDKs, same DSN flow, a tenth of the iron.',
-    'On Miget, db and queue become managed Postgres and Valkey with connection env auto-wired onto all GlitchTip services. SECRET_KEY is the only required variable. Error events, performance traces, and uptime checks land in a UI that any Sentry user will navigate without a manual.',
+    'On Lyngbak, db and queue become managed Postgres and Valkey with connection env auto-wired onto all GlitchTip services. SECRET_KEY is the only required variable. Error events, performance traces, and uptime checks land in a UI that any Sentry user will navigate without a manual.',
     'The economics are stark: error tracking SaaS meters by event volume, and one bad deploy can blow a month’s quota in an hour. Self-hosted GlitchTip ingests whatever your stack can hold - a noisy week costs disk space, not an invoice.',
   ],
   features: [
@@ -32,14 +32,14 @@ export const glitchtip: AppBase = {
     'Error tracking, performance monitoring, and uptime checks',
     'Email + webhook alerting (Slack, Discord, …)',
     'Managed Postgres + Valkey auto-provisioned and auto-wired',
-    'Unlimited events - your quota is your disk',
+    'Events are not metered - your quota is your disk',
     'One required variable: SECRET_KEY',
   ],
   topology: [
     { service: 'web', role: 'UI + API + event ingestion (:5000)', isPublic: 'yes' },
     { service: 'worker', role: 'Celery worker + beat', isPublic: 'no' },
     { service: 'migrate', role: 'idempotent Django migrations, then idles', isPublic: 'no' },
-    { service: 'db / queue', role: 'Postgres / Valkey - managed services on Miget', isPublic: 'no' },
+    { service: 'db / queue', role: 'Postgres / Valkey - managed services on Lyngbak', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'SECRET_KEY', what: 'Django secret (openssl rand -hex 32)' },
@@ -61,7 +61,7 @@ export const glitchtip: AppBase = {
     },
     {
       q: 'What does GlitchTip cost to run vs Sentry SaaS?',
-      a: 'Sentry’s Team plan is ~$26/month for 50k errors, with overage pricing past quota. GlitchTip here runs $25/month flat (4 GiB hobby plan) with no event metering - a single noisy deploy stops being a billing event.',
+      a: 'Sentry’s Team plan prices by error volume (50k errors included), with overage pricing past quota. GlitchTip here has no event metering - you pay for the compute the stack reserves, and a single noisy deploy stops being a billing event.',
     },
     {
       q: 'What is the migrate service doing in the stack?',

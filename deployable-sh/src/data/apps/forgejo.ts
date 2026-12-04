@@ -13,7 +13,7 @@ export const forgejo: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Forgejo (Gitea fork): git hosting with Docker Compose',
   seoDescription:
-    'Deploy Forgejo - self-hosted git with issues, pull requests, packages, and Forgejo Actions CI - in one step for $13/month flat. Unlimited private repos and users vs GitHub Team per-seat pricing.',
+    'Deploy Forgejo - self-hosted git with issues, pull requests, packages, and Forgejo Actions CI - in one step. Unlimited private repos and users vs GitHub Team per-seat pricing.',
   keywords: [
     'self-host forgejo',
     'self-host gitea',
@@ -37,7 +37,7 @@ export const forgejo: AppBase = {
   ],
   topology: [
     { service: 'forgejo', role: 'web UI + git over HTTPS (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ROOT_URL', what: 'set to the app’s https domain (trailing slash) after first deploy - clone URLs embed it' },
@@ -54,7 +54,7 @@ export const forgejo: AppBase = {
     },
     {
       q: 'How does this compare to GitHub Team or GitLab Premium?',
-      a: 'GitHub Team is $4/user/month with metered CI minutes; GitLab Premium is $29/user/month. A 10-person team pays $40-290/month there - this stack is $13/month flat with unlimited repos, users, and Actions minutes bounded only by your runners.',
+      a: 'GitHub Team prices per user with metered CI minutes, and GitLab Premium prices per user too, so the bill grows with headcount. This stack has no per-seat fee: unlimited repos and users, and Actions minutes bounded only by your runners.',
     },
     {
       q: 'Can I run CI on it?',

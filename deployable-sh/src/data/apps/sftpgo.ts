@@ -8,12 +8,12 @@ export const sftpgo: AppBase = {
   license: 'AGPL-3.0',
   licenseTier: 'network',
   tagline:
-    'The upload portal for Miget Buckets - per-user S3 storage, share-upload links for outsiders, optional SFTP.',
+    'The upload portal for Lyngbak Buckets - per-user S3 storage, share-upload links for outsiders, optional SFTP.',
   category: 'Object Storage',
   status: 'stable',
   seoTitle: 'Self-host SFTPGo: S3-backed upload portal with share links',
   seoDescription:
-    'Deploy SFTPGo - per-user S3-backed storage (Miget Buckets), write-enabled share links for external uploads, and optional SFTP/WebDAV - for $5/month. The client-file-exchange answer.',
+    'Deploy SFTPGo - per-user S3-backed storage (Lyngbak Buckets), write-enabled share links for external uploads, and optional SFTP/WebDAV. The client-file-exchange answer.',
   keywords: [
     'self-host sftpgo',
     'sftpgo docker compose',
@@ -23,7 +23,7 @@ export const sftpgo: AppBase = {
     'wetransfer alternative self-hosted',
   ],
   intro: [
-    'Every agency and consultancy has the same recurring problem: getting large files FROM clients. SFTPGo solves it elegantly - create a share-upload link (password, expiry, usage caps) and the client uploads straight into a Miget Bucket folder, no account, no WeTransfer.',
+    'Every agency and consultancy has the same recurring problem: getting large files FROM clients. SFTPGo solves it elegantly - create a share-upload link (password, expiry, usage caps) and the client uploads straight into a Lyngbak Bucket folder, no account, no WeTransfer.',
     'Underneath is a serious multi-protocol file server: each user’s filesystem can BE an S3 bucket (custom endpoint, forced path-style, per-user key prefix to confine them to a folder), fronted by a web client, and optionally real SFTP over a custom TCP port or WebDAV.',
     'A single AGPL Go binary at ~50 MB, with a proper admin UI and REST API for automation - the smallest template in the catalogue that replaces an entire category of file-exchange SaaS.',
   ],
@@ -54,7 +54,7 @@ export const sftpgo: AppBase = {
       a: 'Yes - SFTPGo listens on :2022 inside the project; add a public custom TCP port on the app and map it, and classic SFTP clients connect with per-user credentials while reading/writing the same buckets.',
     },
     {
-      q: 'How is each user wired to a Miget Bucket?',
+      q: 'How is each user wired to a Lyngbak Bucket?',
       a: 'In the admin UI: filesystem provider "AWS S3 (compatible)", bucket name, the bucket’s S3 endpoint, keys, force-path-style on, and an optional key prefix to confine the user to a subfolder. Scriptable via the REST API for onboarding automation.',
     },
   ],

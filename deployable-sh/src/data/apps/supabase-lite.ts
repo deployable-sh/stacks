@@ -13,7 +13,7 @@ export const supabaseLite: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Supabase cheap: the core stack on a 2 GiB plan',
   seoDescription:
-    'Self-host the Supabase core - Postgres, GoTrue auth, and PostgREST behind Kong - for $13/month flat. No Realtime, Storage, or edge functions; the dashboard rides an optional profile.',
+    'Self-host the Supabase core - Postgres, GoTrue auth, and PostgREST behind Kong - on a 2 GiB plan. No Realtime, Storage, or edge functions; the dashboard rides an optional profile.',
   keywords: [
     'self-host supabase cheap',
     'supabase minimal self-hosted',
@@ -22,7 +22,7 @@ export const supabaseLite: AppBase = {
     'supabase budget hosting',
     'firebase alternative cheap',
   ],
-  guideUrl: 'https://miget.com/blog/how-to-self-host-supabase',
+  guideUrl: 'https://lyngbak.com/blog/how-to-self-host-supabase',
   related: ['supabase', 'n8n', 'metabase'],
   intro: [
     'Most Supabase apps use three things: the database, auth, and the auto-generated REST API. The full self-hosted distribution ships eleven services to cover every feature - this template ships the four that carry those three workloads: supabase-postgres, GoTrue, PostgREST, and the Kong gateway in front.',
@@ -73,8 +73,8 @@ export const supabaseLite: AppBase = {
       a: 'Four services with fixed wiring are a much smaller surface than eleven with optional profiles. The core path (db, auth, rest, kong) is boot-tested end to end and changes rarely upstream.',
     },
     {
-      q: 'Is $13/month really cheaper than Supabase Cloud free tier?',
-      a: 'The cloud free tier is $0 - but it pauses projects after a week of inactivity and caps at two projects. This is for the step after: always-on, no meters, your infrastructure, still an order of magnitude less than running the full stack.',
+      q: 'Is a 2 GiB plan really cheaper than Supabase Cloud free tier?',
+      a: 'The cloud free tier costs nothing - but it pauses projects after a week of inactivity and caps at two projects. This is for the step after: always-on, no Supabase meters, your infrastructure, still a fraction of the footprint of the full stack.',
     },
   ],
 };

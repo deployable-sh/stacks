@@ -1,6 +1,6 @@
 # Fizzy
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=fizzy&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=fizzy&type=stack)
 
 [Fizzy](https://www.fizzy.do) - 37signals' free, open-source kanban:
 fast, focused boards for bugs, issues, ideas, and small projects. "Kanban
@@ -12,8 +12,8 @@ backed by SQLite, in a single container.
 
 ## How it runs on port 5000
 
-Setting **`HTTP_PORT=5000`** makes Thruster serve on Miget's public port,
-and **`DISABLE_SSL=true`** stops Rails forcing HTTPS redirects (Miget
+Setting **`HTTP_PORT=5000`** makes Thruster serve on Lyngbak's public port,
+and **`DISABLE_SSL=true`** stops Rails forcing HTTPS redirects (Lyngbak
 terminates TLS in front), so no proxy wrapper is needed.
 
 ## Local
@@ -23,7 +23,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000      # first visit sets up the admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `fizzy`. Required
 variables: **`SECRET_KEY_BASE`** (`openssl rand -hex 64`) and
@@ -37,8 +37,8 @@ at 1.
 > versions). Pin to a `ghcr.io/basecamp/fizzy@sha256:...` digest for
 > reproducible redeploys.
 
-Trello Standard is $6/user/month and Premium $12.50, Asana Starter is
-$13.49/user - all per seat. Fizzy is free software on one small Miget
-plan for the whole team. Released under 37signals' source-available
+Trello Standard and Premium and Asana Starter all price per user per
+month. Fizzy is free software in one small Lyngbak deployment for the
+whole team. Released under 37signals' source-available
 O'Saasy License (self-hosting for your own use is free; you just cannot
 resell Fizzy itself as a service).

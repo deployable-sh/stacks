@@ -13,7 +13,7 @@ export const livekit: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host LiveKit: WebRTC server for voice AI and video',
   seoDescription:
-    'Deploy LiveKit - the Apache-2.0 WebRTC server powering voice agents and video apps - in one step for $7/month. Single muxed UDP port, websocket signal behind normal HTTPS.',
+    'Deploy LiveKit - the Apache-2.0 WebRTC server powering voice agents and video apps - in one step. Single muxed UDP port, websocket signal behind normal HTTPS.',
   keywords: [
     'self-host livekit',
     'livekit docker compose',

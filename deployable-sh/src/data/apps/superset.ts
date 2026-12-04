@@ -13,7 +13,7 @@ export const superset: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Apache Superset with Docker Compose',
   seoDescription:
-    'Deploy Apache Superset - dashboards, no-code charts, SQL Lab, scheduled reports - in one step on a managed Postgres for $49/month flat. The per-seat-free alternative to Preset and Tableau-class BI.',
+    'Deploy Apache Superset - dashboards, no-code charts, SQL Lab, scheduled reports - in one step on a managed Postgres. The per-seat-free alternative to Preset and Tableau-class BI.',
   keywords: [
     'self-host superset',
     'superset docker compose',
@@ -25,7 +25,7 @@ export const superset: AppBase = {
   intro: [
     'Superset is what BI looks like when a data team builds it for themselves: a no-code chart builder with forty-plus visualization types, dashboards with filters and drill-downs, SQL Lab for the analysts, and scheduled alerts and reports - Apache-2.0, no feature meter, no seat meter.',
     'This template ships the real production shape: gunicorn app, Celery worker and beat for async queries and scheduled reports, an idempotent init sidecar (migrations + admin bootstrap), a noeviction Valkey, and the managed Postgres for metadata. The dict-style config Superset requires is baked the officially documented way - a small superset_config.py reading everything simple from env.',
-    'Preset (the hosted Superset) starts at $100/month base plus $6 per user. This stack is $49/month with users uncounted - and your warehouses stay on the project network.',
+    'Preset (the hosted Superset) starts at $100/month base plus $6 per user. This stack leaves users uncounted - and your warehouses stay on the project network.',
   ],
   features: [
     '40+ chart types, dashboard filters, drill-down',
@@ -52,11 +52,11 @@ export const superset: AppBase = {
   faq: [
     {
       q: 'Superset or Metabase - the catalogue has both?',
-      a: 'Metabase for self-serve simplicity (marketing asks it questions); Superset for data-team power - SQL Lab, fine-grained chart control, dashboards-as-product, alerts. Both run on flat plans here; many orgs genuinely use both.',
+      a: 'Metabase for self-serve simplicity (marketing asks it questions); Superset for data-team power - SQL Lab, fine-grained chart control, dashboards-as-product, alerts. Both run here on the same terms; many orgs genuinely use both.',
     },
     {
       q: 'How does the cost compare to Preset or Tableau-class BI?',
-      a: 'Preset Professional is $20/user/month on top of a $100 Starter base; Tableau-class tools run $70+/user. A 15-person analytics audience costs $300-1,000+/month hosted - versus $49 flat here, with the same Superset.',
+      a: 'Preset Professional prices per user per month on top of a Starter base; Tableau-class tools also price per user. A 15-person analytics audience means 15 seats hosted - versus no seat count here, with the same Superset.',
     },
     {
       q: 'What can it connect to in my project?',

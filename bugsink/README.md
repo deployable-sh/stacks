@@ -1,6 +1,6 @@
 # Bugsink
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=bugsink&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=bugsink&type=stack)
 
 [Bugsink](https://www.bugsink.com), self-hosted error tracking compatible
 with the Sentry SDKs, in a single container. The lightest way to own your
@@ -11,7 +11,7 @@ error data: one app + one managed Postgres.
 | Service | Role | Public |
 |---|---|---|
 | `bugsink` | UI + API + ingestion (`:5000`); runs its own migrations on start | yes |
-| `db` | Postgres, real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres, real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ docker compose up -d
 open http://localhost:5000     # log in with ADMIN_EMAIL / ADMIN_PASSWORD
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. The managed Postgres is
 provisioned and `DATABASE_URL` auto-wired; required variables are

@@ -11,16 +11,16 @@ export const redisCluster: AppBase = {
   tagline: 'Sharded, horizontally-scaled Redis - 3 master shards + 3 replicas, keyspace partitioned automatically.',
   category: 'Caches & Key-Value',
   status: 'experimental',
-  seoTitle: 'Self-host Redis Cluster (sharded) on Miget',
+  seoTitle: 'Self-host Redis Cluster (sharded) on Lyngbak',
   seoDescription:
-    'Deploy Redis Cluster - 6 nodes (3 masters + 3 replicas) with the keyspace sharded across masters and a one-shot init that forms the cluster. For when one node`s RAM or throughput is not enough.',
+    'Deploy Redis Cluster - 6 nodes (3 masters + 3 replicas) with the keyspace sharded across masters and a one-shot init that forms the cluster. For when one node’s RAM or throughput is not enough.',
   keywords: [
     'self-host redis cluster',
     'redis cluster docker compose',
     'redis sharding',
     'redis horizontal scaling',
     'redis cluster self-hosted',
-    'redis cluster miget',
+    'redis cluster lyngbak',
   ],
   intro: [
     'Redis Cluster shards your keyspace across multiple master nodes, so capacity and throughput scale horizontally instead of being capped by a single node. This template runs six nodes - three master shards, each with one replica - and a one-shot init that forms the cluster (verified locally: cluster_state ok, all 16384 slots covered).',

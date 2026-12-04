@@ -1,6 +1,6 @@
 # Valkey Cluster (sharded)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=valkey-cluster&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=valkey-cluster&type=stack)
 
 Horizontally-scaled [Valkey](https://valkey.io) where the keyspace is
 partitioned across multiple master shards, each with a replica - the same
@@ -20,7 +20,7 @@ cp .env.example .env && docker compose up -d --build
 valkey-cli -c -a "$VALKEY_PASSWORD" -p 6379 cluster info     # cluster_state:ok
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `valkey-cluster`. All
 seven services are **internal-only**; the init forms the cluster once and

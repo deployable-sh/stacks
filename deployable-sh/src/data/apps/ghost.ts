@@ -25,7 +25,7 @@ export const ghost: AppBase = {
   intro: [
     'Ghost is what serious independent publishing runs on: a fast editor, built-in newsletters, paid memberships with Stripe, and themes that look professional out of the box. The open-source core is the same software Ghost(Pro) hosts - which means the only question is who runs it.',
     'This template answers that with one app container plus a self-hosted MySQL 8 container (Ghost requires MySQL 8 in production; SQLite is dev-only upstream). Themes and images persist on a content volume; posts and members live in the database.',
-    'The economics favor self-hosting more as you grow: Ghost(Pro) tiers by members and staff, Substack takes 10% of paid subscriptions forever. Self-hosted Ghost has no member cap and keeps every cent of revenue - the $13/month plan is the whole infrastructure bill.',
+    'The economics favor self-hosting more as you grow: Ghost(Pro) tiers by members and staff, Substack takes 10% of paid subscriptions forever. Self-hosted Ghost has no member cap and keeps every cent of revenue - the compute it runs on is the whole infrastructure bill.',
   ],
   features: [
     'The Ghost editor: clean writing, cards, embeds, SEO settings built in',
@@ -37,7 +37,7 @@ export const ghost: AppBase = {
   ],
   topology: [
     { service: 'ghost', role: 'site + admin at /ghost (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'MySQL 8 container (local and on Miget)', isPublic: 'no' },
+    { service: 'db', role: 'MySQL 8 container (local and on Lyngbak)', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'GHOST_URL', what: 'set to the app’s https domain after first deploy - every link embeds it' },
@@ -50,11 +50,11 @@ export const ghost: AppBase = {
   faq: [
     {
       q: 'How does self-hosted Ghost compare to Ghost(Pro) and Substack?',
-      a: 'Ghost(Pro) Starter is $18/month for 1,000 members and one staff user; Substack is free but takes 10% of paid-subscription revenue forever. Self-hosted Ghost on this $13/month stack has no member or staff caps and a 0% platform fee - past your first handful of paid subscribers, it wins on pure math.',
+      a: 'Ghost(Pro) prices by members and staff (Starter covers 1,000 members and one staff user); Substack is free but takes 10% of paid-subscription revenue forever. Self-hosted Ghost on this stack has no member or staff caps and a 0% platform fee - past your first handful of paid subscribers, it wins on pure math.',
     },
     {
       q: 'Is it the same Ghost as the hosted product?',
-      a: 'Yes - Ghost(Pro) runs the same open-source core. Self-hosting even removes a tier gate: custom themes work without the $29/month Publisher plan.',
+      a: 'Yes - Ghost(Pro) runs the same open-source core. Self-hosting even removes a tier gate: custom themes work without the Publisher plan.',
     },
     {
       q: 'What about sending the newsletters?',

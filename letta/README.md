@@ -1,6 +1,6 @@
 # Letta
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=letta&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=letta&type=stack)
 
 [Letta](https://www.letta.com) (the MemGPT lineage) - an agent server
 with memory as the core primitive: agents live server-side with
@@ -27,7 +27,7 @@ cp .env.example .env && docker compose up -d --build
 curl localhost:5000/v1/health
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `letta`. Required
 variables: **`LETTA_SERVER_PASSWORD`** and at least one provider key

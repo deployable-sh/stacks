@@ -1,6 +1,6 @@
 # Percona XtraDB Cluster (PXC)
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=percona-xtradb-cluster&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=percona-xtradb-cluster&type=stack)
 
 [Percona XtraDB Cluster](https://www.percona.com/software/mysql-database/percona-xtradb-cluster)
 - synchronous, multi-primary MySQL high availability built on Galera. All
@@ -23,7 +23,7 @@ mysql -h127.0.0.1 -uroot -p"$MYSQL_ROOT_PASSWORD" \
   -e "SHOW STATUS LIKE 'wsrep_cluster_size'"     # -> 3
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `percona-xtradb-cluster`.
 All three nodes are **internal-only**. Apps connect to any node at

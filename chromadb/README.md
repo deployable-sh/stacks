@@ -1,6 +1,6 @@
 # ChromaDB
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=chromadb&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=chromadb&type=stack)
 
 [Chroma](https://www.trychroma.com) vector database, single container +
 volume, **internal-only** (Chroma has no built-in auth; the project network
@@ -13,7 +13,7 @@ docker compose up -d
 curl localhost:8000/api/v2/heartbeat
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, no variables, no public
 domain (by design). Apps in the same project connect with:

@@ -1,6 +1,6 @@
 # Campfire
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=campfire&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=campfire&type=stack)
 
 [Campfire](https://once.com/campfire) - 37signals' free, open-source
 group chat: rooms, direct messages, file sharing, full-text search,
@@ -11,8 +11,8 @@ one - fronted by Thruster and backed by SQLite.
 
 ## How it runs on port 5000
 
-Setting **`HTTP_PORT=5000`** makes Thruster serve on Miget's public port,
-and **`DISABLE_SSL=true`** stops Rails forcing HTTPS redirects (Miget
+Setting **`HTTP_PORT=5000`** makes Thruster serve on Lyngbak's public port,
+and **`DISABLE_SSL=true`** stops Rails forcing HTTPS redirects (Lyngbak
 terminates TLS in front), so no proxy wrapper is needed.
 
 ## Local
@@ -22,7 +22,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000      # first visit sets up the admin + account name
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `campfire`. Required
 variable: **`SECRET_KEY_BASE`** (`openssl rand -hex 64`). On first visit
@@ -36,7 +36,7 @@ files live on the `storage` volume, so size it to your history and keep
 > versions). Pin to a `ghcr.io/basecamp/once-campfire@sha256:...` digest
 > for reproducible redeploys.
 
-Slack bills $8.75/user/month (Pro) and meters message history; Microsoft
-Teams rides a Microsoft 365 subscription. Campfire is free software on
-one small Miget plan for the whole team, with full history and files on
+Slack bills per user per month (Pro) and meters message history; Microsoft
+Teams rides a Microsoft 365 subscription. Campfire is free software in
+one small Lyngbak deployment for the whole team, with full history and files on
 your own infrastructure. MIT-licensed.

@@ -1,6 +1,6 @@
 # Chatwoot
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=chatwoot&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=chatwoot&type=stack)
 
 [Chatwoot](https://www.chatwoot.com) - open-source customer support:
 shared team inbox, website live-chat widget, email and social channels,
@@ -24,7 +24,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000      # sign up - first account is yours
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `chatwoot`. Required
 variables: **`SECRET_KEY_BASE`** (alphanumeric) and **`REDIS_AUTH`**.

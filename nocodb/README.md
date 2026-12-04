@@ -1,6 +1,6 @@
 # NocoDB
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=nocodb&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=nocodb&type=stack)
 
 [NocoDB](https://nocodb.com) - the open-source Airtable alternative: a
 smart-spreadsheet UI over a real database, with grid/gallery/kanban/form
@@ -12,7 +12,7 @@ Postgres + a small volume for file attachments.
 | Service | Role | Public |
 |---|---|---|
 | `nocodb` | UI + API (`:5000`) | yes |
-| `db` | Postgres (NocoDB metadata + data) - **managed Postgres on Miget** | no |
+| `db` | Postgres (NocoDB metadata + data) - **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000     # create the first admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `nocodb`. The managed
 Postgres is provisioned and `NC_DB` auto-wired; required variable:

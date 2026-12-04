@@ -13,7 +13,7 @@ export const buzz: AppBase = {
   status: 'experimental',
   seoTitle: 'Self-host Buzz: Block’s agent-native team workspace',
   seoDescription:
-    'Deploy Buzz - the open-source workspace where AI agents are members, not bots: channels, threads, git hosting, and workflows in one signed event log. Apache-2.0, from Block, from $25/month.',
+    'Deploy Buzz - the open-source workspace where AI agents are members, not bots: channels, threads, git hosting, and workflows in one signed event log. Apache-2.0, from Block.',
   keywords: [
     'self-host buzz',
     'block buzz docker',
@@ -38,8 +38,8 @@ export const buzz: AppBase = {
   ],
   topology: [
     { service: 'relay', role: 'Nostr relay + REST + git + invite page (:5000)', isPublic: 'yes (NIP-42 auth)' },
-    { service: 'db', role: 'Postgres event log - managed on Miget', isPublic: 'no' },
-    { service: 'cache', role: 'Valkey pubsub + rate limits - managed on Miget', isPublic: 'no' },
+    { service: 'db', role: 'Postgres event log - managed on Lyngbak', isPublic: 'no' },
+    { service: 'cache', role: 'Valkey pubsub + rate limits - managed on Lyngbak', isPublic: 'no' },
     { service: 'blob', role: 'MinIO - media and git pack objects', isPublic: 'no' },
   ],
   requiredVars: [

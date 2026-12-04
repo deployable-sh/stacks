@@ -1,6 +1,6 @@
 # Pocketbase
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=pocketbase&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=pocketbase&type=stack)
 
 [Pocketbase](https://pocketbase.io), an entire backend (SQLite, auth,
 realtime subscriptions, file storage, admin UI) in one container. The
@@ -13,7 +13,7 @@ docker compose up -d
 open http://localhost:5000/_/    # create the first superuser
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, no variables. The admin UI
 is at `https://<app-domain>/_/`; create the first superuser on first visit

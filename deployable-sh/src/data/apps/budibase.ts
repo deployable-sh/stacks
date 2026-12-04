@@ -25,7 +25,7 @@ export const budibase: AppBase = {
   intro: [
     'Budibase leans into the forms-and-workflows end of internal tooling: CRUD apps over a built-in database, public forms, approval chains, and automations - the kind of thing ops and back-office teams ask for weekly. Less code-centric than Appsmith or ToolJet, faster to something shippable.',
     'This template runs the all-in-one image (embedded CouchDB, Redis, MinIO, app server and worker) behind a thin websocket-aware nginx proxy. It is the lowest-friction deploy in the category: no required variables at all - secrets auto-generate on first boot and persist in a .env on the /data volume.',
-    'Self-hosted, the open-source core has unlimited creators and users; Budibase’s paid tiers gate SSO and branding, not seats. Compare that with the cloud math, where a 5-creator team lands at ~$349/month.',
+    'Self-hosted, the open-source core has unlimited creators and users; Budibase’s paid tiers gate SSO and branding, not seats. Compare that with the cloud math, where a base fee plus per-creator and per-end-user charges add up fast for a 5-creator team.',
   ],
   features: [
     'Built-in database plus connectors: Postgres, MySQL, Mongo, REST, S3, …',
@@ -44,7 +44,7 @@ export const budibase: AppBase = {
   diskGB: 10,
   services: 2,
   sizingNote:
-    'The all-in-one bundle (CouchDB + Redis + MinIO + app + worker) wants real RAM; 4 GiB is the working floor and upstream suggests 6 GB for heavier use - bump the plan if builders feel sluggish.',
+    'The all-in-one bundle (CouchDB + Redis + MinIO + app + worker) wants real RAM; 4 GiB is the working floor and upstream suggests 6 GB for heavier use - add RAM if builders feel sluggish.',
   faq: [
     {
       q: 'Budibase, Appsmith, or ToolJet - which one?',
@@ -56,7 +56,7 @@ export const budibase: AppBase = {
     },
     {
       q: 'How does self-hosting compare to Budibase Cloud pricing?',
-      a: 'Budibase Cloud Premium works out to ~$349/month for 5 creators + 20 end users ($49 base + $50 per extra creator + $5 per end user). This stack is $49/month flat with unlimited seats - the paid tiers gate SSO and branding, not capacity.',
+      a: 'Budibase Cloud Premium charges a base fee plus a fee per extra creator and per end user, so 5 creators and 20 end users add up fast. Self-hosted has unlimited seats - you pay for the compute the stack reserves, and the paid tiers gate SSO and branding, not capacity.',
     },
     {
       q: 'What is in the /data volume?',

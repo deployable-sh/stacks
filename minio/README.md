@@ -1,11 +1,11 @@
 # MinIO
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=minio&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=minio&type=stack)
 
 [MinIO](https://min.io), S3-compatible object storage, single node +
 20 GB volume, with the web console as the public entrypoint.
 
-> Considering object storage on Miget? The platform's native **Buckets**
+> Considering object storage on Lyngbak? The platform's native **Buckets**
 > are the managed option, this template is for when you specifically want
 > to run MinIO (S3 event hooks, ILM rules, self-managed everything).
 
@@ -16,7 +16,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo. Required variables:
 **`MINIO_ROOT_USER`** / **`MINIO_ROOT_PASSWORD`** (console login + root S3

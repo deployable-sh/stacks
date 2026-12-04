@@ -22,7 +22,7 @@ export const litellm: AppBase = {
     'litellm virtual keys',
     'llm api gateway',
   ],
-  guideUrl: 'https://miget.com/blog/how-to-self-host-litellm',
+  guideUrl: 'https://lyngbak.com/blog/how-to-self-host-litellm',
   related: ['open-webui', 'langfuse', 'ollama'],
   intro: [
     'Every team using LLMs converges on the same needs: one endpoint instead of five SDKs, per-team API keys instead of the shared provider key in a Slack DM, budgets before the invoice surprise, and a log of who spent what on which model. LiteLLM is the open-source gateway that does exactly this - an OpenAI-compatible proxy in front of 100+ providers.',
@@ -39,7 +39,7 @@ export const litellm: AppBase = {
   ],
   topology: [
     { service: 'litellm', role: 'proxy + admin UI (:5000, key-authenticated)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'LITELLM_MASTER_KEY', what: 'admin key - must start with sk-' },

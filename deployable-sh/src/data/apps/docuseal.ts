@@ -13,7 +13,7 @@ export const docuseal: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host DocuSeal: open-source DocuSign alternative',
   seoDescription:
-    'Deploy DocuSeal - WYSIWYG document fields, signing workflows, verified PDF eSignatures, API and webhooks - in one step on a managed Postgres for $25/month. No per-envelope pricing.',
+    'Deploy DocuSeal - WYSIWYG document fields, signing workflows, verified PDF eSignatures, API and webhooks - in one step on a managed Postgres. No per-envelope pricing.',
   keywords: [
     'self-host docuseal',
     'docuseal docker compose',
@@ -23,7 +23,7 @@ export const docuseal: AppBase = {
     'docuseal setup',
   ],
   intro: [
-    'E-signature SaaS invented the strangest meter in software: the envelope. DocuSign Standard charges $30 per user per month and still caps you at 100 envelopes a year - sending an NDA twice a week exhausts it. DocuSeal is the open-source answer, and its signing core is genuinely complete in the free edition.',
+    'E-signature SaaS invented the strangest meter in software: the envelope. DocuSign Standard charges per user per month and still caps you at 100 envelopes a year - sending an NDA twice a week exhausts it. DocuSeal is the open-source answer, and its signing core is genuinely complete in the free edition.',
     'You get a WYSIWYG field builder (12 field types), multi-submitter flows, automatic PDF eSignatures with verification, an API, and webhooks - one Rails container on a managed Postgres, with attachments on a volume or S3.',
     'Emails drive signature requests, so any SMTP relay plugs in - including the catalogue’s mailpit for testing the flow end-to-end before pointing at a real relay.',
   ],
@@ -38,7 +38,7 @@ export const docuseal: AppBase = {
   topology: [
     { service: 'docuseal', role: 'app (:3000, fixed port)', isPublic: 'no' },
     { service: 'web', role: 'nginx :5000 -> docuseal:3000', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'SECRET_KEY_BASE', what: 'openssl rand -hex 64 - pin it across redeploys' },
@@ -53,7 +53,7 @@ export const docuseal: AppBase = {
   faq: [
     {
       q: 'What does the math look like vs DocuSign?',
-      a: 'DocuSign Standard: $30/user/month, 100 envelopes per user per year, overage billed per envelope. DocuSeal here: $25/month total, unlimited users and documents. A 5-person team sending contracts weekly saves over $1,500 a year and stops counting envelopes entirely.',
+      a: 'DocuSign Standard: priced per user per month, 100 envelopes per user per year, overage billed per envelope. DocuSeal here: unlimited users and documents, and you pay for the compute it reserves. A 5-person team sending contracts weekly stops counting envelopes entirely.',
     },
     {
       q: 'Are self-hosted signatures legally valid?',
@@ -61,7 +61,7 @@ export const docuseal: AppBase = {
     },
     {
       q: 'What is in the Pro tier I am not getting?',
-      a: 'White-labeling, SSO/SAML, automated reminders, bulk CSV sends, conditional fields, and the embeddable signing components - $20/user/month upstream. The core loop (build template, send, sign, verify, webhook) is fully in the free edition.',
+      a: 'White-labeling, SSO/SAML, automated reminders, bulk CSV sends, conditional fields, and the embeddable signing components - priced per user upstream. The core loop (build template, send, sign, verify, webhook) is fully in the free edition.',
     },
     {
       q: 'DocuSeal or Documenso?',

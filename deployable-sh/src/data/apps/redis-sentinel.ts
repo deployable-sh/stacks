@@ -11,20 +11,20 @@ export const redisSentinel: AppBase = {
   tagline: 'Highly-available Redis with automatic failover - one master, two replicas, three sentinels.',
   category: 'Caches & Key-Value',
   status: 'stable',
-  seoTitle: 'Self-host Redis Sentinel (HA failover) on Miget',
+  seoTitle: 'Self-host Redis Sentinel (HA failover) on Lyngbak',
   seoDescription:
-    'Deploy a Redis Sentinel HA topology - one master, two replicas, three sentinels - with automatic failover. Sentinel-aware clients are routed to the current master. Internal-only, one flat plan.',
+    'Deploy a Redis Sentinel HA topology - one master, two replicas, three sentinels - with automatic failover. Sentinel-aware clients are routed to the current master. Internal-only.',
   keywords: [
     'self-host redis sentinel',
     'redis high availability',
     'redis automatic failover',
     'redis sentinel docker compose',
     'redis ha self-hosted',
-    'redis sentinel miget',
+    'redis sentinel lyngbak',
   ],
   intro: [
     'Redis Sentinel adds high availability to Redis: if the master goes down, the sentinels detect it, elect a new master from the replicas, and reconfigure the topology automatically. This template runs one master, two replicas, and three sentinels (quorum 2) - the standard HA layout.',
-    'One image plays all three roles, selected by an environment variable; the entrypoint builds each node`s command and the sentinel config from env. Sentinels are configured to resolve hostnames (service DNS) rather than raw IPs, which is what makes failover report a usable address on a multi-pod network. Verified locally: the master sees both replicas and all three sentinels agree.',
+    'One image plays all three roles, selected by an environment variable; the entrypoint builds each node’s command and the sentinel config from env. Sentinels are configured to resolve hostnames (service DNS) rather than raw IPs, which is what makes failover report a usable address on a multi-pod network. Verified locally: the master sees both replicas and all three sentinels agree.',
     'Clients connect through Sentinel, not the master directly - a Sentinel-aware client (ioredis, redis-py, Lettuce, go-redis) asks a sentinel for the current master and is rerouted automatically on failover.',
   ],
   features: [
@@ -57,7 +57,7 @@ export const redisSentinel: AppBase = {
       a: 'Through Sentinel, not the master directly. Point a Sentinel-aware client at redis-sentinel-1:26379, redis-sentinel-2:26379, redis-sentinel-3:26379 with master name "mymaster"; the client discovers the current master and follows failovers.',
     },
     {
-      q: 'Does failover actually work on a PaaS?',
+      q: 'Does failover actually work on a shared platform?',
       a: 'Yes - the sentinels resolve service hostnames instead of pod IPs, so after a promotion they report a DNS name clients can reach. This template was smoke-tested locally: master with two connected replicas and three mutually-aware sentinels.',
     },
   ],

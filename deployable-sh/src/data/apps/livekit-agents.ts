@@ -13,7 +13,7 @@ export const livekitAgents: AppBase = {
   status: 'experimental',
   seoTitle: 'Deploy a LiveKit voice agent (ElevenLabs + Deepgram) worker',
   seoDescription:
-    'Deploy a LiveKit Agents voice worker - ElevenLabs TTS, Deepgram STT, OpenAI-compatible LLM - in one step for $13/month. Outbound-only, CPU-only; pairs with the self-hosted LiveKit server.',
+    'Deploy a LiveKit Agents voice worker - ElevenLabs TTS, Deepgram STT, OpenAI-compatible LLM - in one step. Outbound-only, CPU-only; pairs with the self-hosted LiveKit server.',
   keywords: [
     'livekit agents deploy',
     'voice ai agent self-hosted',
@@ -24,7 +24,7 @@ export const livekitAgents: AppBase = {
   ],
   intro: [
     'Voice agents stopped being demos: support lines, intake calls, tutoring, companions. The LiveKit Agents framework is what most of them run on - a Python worker that joins rooms, listens via Deepgram, thinks via any OpenAI-compatible LLM, and speaks via ElevenLabs.',
-    'The deployment shape could not be friendlier to a PaaS: the worker connects OUTBOUND to your LiveKit server and receives jobs - no ingress, no public port. CPU is plenty; only voice-activity detection runs locally, everything heavy is an API call.',
+    'The deployment shape could not be friendlier to this platform: the worker connects OUTBOUND to your LiveKit server and receives jobs - no ingress, no public port. CPU is plenty; only voice-activity detection runs locally, everything heavy is an API call.',
     'This template builds LiveKit’s official Python starter as a working baseline and is marked experimental for an honest reason: a real product forks the starter to define its own agent - the template’s build context is the line you change.',
   ],
   features: [

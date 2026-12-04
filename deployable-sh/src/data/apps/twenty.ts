@@ -14,7 +14,7 @@ export const twenty: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host Twenty: open-source CRM with Docker Compose',
   seoDescription:
-    'Deploy Twenty CRM - modern data model, pipelines, workflows, and email sync on a managed Postgres - in one step for $25/month flat. The self-hosted alternative to per-seat CRM pricing.',
+    'Deploy Twenty CRM - modern data model, pipelines, workflows, and email sync on a managed Postgres - in one step. The self-hosted alternative to per-seat CRM pricing.',
   keywords: [
     'self-host twenty crm',
     'twenty crm docker compose',
@@ -40,7 +40,7 @@ export const twenty: AppBase = {
     { service: 'server', role: 'app + API (:5000), migrations on start', isPublic: 'yes' },
     { service: 'worker', role: 'BullMQ: email sync, imports, workflows', isPublic: 'no' },
     { service: 'broker', role: 'Valkey, noeviction (queue)', isPublic: 'no' },
-    { service: 'db', role: 'Postgres 16 - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres 16 - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'ENCRYPTION_KEY', what: 'openssl rand -base64 32' },
@@ -55,7 +55,7 @@ export const twenty: AppBase = {
   faq: [
     {
       q: 'How does the cost compare to Attio or Pipedrive?',
-      a: 'A 10-person team pays $290-360/month on Attio or $140-240 on Pipedrive, forever, growing with headcount. Twenty here is $25/month flat with unlimited seats - the crossover is at the second user.',
+      a: 'Attio and Pipedrive both price per user per month, so a 10-person team pays for ten seats, forever, growing with headcount. Twenty here has unlimited seats and no per-seat fee.',
     },
     {
       q: 'Is self-hosted Twenty actually production-ready?',

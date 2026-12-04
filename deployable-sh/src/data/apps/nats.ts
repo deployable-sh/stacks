@@ -12,7 +12,7 @@ export const nats: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host a NATS cluster with Docker Compose',
   seoDescription:
-    'Deploy a 3-node NATS cluster with JetStream persistence - flag-driven clustering on the stock image - in one step for $13/month. The lightest messaging system there is.',
+    'Deploy a 3-node NATS cluster with JetStream persistence - flag-driven clustering on the stock image - in one step. The lightest messaging system there is.',
   keywords: [
     'self-host nats',
     'nats cluster docker compose',

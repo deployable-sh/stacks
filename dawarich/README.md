@@ -1,6 +1,6 @@
 # Dawarich
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=dawarich&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=dawarich&type=stack)
 
 [Dawarich](https://dawarich.app) - self-hosted location history: a
 privacy-first replacement for Google Maps Timeline. Import your location
@@ -18,7 +18,7 @@ with none of it sent to Google.
 - **sidekiq** - background worker (imports, reverse geocoding, stats).
 - **db** - PostgreSQL with **PostGIS**. Managed Postgres may not provide
   PostGIS, so this runs as a private sidecar on the expected image.
-- **redis** - Valkey (job queue, cache). Managed on Miget.
+- **redis** - Valkey (job queue, cache). Managed on Lyngbak.
 
 The same image runs `web` and `sidekiq`, selected by `DAWARICH_ROLE` via a
 thin wrapper; they share the storage volumes.
@@ -30,7 +30,7 @@ cp .env.example .env && docker compose up -d --build
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `dawarich`. The managed
 Valkey is auto-wired; the PostGIS database and the worker run as

@@ -1,6 +1,6 @@
 # code-server
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=code-server&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=code-server&type=stack)
 
 [code-server](https://github.com/coder/code-server) - VS Code in the
 browser: a persistent cloud development environment with your extensions,
@@ -13,7 +13,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `code-server`. One
 required variable: **`PASSWORD`** (browser login). Open the app's domain,

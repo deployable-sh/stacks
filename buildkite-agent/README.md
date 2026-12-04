@@ -1,13 +1,13 @@
 # Buildkite Agent
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=buildkite-agent&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=buildkite-agent&type=stack)
 
 A [Buildkite](https://buildkite.com/docs/agent/v3/docker) agent: Buildkite
 hosts the UI and orchestration, your agents run the jobs - the hybrid-CI
 model where compute was always meant to be yours. This is the cleanest
 runner in the catalogue: official image, one token, done.
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `buildkite-agent`.
 One required variable: **`BUILDKITE_AGENT_TOKEN`** (Buildkite > Agents >

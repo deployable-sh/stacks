@@ -10,7 +10,7 @@ export const valkey: AppBase = {
   tagline: 'The BSD-licensed, Redis-compatible in-memory store - cache, queues, streams - as a single node.',
   category: 'Caches & Key-Value',
   status: 'stable',
-  seoTitle: 'Self-host Valkey (standalone) on Miget',
+  seoTitle: 'Self-host Valkey (standalone) on Lyngbak',
   seoDescription:
     'Run a standalone, password-protected Valkey - the BSD-licensed Redis fork - as an internal service. Drop-in for Redis clients: caching, queues, pub/sub, and data structures on your own infrastructure.',
   keywords: [
@@ -19,12 +19,12 @@ export const valkey: AppBase = {
     'valkey standalone',
     'redis fork bsd',
     'valkey cache self-hosted',
-    'valkey miget',
+    'valkey lyngbak',
   ],
   intro: [
     'Valkey is the BSD-licensed, Redis-compatible in-memory data store, forked and stewarded by the Linux Foundation after Redis changed its license. It is a drop-in for Redis clients and protocols: caching, queues, pub/sub, streams, and data structures all work unchanged.',
-    'This template is a single node, password-protected, with append-only persistence on a volume, running internal-only on Miget (apps connect at valkey:6379). A thin wrapper reads the password from the environment at start.',
-    'Miget offers managed Valkey as an addon for hands-off use. Run this template when you want to operate Valkey yourself, pin a version, or move up to the sentinel (failover) and cluster (sharding) topologies.',
+    'This template is a single node, password-protected, with append-only persistence on a volume, running internal-only on Lyngbak (apps connect at valkey:6379). A thin wrapper reads the password from the environment at start.',
+    'Lyngbak offers managed Valkey as an addon for hands-off use. Run this template when you want to operate Valkey yourself, pin a version, or move up to the sentinel (failover) and cluster (sharding) topologies.',
   ],
   features: [
     'Fully Redis-protocol compatible - clients work unchanged',
@@ -50,7 +50,7 @@ export const valkey: AppBase = {
       a: 'Valkey is the community fork created after Redis moved to a more restrictive license. It stays under the permissive BSD-3-Clause license and remains protocol-compatible, so existing Redis clients, libraries, and tooling work without changes.',
     },
     {
-      q: 'Why run this if Miget has managed Valkey?',
+      q: 'Why run this if Lyngbak has managed Valkey?',
       a: 'The managed addon is simpler for wiring a cache to an app. This template is for running Valkey yourself with full control, or for the Sentinel and Cluster topologies, which the managed addon does not provide.',
     },
     {

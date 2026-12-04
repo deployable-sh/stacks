@@ -1,6 +1,6 @@
 # Factorio Server
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=factorio&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=factorio&type=stack)
 
 Headless [Factorio](https://factorio.com) via
 [factoriotools/factorio](https://github.com/factoriotools/factorio-docker) -
@@ -15,7 +15,7 @@ docker compose up -d
 # connect to localhost:34197
 ```
 
-## On Miget
+## On Lyngbak
 
 1. Create a Compose Stack pointing at this repo, path `factorio` - no
    required variables.

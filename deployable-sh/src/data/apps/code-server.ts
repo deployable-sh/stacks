@@ -13,7 +13,7 @@ export const codeServer: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host code-server: VS Code in the browser',
   seoDescription:
-    'Deploy code-server - VS Code in the browser with a persistent workspace - in one step for $13/month flat. The self-hosted alternative to GitHub Codespaces hourly billing.',
+    'Deploy code-server - VS Code in the browser with a persistent workspace - in one step. The self-hosted alternative to GitHub Codespaces hourly billing.',
   keywords: [
     'self-host code-server',
     'code-server docker compose',
@@ -25,7 +25,7 @@ export const codeServer: AppBase = {
   intro: [
     'code-server is the original "VS Code in a browser tab": the full editor - extensions, terminal, debugger - served from a container you own. Open it from a desktop, a tablet, or a borrowed machine, and your environment is exactly where you left it.',
     'This template is one container with a 10 GB home volume: settings, extensions, and cloned repos all persist across redeploys. Password auth in front, your toolchains inside - apt and language runtimes install like on any dev box.',
-    'It completes the catalogue’s remote-dev story: agent-box gives you Claude Code and opencode in a terminal; code-server gives you the IDE. Same flat-price logic against Codespaces-style hourly metering - a box that is always on costs $13/month, not cents-per-minute anxiety.',
+    'It completes the catalogue’s remote-dev story: agent-box gives you Claude Code and opencode in a terminal; code-server gives you the IDE. Same logic against Codespaces-style hourly metering - on a flat resource, a box that is always on is a fixed monthly cost, not cents-per-minute anxiety.',
   ],
   features: [
     'Full VS Code: extensions (Open VSX), terminal, debugging, settings sync via the volume',
@@ -43,11 +43,11 @@ export const codeServer: AppBase = {
   diskGB: 10,
   services: 1,
   sizingNote:
-    '2 GiB covers the editor plus typical language servers. Heavy compiles, containers-in-dev, or big monorepos want the next plan up - the IDE is only as fast as the box.',
+    '2 GiB covers the editor plus typical language servers. Heavy compiles, containers-in-dev, or big monorepos want more RAM - the IDE is only as fast as the box.',
   faq: [
     {
       q: 'How does this compare to GitHub Codespaces?',
-      a: 'Codespaces bills by the core-hour plus storage, which is great for spiky use and stressful for always-on. This box is $13/month flat, always warm, with state that never gets reclaimed. The trade: you maintain the toolchain inside it - which for a personal dev box is usually a feature.',
+      a: 'Codespaces bills by the core-hour plus storage, which is great for spiky use and stressful for always-on. This box is always warm, with state that never gets reclaimed, on a flat resource or by the second on Usage Billing. The trade: you maintain the toolchain inside it - which for a personal dev box is usually a feature.',
     },
     {
       q: 'Can I use my VS Code extensions?',
@@ -59,7 +59,7 @@ export const codeServer: AppBase = {
     },
     {
       q: 'code-server or agent-box?',
-      a: 'code-server when you want to write code in an IDE from anywhere; agent-box when you want agents (Claude Code, opencode) doing the writing in a persistent tmux session. Many people run both against the same repos - they are $5-13/month each, not a platform decision.',
+      a: 'code-server when you want to write code in an IDE from anywhere; agent-box when you want agents (Claude Code, opencode) doing the writing in a persistent tmux session. Many people run both against the same repos - they are small deployments each, not a platform decision.',
     },
   ],
 };

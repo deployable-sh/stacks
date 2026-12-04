@@ -1,6 +1,6 @@
 # ToolJet
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=tooljet&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=tooljet&type=stack)
 
 [ToolJet](https://www.tooljet.ai) CE - open-source low-code platform for
 internal tools: visual app builder, 50+ datasource connectors, JS/Python
@@ -11,7 +11,7 @@ where you need logic. One app container + a managed Postgres.
 | Service | Role | Public |
 |---|---|---|
 | `tooljet` | server + builder UI (`:5000`); bundles PostgREST for the ToolJet Database | yes |
-| `db` | Postgres - real container locally, **managed Postgres on Miget** | no |
+| `db` | Postgres - real container locally, **managed Postgres on Lyngbak** | no |
 
 ## Local
 
@@ -21,7 +21,7 @@ docker compose up -d
 open http://localhost:5000 # create the first admin account
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `tooljet`. The managed
 Postgres is provisioned and auto-wired; required variables:

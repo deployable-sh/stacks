@@ -60,7 +60,7 @@ export const openclaw: AppBase = {
     },
     {
       q: 'What does running OpenClaw cost?',
-      a: 'Infrastructure is $13/month (2 GiB hobby plan). Model usage on your Anthropic key dominates real cost and scales with how busy you keep the agent - a spending limit on the key keeps surprises out.',
+      a: 'Infrastructure is the 2 GiB the stack reserves, on a flat resource or by the second on Usage Billing. Model usage on your Anthropic key dominates real cost and scales with how busy you keep the agent - a spending limit on the key keeps surprises out.',
     },
     {
       q: 'Does the agent’s memory survive redeploys?',

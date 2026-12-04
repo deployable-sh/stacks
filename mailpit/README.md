@@ -1,6 +1,6 @@
 # Mailpit
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mailpit&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=mailpit&type=stack)
 
 [Mailpit](https://mailpit.axllent.org) - the modern dev mail catcher
 (MailHog's actively-maintained successor, MIT): an SMTP sink plus a fast
@@ -14,7 +14,7 @@ cp .env.example .env && docker compose up -d
 open http://localhost:5000
 ```
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `mailpit`. One
 required variable: **`MP_UI_AUTH`** (`user:password` for the web UI).

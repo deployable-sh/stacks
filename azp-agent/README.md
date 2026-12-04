@@ -1,6 +1,6 @@
 # Azure Pipelines Agent
 
-[![Deploy to Miget](https://miget.com/deploy-to-miget.svg)](https://miget.com/deploy?repo=https://github.com/deployable-sh/stacks&path=azp-agent&type=stack)
+[![Deploy to Lyngbak](https://lyngbak.com/deploy-to-lyngbak.svg)](https://lyngbak.com/deploy?repo=https://github.com/deployable-sh/stacks&path=azp-agent&type=stack)
 
 A self-hosted [Azure Pipelines agent](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/docker)
 (Azure DevOps), built from Microsoft's official Dockerfile recipe - the
@@ -8,7 +8,7 @@ agent ships no container image, this is the documented path. The agent
 downloads itself from your org on first boot, registers into a pool, and
 runs jobs in-container.
 
-## On Miget
+## On Lyngbak
 
 Create a Compose Stack pointing at this repo, path `azp-agent`. Required
 variables: **`AZP_URL`** (https://dev.azure.com/your-org) and
@@ -25,6 +25,7 @@ Notes:
 - The agent deregisters cleanly on shutdown (trap in start.sh) and
   re-registers on the next boot with `--replace`.
 
-The economics: Microsoft-hosted parallel jobs cost $40/month each;
-self-hosted parallel jobs are $15/month (first one free) with unlimited
-minutes - and this agent's compute is already inside your flat plan.
+The economics: Azure DevOps charges a monthly fee per Microsoft-hosted
+parallel job and a lower license fee per self-hosted one (first one free)
+with unlimited minutes - and this agent's compute can share a flat
+resource with the rest of your stack.

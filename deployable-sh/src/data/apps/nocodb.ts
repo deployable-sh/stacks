@@ -13,7 +13,7 @@ export const nocodb: AppBase = {
   status: 'stable',
   seoTitle: 'Self-host NocoDB: open-source Airtable alternative',
   seoDescription:
-    'Deploy NocoDB - smart-spreadsheet UI, forms, kanban and APIs over a managed Postgres - in one step for $25/month flat. Compare against Airtable’s $20/seat and 50k-record caps.',
+    'Deploy NocoDB - smart-spreadsheet UI, forms, kanban and APIs over a managed Postgres - in one step. Compare against Airtable’s $20/seat and 50k-record caps.',
   keywords: [
     'self-host nocodb',
     'nocodb docker compose',
@@ -37,7 +37,7 @@ export const nocodb: AppBase = {
   ],
   topology: [
     { service: 'nocodb', role: 'UI + API (:5000)', isPublic: 'yes' },
-    { service: 'db', role: 'Postgres - managed service on Miget, container locally', isPublic: 'no' },
+    { service: 'db', role: 'Postgres - managed service on Lyngbak, container locally', isPublic: 'no' },
   ],
   requiredVars: [
     { name: 'NC_AUTH_JWT_SECRET', what: 'token signing secret (openssl rand -hex 32) - set it so logins survive recreation' },
@@ -51,7 +51,7 @@ export const nocodb: AppBase = {
   faq: [
     {
       q: 'How does NocoDB pricing compare to Airtable?',
-      a: 'Airtable Team is $20/seat/month - $200/month for a 10-person team - with 50k records per base. This stack is $25/month flat, unlimited seats and records. The crossover is at two users.',
+      a: 'Airtable Team prices per seat per month, with 50k records per base, so the bill grows with the team. This stack has no seat or record count - unlimited seats and records.',
     },
     {
       q: 'Can NocoDB sit on top of a database I already have?',
