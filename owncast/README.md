@@ -28,7 +28,7 @@ open http://localhost:5000          # player; admin at /admin (admin / abc123)
 Create a Compose Stack pointing at this repo, path `owncast`. No
 variables. Port 5000 (player + admin) is public automatically; expose
 the RTMP ingest **port 1935 as a public custom TCP port** so OBS can
-reach `rtmp://your-app.migetapp.com:1935/live`. On first login at
+reach `rtmp://<public address of the port>/live`. On first login at
 `/admin` change the default password and stream key. Everything - config,
 chat history, recorded HLS - lives on the 20 GB data volume; keep
 `replicas` at 1.

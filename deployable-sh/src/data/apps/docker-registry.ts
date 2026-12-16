@@ -57,7 +57,7 @@ export const dockerRegistry: AppBase = {
     },
     {
       q: 'Can my CI push to it?',
-      a: 'Yes. Run `docker login your-app.migetapp.com` with the credentials you set, then push and pull as normal. The catalogue’s CI runners can build and push images to it inside your own network.',
+      a: 'Yes. Run `docker login your-app.eu.lyngbak.app` with the credentials you set, then push and pull as normal. The catalogue’s CI runners can build and push images to it inside your own network.',
     },
   ],
 };
