@@ -33,7 +33,7 @@ Required variable: **`REGISTRY_AUTH_PASSWORD`**. Point the
 **`REGISTRY_STORAGE_S3_*`** block at a Lyngbak Bucket
 (`REGIONENDPOINT` = the Bucket's S3 endpoint) and every layer lands in
 object storage - redeploys and rollbacks keep all images. Then
-`docker login your-app.migetapp.com` and push.
+`docker login your-app.eu.lyngbak.app` and push.
 
 Docker Hub charges per user per month for the Pro plan (and meters pull
 rates); GitHub Container Registry bills private storage and egress. A

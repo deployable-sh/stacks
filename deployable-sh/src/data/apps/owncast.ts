@@ -52,7 +52,7 @@ export const owncast: AppBase = {
     },
     {
       q: 'How do I get OBS streaming to it?',
-      a: 'Expose port 1935 as a public custom TCP port on Lyngbak, then point OBS at rtmp://your-app.migetapp.com:1935/live using the stream key from the admin panel. Viewers just open your https domain.',
+      a: 'Expose port 1935 as a public custom TCP port on Lyngbak, then point OBS at rtmp:// followed by the public address the port shows, with /live at the end, using the stream key from the admin panel. Viewers just open your https domain.',
     },
     {
       q: 'Why the wrapper?',

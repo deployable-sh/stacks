@@ -19,7 +19,7 @@ by a self-hosted MySQL.
 ## The one thing to get right
 
 **`PS_DOMAIN` is baked into the database at install time.** Set it to the
-final domain (custom domain or the app's `*.migetapp.com` host) BEFORE the
+final domain (custom domain or the app's `*.lyngbak.app` host) BEFORE the
 first deploy, together with `PS_ENABLE_SSL=1`. Changing domains later
 means updating it in the back office (Shop Parameters > General), not in
 env.
