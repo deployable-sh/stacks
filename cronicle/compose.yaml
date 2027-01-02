@@ -2,7 +2,7 @@ name: cronicle
 
 services:
   cronicle:
-    image: soulteary/cronicle:0.9.80
+    image: soulteary/cronicle:0.9.150
     restart: unless-stopped
     hostname: cronicle
     environment:
